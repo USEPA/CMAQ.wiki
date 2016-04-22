@@ -1,6 +1,6 @@
 Welcome to the CMAQ wiki!
 
-[List of milestones (deadlines)](USEPA/CMAQ/milestones)
+[List of milestones (deadlines)](https://github.com/USEPA/CMAQ/milestones)
 
 I'm referencing specific issues. Here's a link to [Issue #1](/usepa/cmaq/issues/1)
 
