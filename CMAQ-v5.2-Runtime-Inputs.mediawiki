@@ -1,5 +1,5 @@
 File required at runtime
 * Run script which references
-** config.camq
+** config.cmaq
 ** outck.q
 * Inputs (meteorology, emissions, etc)
