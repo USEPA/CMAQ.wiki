@@ -29,6 +29,11 @@ Build time options
 
 Files required at runtime
 * Run script 
+
+  # Updated OMI file
+  setenv OMI $EXEDIR/OMI_1979_to_2015.dat
+
+
   #> new flags v5.2 PMDIAG and APMDIAG (replaces AERODIAM)
   #setenv CTM_PMDIAG          N  # not really a diagnostic file [Y]
   setenv CTM_APMDIAG         Y  # aerosol diagnostic avg file [N]
