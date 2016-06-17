@@ -1,1 +1,1 @@
-[[CMAQ v5.2 Runtime inputs|CMAQ v5.2 Runtime inputs]]
+[[CMAQ v5.2 Scripts|CMAQ v5.2 Scripts]]
