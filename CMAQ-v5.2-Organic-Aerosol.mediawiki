@@ -3,14 +3,7 @@
 
 
 
-==Organic aerosol in AERO6i==
-*Added PAH (naphthalene) SOA (Pye and Pouliot 2012)
-*Updated alkane SOA (Pye and Pouliot 2012)
-*Added SOA from uptake of IEPOX and IMAE/HMML on acidic particles (Pye et al. 2013)
-*Replaced Odum 2-product APIN+NO3 and TERP+NO3 SOA with explicit monoterpene nitrate SOA (MTNO3) (Pye et al. 2015) 
-*Added isoprene nitrate SOA (from ISOPRENE+NO3 reaction, Pye et al. 2015)
-*Added SOA from glyoxal/methylglyoxal heterogeneous uptake onto particles (Pye et al. 2015, following Liggio et al. 2005 and Fu et al. 2008 with an uptake coefficient of 0.0029)
-*New SOA partitioning routines (see [[CMAQv5.1_SOA_Update]])
+
 === Schematic of SOA in aero6i===
 
 [[File:Cmaq51_aero6i_schematic2.jpg|left|thumb|700px|Figure 1: Schematic of CMAQv5.1 SOA in AERO6i. Pathways in red are new to CMAQv5.1 and present in both AERO6 and AERO6i. Pathways in purple are only available in AERO6i. Species in grey boxes are nonvolatile. ]] 
