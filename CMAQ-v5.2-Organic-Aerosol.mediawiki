@@ -1,40 +1,7 @@
 ==Brief Description==
-The SAPRC07tic AE6i gas-phase mechanism was first introduced in v5.0.2 and is based on the work of Xie et al. (2013) to better describe isoprene and its later generation oxidation products. In CMAQ v5.1, the mechanism of Xie et al. is updated to include greater detail for isoprene oxidation under RO2+NO dominant conditions (see Lin et al. 2013) as well as other updates common to SAPRC07t-based mechanisms and AERO6-based mechanisms. SAPRC07tic is designed to work only with the new AERO6i aerosol module which includes speciated predictions of aerosol from isoprene epoxydiols (IEPOX) and MPAN products (HMML and MAE) following Pye et al. (2013), SOA from explicit BVOC organic nitrates, and SOA from glyoxal/methylglyoxal uptake onto particles (previously only considered in clouds). Updates were also made to deposition surrogates. Changes are documented in Pye et al. (2015).
 
-==SAPRC07tic Mechanism Updates==
-===Isoprene System===
-*Updated high-NOx (RO<sub>2</sub>+NO) isoprene chemistry to explicitly track MACR peroxy radical from abstraction channel leading to MPAN and form MAE+HMML (Lin et al. 2013).
-*Updated isoprene nitrate reaction rates with OH, NO, O<sub>3</sub> (Lee et al. 2014).
-*Added isomerization of MACR+OH peroxy radical (addition channel) (Crounse et al. 2012).
-*Minor update to MACR+OH peroxy radical product yields following Crounse et al. (2012) and references therein
-**MACROO (product from addition channel): ~43-48% of MACR oxidation is addition to external olefinic carbon, ~0-9% is addition to internal olefinic carbon
-**IMACO3 (product from abstraction channel leading to MPAN): ~45-50% of MACR oxidation
-*Tracking of isoprene dinitrates from NO<sub>3</sub> reaction for SOA purposes (ISOPNN)
 
-===SAPRC07t===
-*Added simplified ozone loss due to halogen chemistry over sea-water (Reaction <HAL_Ozone>)
 
-*implemented the nonaromatic changes found in the supplementary material for the paper by Carter and Gookyoung (2013).
-**modified reaction BR22, BR32, BR43, and IS70, the MECO3, RCO3, BZCO3, and MACO3 reactions with HO<sub>2</sub> based on [http://iupac.pole-ether.fr/htdocs/datasheets/pdf/HOx_VOC54_HO2_CH3CO3.pdf IUPAC (2009)] recommendations for HO<sub>2</sub> + acyl radical reactions (last accessed Jan. 2015).
-**corrected reaction <BE10>, ACETYLENE + OH, by setting the temperature power for k0 to zero and setting temperature for kinf to -2
-**corrected reaction <BE04>, ETHENE + OH, by setting the temperature power to zero
-**revised GLY reactions with OH and NO<sub>3</sub> based [http://iupac.pole-ether.fr/htdocs/datasheets/pdf/HOx_VOC16_HO_(CHO)2.pdf IUPAC (2008)] recomendation that introduces a new peroxy radical species HCOCO3 (last accessed Jan. 2015). <BP32><BP33>
-
-*revised N<sub>2</sub>O<sub>5</sub> + H<sub>2</sub>O heterogeneous reaction to yield HNO<sub>3</sub> and CLNO<sub>2</sub> (see: [[CMAQv5.1_ClNO2_chemistry]])
-
-*changed the OH + NO<sub>2</sub> reaction based on the recommendation of [http://iupac.pole-ether.fr/htdocs/datasheets/pdf/NOx13_HO_NO2.pdf IUPAC] (last accessed Jan. 2015).
-
-*removed species NO2EX, excited NO2, and its reactions (already inactive)
-*Increased acrolein formation from 1,3-butadiene+OH <BT05> from 0.48 to 0.58 per Gookyoung Heo recommendation
-
-===Monoterpenes===
-*Removed SOA formation counter (TRPRXN) from APIN + NO3 and TERP + NO3 reaction
-*Added explicit monoterpene nitrate (MTNO3) as SOA precursor
-*Updated TERP + NO3 reaction products prioritizing nitrate functionality and conservation of nitrogen
-*APIN no longer forms SOA from NO3 reaction
-
-===Complete mechanism===
-*[[saprc07tic_ae6i_v5.1_mech.def| Mechanism file]]
 
 ==Organic aerosol in AERO6i==
 *Added PAH (naphthalene) SOA (Pye and Pouliot 2012)
@@ -51,7 +18,7 @@ The SAPRC07tic AE6i gas-phase mechanism was first introduced in v5.0.2 and is ba
 
 === Organic aerosol species in v5.1 aero6i===
 
-'''Table 1''': [http://www.airqualitymodeling.org/cmaqwiki/index.php?title=CMAQv5.0_POA_aging POA species introduced in CMAQ v5.0]
+'''Table 1''': Nonvolatile POA species first introduced in CMAQ v5.0. Only active with nvPOA mechanisms.
 
 {| class = "wikitable"
 |- 
@@ -174,137 +141,17 @@ The reference temperature for table properties (C* and enthalpy) is 298 K.
 
 If more than one gas-phase precursor is named, the first name corresponds to CB05 and the second to SAPRC07.
 
-All SV_* gas-phase semivolatiles use a dry deposition surrogate of ORA (acetic acid, H-law=4.1e3 M/atm) and a wet deposition surrogate of ADIPIC ACID (H-law=2.0e8 M/atm).
-
 Number of carbons is used to conserve carbon upon oligomerization to nonvolatile form.
 
 ==Summary of changes==
-===New Species===
-'''Table 3:''' New species in SAPRC07tic_ae6i
-{| class="wikitable"
-|-
-! New Species
-! Phase
-! Description
-|-
-|HCOCO3 
-|gas
-|Peroxy radical from H-abstraction of glyoxal
-|-
-|IMACO3 
-|gas
-|Peroxyacyl radicals formed from methacrolein + OH abstraction channel
-|-
-|IMPAA 
-|gas
-|Methacrylicperoxy acid 
-|-
-|IMAPAN 
-|gas
-|Methacryloyl peroxy nitrate 
-|-
-|IMAE 
-|gas
-|Methacrylic acid epoxide 
-|-
-|IHMML 
-|gas
-|Hydroxymethyl-methyl-α-lactone 
-|-
-|AIETET
-| aerosol
-|2-methyltetrols from IEPOX uptake onto particles
-|-
-|AIEOS
-|aerosol
-|IEPOX-derived organosulfate from IEPOX uptake onto particles
-|-
-|ADIM
-|aerosol
-|IEPOX-derived oligomers from IEPOX uptake onto particles
-|-
-|AIMGA
-|aerosol
-|2-methylglyceric acid from MAE+HMML uptake onto particles
-|-
-|AIMOS
-|aerosol 
-|MAE-derived organosulfate from MAE+HMML uptake onto particles
-|-
-|SOAALK 
-| gas
-|Alkane SOA precursor, C6 and longer cyclic, C8 and larger linear/branched alkanes, equivalent to ~10% of ALK4 + 70% of ALK5
-|-
-|NAPHTHAL
-|gas
-|PAH SOA precursor/naphthalene, products are the same as ARO2MN with exception of PAHRO2 reaction counter
-|-
-|ARO2MN
-|gas
-|ARO2 minus naphthalene
-|-
-|AH3OP
-|aerosol
-|Hydronium ion (predicted by ISORROPIA)
-|-
-|APAH1,2,3
-|aerosol
-|PAH (naphthalene) aerosol
-|-
-|AALK1,2
-|aerosol
-|alkane aerosol
-|-
-|AGLYJ
-|aerosol
-|glyoxal/methylglyoxal aerosol due to uptake on particles
-|-
-|AISOPNNJ
-|aerosol
-|SOA from isoprene dinitrates (C*=8.9 ug/m3)
-|-
-|AMTHYDJ
-|aerosol
-|SOA from hydrolysis of particle-phase organic nitrates
-|-
-|AMTNO3J
-|aerosol
-|SOA from monoterpene nitrates (C*=12 ug/m3)
-|-
-|ISOPNN*
-|gas
-|second generation isoprene dinitrate from NO3 reaction
-|-
-|MTNO3
-|gas
-|monoterpene(TERP)-derived organic nitrates (exluding alpha-pinene)
-|-
-|TERPNRO2
-|gas
-|TERP+NO3 peroxy radical
-|-
-|}
 
-<nowiki>*</nowiki>PROPNN (an existing species) was modified to include isoprene nitrates from NO3 reaction that only have one nitrate (formerly PROPNNB). PROPNNB with two nitrate groups was mapped to ISOPNN.
-
-===Removed Species===
-NO2EX: Excited NO<sub>2</sub>
-
-AALKJ: Alkane aerosol
-
-PROPNNB: Second generation isoprene nitrate from isoprene+NO<sub>3</sub>, combined with PROPNN or respeciated as ISOPNN (dinitrate) depending on expected nitrate functionality
 
 ===New files===
 
-*MECHS/saprc07tic_ae6i/*
-*gas/ebi_saprc07tic_ae6i/*
-*aero/aero6i/*
+
 
 ==Significance and Impact==
-*Increased isoprene SOA in isoprene source regions at all hours of day
-*Significantly increased SOA at night due to MTNO3 partitioning
-*Increased SOA at all hours due to glyoxal/methylglyoxal uptake
-*Increased formaldehyde and acetaldehyde
+
 
 ==Other information==
 
