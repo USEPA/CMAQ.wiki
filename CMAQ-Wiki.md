@@ -1,12 +1,13 @@
-Welcome to the CMAQ wiki!
-
-[List of milestones (deadlines)](https://github.com/USEPA/CMAQ/milestones)
 
 [[CMAQ v5.2 Documentation| CMAQ v5.2 Documentation]]
 
-I'm referencing specific issues. Here's a link to [Issue #1](/usepa/cmaq/issues/1)
+[List of milestones (deadlines)](https://github.com/USEPA/CMAQ/milestones)
 
-And here's a reference to a specific [commit](/usepa/cmaq/commits/3f36c84aa5380497a79c627745332c8a2fb98cfd)
+[Code Review Guide| Code Review]
+
+[Wiki Help | https://help.github.com/categories/wiki/] | [MediaWiki Format Help | https://help.github.com/articles/supported-mediawiki-formats/ ] | [Demo of Linking to GitHub Elements in Markdown | RefTips]
+
+
 
 ## **Code Review Template**
 
