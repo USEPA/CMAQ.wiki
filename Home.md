@@ -6,4 +6,7 @@
 
 [[Code Review Guide| Code Review]]
 
-[[Wiki Help | https://help.github.com/categories/wiki/]] | [[MediaWiki Format Help | https://help.github.com/articles/supported-mediawiki-formats/ ]] | [[Demo of Linking to GitHub Elements in Markdown | RefTips]]
+## **Getting Help**
+[[Wiki Help | https://help.github.com/categories/wiki/]] 
+[[MediaWiki Format Help | https://help.github.com/articles/supported-mediawiki-formats/ ]] 
+[[Demo of Linking to GitHub Elements in Markdown | RefTips]]
