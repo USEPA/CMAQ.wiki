@@ -1,4 +1,4 @@
-[[https://github.com/USEPA/CMAQ/pull/11 Pull Request #11]]
+[https://github.com/USEPA/CMAQ/pull/11 Pull Request #11]
 
 [[CMAQ v5.2 Scripts|CMAQ v5.2 Scripts]]
 
