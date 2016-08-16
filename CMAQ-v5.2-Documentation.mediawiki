@@ -1,6 +1,6 @@
 [https://github.com/USEPA/CMAQ/pull/11 Pull Request #11]
 
-<math>\alpha^2+\beta^2=1</math>
+<math>\alpha^2+\beta^2=1</math>  
 [[math:\alpha^2+\beta^2=1]]
 
 [[CMAQ v5.2 Scripts|CMAQ v5.2 Scripts]]
