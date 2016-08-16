@@ -1,4 +1,4 @@
-[[/usepa/cmaq/issues/11|Pull Request #11]]
+[[github.com/usepa/cmaq/issues/11|Pull Request #11]]
 
 [[CMAQ v5.2 Scripts|CMAQ v5.2 Scripts]]
 
