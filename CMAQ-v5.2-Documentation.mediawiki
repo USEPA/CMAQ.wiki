@@ -2,6 +2,8 @@
 
 [https://github.com/USEPA/CMAQ/blob/Doc_Framework/README.md Link to the Readme]
 
+link:/USEPA/CMAQ/README.md [A relative link to README.md]
+
 <math>\alpha^2+\beta^2=1</math>
 
 [[math:\alpha^2+\beta^2=1]]
