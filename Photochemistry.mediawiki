@@ -1,0 +1,81 @@
+==Summary of Photochemical Mechanisms Available in CMAQv5.2==
+Photochemical mechanisms define the chemical reactions that destroy or produce gas and aerosol species.  The MECHS subdirectories contain files that specify species and their reactions for the chosen ''mechanism''. This subdirectory contains the GC, AE, and NR namelists which are used to define the mechanism species names and links to their properties, the RXNS_FUNC_MODULE.F90 and RXNS_DATA_MODULE.F90 which are used to implement the chemistry in the model, and the CSQY_DATA_''mechanism'' file used for in-line calculating photolysis rates.  The mech*.def file listing the photochemical reactions between species is also in this subdirectory; this files is not used directly by CMAQ but it is needed to create the RXNS*.F90 files. Note that the MECHS subdirectories, trac*, contain the TR namelists. 
+
+The gas subdirectories contain numerical solvers to predict species concentrations at a given time. The ros3 and smvgear solvers work for any mechanism and are based on Rosenbrock and Gear methods, respectively. The ebi_''mechanism'' solver only works for the specified ''mechanism''. They are optimized solvers based on a Backward Euler Iteration (EBI) method and analytical solutions.
+
+The table below lists the  module options in the CMAQ build script for using a specific MECHS module. Each line defines the other module options that work with it. The preceding paragraph states what gas modules work for a specific MECHS module.
+
+
+'''Table 1''': Chemical Mechanisms in CMAQv5.2
+{| class = "wikitable"
+|-
+! MECHS Module
+! MECHS Module, NonVolatile POA
+! Aerosol Module 
+! Cloud Module
+|-
+| cb6r3_ae6_aq
+| cb6r3_ae6nvPOA_aq
+| aero6 
+| acm_ae6 or acm_ae6_kmt
+|-
+| cb05eh51_ae6_aq
+| semivolatile only
+| aero6 
+| acm_ae6 or acm_ae6_kmt
+|-
+| cb05e51_ae6_aq
+| cb05e51_ae6nvPOA_aq
+| aero6 
+| acm_ae6 or acm_ae6_kmt
+|-
+| cb05tucl_ae6_aq
+| seminvolatile only
+| aero6 
+| acm_ae6 or acm_ae6_kmt
+|-
+| acm2_ae6_aq
+| semivolatile only
+| aero6 
+| acm_ae6 or acm_ae6_kmt
+|-
+|saprc07tb_ae6_aq
+| semivolatile only
+| aero6 
+| acm_ae6 or acm_ae6_kmt
+|-
+|saprc07tc_ae6_aq
+| semivolatile only
+| aero6 
+| acm_ae6 or acm_ae6_kmt
+|-
+|saprc07tic_ae6i_aq
+|saprc07tic_ae6invPOA_aq
+| aero6i 
+| acm_ae6
+|-
+|saprc07tic_ae6i_aqkmti
+| semivolatile only
+| aero6i 
+| acm_ae6i_kmt
+|-
+|cb05mp51_ae6_aq
+| semivolatile only
+| aero6_mp 
+| acm_ae6_mp
+|-
+|cb05tump_ae6_aq
+| semivolatile only
+| aero6_mp 
+| acm_ae6_mp
+|}
+
+
+==Changes to Mechanisms Released in CMAQv5.1==
+
+==New Mechanisms in CMAQv5.2==
+
+===Implementation of CB6r3===
+===CB05e51H===
+
+
