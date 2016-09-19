@@ -82,11 +82,15 @@ Included with CMAQv5.2 is a new mechanism that has not been available in previou
 # There are multiple additional species representing organic peroxy radicals, which allow for a better characterization of RO2+HO2 and RO2+RO2 reactions.  These may be important under low-NOx conditions
 # there is an updated representation of aromatics TOL and XYL chemistry.  While the TOL chemistry is similar to the update in transitioning from CB05 to CBO5-TU, the implementation of the XYL chemistry is new
 # inclusion of several new explicit species including 
-## acetone
+## acetone.  
 ## non-aldehyde carbonyls
 ## propane
 ## benzene
 ## acetylene
+# alkyl nitrates are now represented by three explicit nitrates: NTR1, NTR2 and INTR. The NOx release from these nitrates is similar to CB05, but much less than CB05e51. NTR1 represents a first-generation organic nitrate which can release NOx only through photolysis, otherwise it reacts at a slow rate and forms NTR2.  The species NTR2 is non-reactive in the gas phase and can only participate in heterogeneous hydrolysis, forming HNO3.  Half of the initial organic nitrate formed from non-isoprene precursors is NTR2.  INTR is the nitrate formed from the reactions of isoprene with OH.  INTR can release 45% NO2 in its reaction with OH, but does not photolyze.  
+
 ===CB05e51H===
 
+
+== References ==
 
