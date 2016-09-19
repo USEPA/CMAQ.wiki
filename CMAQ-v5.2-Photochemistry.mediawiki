@@ -79,21 +79,39 @@ The table below lists the  module options in the CMAQ build script for using a s
 
 ===Implementation of CB6r3===
 
-Included with CMAQv5.2 is a new mechanism that has not been available in previous versions, the CB6r3 (fourth version of CB6), which is an updated version of CB05.  Among the major improvements in CB6 are:
-# reaction rates throughout are updated to IUPAC and JPL recommended values
-# There are multiple additional species representing organic peroxy radicals, which allow for a better characterization of RO2+HO2 and RO2+RO2 reactions.  These may be important under low-NOx conditions
-# there is an updated representation of aromatics TOL and XYL chemistry.  While the TOL chemistry is similar to the update in transitioning from CB05 to CBO5-TU, the implementation of the XYL chemistry is new
-# inclusion of several new explicit species, to improve regional representation of species that are long lived and abundant, or to improve flexibility for modeling other important compounds, including:
-## acetone (previously represented by 
-## non-aldehyde carbonyls
-## propane (previously represented as 1.5 PAR and 1.5 UNR, but has high emissions)
+Included with CMAQv5.2 is a new mechanism that has not been available in previous versions, the CB6r3 (Emery et al., 2015).  CB6r3 is the fourth version of CB6 (Yarwood et al. 2010), which is based on CB05.  Among the major improvements in CB6 are:
+# reaction rates throughout are updated to IUPAC and the JPL recommended values.  Several of the most important include:
+## 11% increase in the rate constant for O(1D) quenching and 3% decrease in the rate constant for O(1D) reaction with water to produce OH
+# Inclusion of a new operator, XO2H, that can represent peroxy radical reactions which do not result in HO2 formation. 
+# There are multiple additional species representing organic peroxy radicals, which allow for a better characterization of RO2+HO2 and RO2+RO2 reactions.  These may be important under low-NOx conditions.  The new radical species include:
+## BZO2:  peroxy radical from OH addition to benzene
+## CAO2:  peroxy radical from aromatic degradation products
+## ISO2: peroxy radical from isoprene+OH reactions
+## XLO2: peroxy radical from XYL+OH
+## XOPN: unsaturated dicarbonyl resulting from aromatic ring opening
+
+
+
+
+# there is an updated representation of aromatics TOL and XYL chemistry.  While the TOL chemistry is similar to the update in transitioning from CB05 to CBO5-TU, this update has been extended to XYL and BENZENE species
+
+# inclusion of several new explicit species, to improve regional representation of species that are long lived and abundant at regional scales, including:
+## acetone (ACET).  Acetone was previously represented by 
+## lumped non-aldehyde carbonyls (KET).  By representing these explicitly, their photolysis reactions can be represented.  
+## propane .  Propane reacts slowly (was previously represented as 1.5 PAR and 1.5 UNR), but it has high emissions so performance should be improved by representing it explicitly.  
 ## benzene (previously available only as a tracer in CMAQ-CB05 and CB05e51)
-## acetylene
-## glyoxal and glycoaldehyde (important for SOA formation)
+## acetylene (ETHY).  Acetylene reacts slowly and can accumulate at regional scales.  
+
+# inclusion of several new explicit species, to improve flexibility for modeling secondary organic aerosol (SOA), including: 
+## glyoxal (GLY)
+## glycoaldehyde (GLYD)
+
 # alkyl nitrates are now represented by three explicit nitrates: NTR1, NTR2 and INTR. The NOx release from these nitrates is similar to CB05, but much less than CB05e51. 
 ## NTR1 represents a first-generation organic nitrate which can release NOx only through photolysis, otherwise it reacts at a slow rate and forms NTR2.  In CB6r3, the formation of nitrate is temperature and pressure dependant, resulting in more nitrate formation in the winter than in earlier versions of CB6 as well as CB05 and CB05e51. (
 ## NTR2 is non-reactive in the gas phase and can only participate in heterogeneous hydrolysis, forming HNO3.  Half of the initial organic nitrate formed from non-isoprene precursors is NTR2.  
-## INTR is the nitrate formed from the reactions of isoprene with OH.  INTR can release 45% NO2 in its reaction with OH, but does not photolyze.  In CB6r3, 
+## INTR is the nitrate formed from the reactions of isoprene with OH.  INTR can release 45% NO2 in its reaction with OH, but does not photolyze. 
+## intermediate species, including XOPN 
+
 
 Performance in CMAQ
 Running CB6r3 in CMAQ takes approximately the same amount of time as CB05e51.  In simulations, CB6 generally produces lower NO2 and lower ozone, due to the lack of NOx recycling from alkyl nitrates.  
