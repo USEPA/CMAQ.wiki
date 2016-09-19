@@ -79,7 +79,9 @@ The table below lists the  module options in the CMAQ build script for using a s
 
 ===Implementation of CB6r3===
 
-Included with CMAQv5.2 is a new mechanism that has not been available in previous versions, the CB6r3 (Emery et al., 2015).  CB6r3 is the fourth version of CB6 (Yarwood et al. 2010), which is based on CB05.  Among the major improvements in CB6 are:
+Included with CMAQv5.2 is a new mechanism that has not been available in previous versions, the CB6r3 (Emery et al., 2015).  CB6r3 is the fourth version of CB6 (Yarwood et al. 2010), which is based on CB05.  
+
+''' Major changes from CB05e51 to CB6r3'''
 # reaction rates throughout are updated to IUPAC and the JPL recommended values.  
 # Inclusion of a new operator, XO2H, that can represent alkoxy radical reactions which do not result in HO2 formation (i.e. decomposition versus reaction with O2), by not including automatic generation of HO2.  The changes are mostly evident in reactions of ketones with OH, alkenes with NO3, chlorine radical reactions, and in some of the OH and O3 reactions with isoprene, isoprene products, and terpenes. New species include:
 ## XO2H: peroxy radical to represent NO to NO2 conversion accompanied by HO2 production (XO2+HO2)
@@ -104,13 +106,16 @@ Included with CMAQv5.2 is a new mechanism that has not been available in previou
 ## glyoxal (GLY)
 ## glycoaldehyde (GLYD)
 
-# alkyl nitrates are now represented by three explicit nitrates: NTR1, NTR2 and INTR. The NOx release from these nitrates is similar to CB05, but much less than CB05e51. 
-## NTR1 represents a first-generation organic nitrate which can release NOx only through photolysis, otherwise it reacts at a slow rate and forms NTR2.  In CB6r3, the formation of nitrate is temperature and pressure dependant, resulting in more nitrate formation in the winter than in earlier versions of CB6 as well as CB05 and CB05e51. (
+# alkyl nitrates are now represented by three explicit nitrates: NTR1, NTR2 and INTR. The NOx release from these nitrates is similar to CB05, but much less than CB05e51. The heterogeneous hydrolysis rate of the NTR2 species (Hildebrant et al., 2013) is higher than for nitrates in CB05e51, but only applies to the NTR2 species. 
+## NTR1 represents a first-generation organic nitrate which can release NOx only through photolysis, otherwise it reacts at a slow rate and forms NTR2.  In CB6r3, the formation of nitrate is temperature and pressure dependant, resulting in more nitrate formation in the winter than in earlier versions of CB6 as well as CB05 and CB05e51 (Emery et al., 2015). 
 ## NTR2 is non-reactive in the gas phase and can only participate in heterogeneous hydrolysis, forming HNO3.  Half of the initial organic nitrate formed from non-isoprene precursors is NTR2.  
 ## INTR is the nitrate formed from the reactions of isoprene with OH.  INTR can release 45% NO2 in its reaction with OH, but does not photolyze. 
 
-Performance in CMAQ
-Running CB6r3 in CMAQ takes approximately the same amount of time as CB05e51.  In simulations, CB6 generally produces lower NO2 and lower ozone, due to the lack of NOx recycling from alkyl nitrates.  
+'''Performance in CMAQ'''
+
+Running CB6r3 in CMAQ takes approximately the same amount of time as CB05e51.  
+
+In simulations, CB6 generally produces lower NO2 and lower ozone, due to multiple factors including lowered production of alkylnitrates in the winter, lack of NOx recycling from alkyl nitrates, lower HO2 by considering alkoxy radical reactions where it is not automatically produced, and heterogeneous removal of nitrates.  
 
 ''' CB6r3 References '''
 
