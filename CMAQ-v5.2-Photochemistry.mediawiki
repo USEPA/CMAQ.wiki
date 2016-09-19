@@ -9,12 +9,12 @@ The table below lists the  module options in the CMAQ build script for using a s
 '''Table 1''': Chemical Mechanisms in CMAQv5.2
 {| class = "wikitable"
 |-
-! MECHS Module
-! MECHS Module, NonVolatile POA
+! MECHS Module, Semivolatile POA
+! NonVolatile POA
 ! Aerosol Module 
 ! Cloud Module
-! number of species
-! number of reactions
+! species
+! reactions
 |-
 | cb6r3_ae6_aq
 | cb6r3_ae6nvPOA_aq
