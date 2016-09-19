@@ -9,75 +9,63 @@ The table below lists the  module options in the CMAQ build script for using a s
 '''Table 1''': Chemical Mechanisms in CMAQv5.2
 {| class = "wikitable"
 |-
-! MECHS Module, Semivolatile POA
-! NonVolatile POA
+! MECHS Module, Nonvolatile POA option
 ! Aerosol Module 
 ! Cloud Module
 ! species
 ! reactions
 |-
-| cb6r3_ae6_aq
-| cb6r3_ae6nvPOA_aq
+| cb6r3_ae6_aq, cb6r3_ae6nvPOA_aq
 | aero6 
 | acm_ae6 or acm_ae6_kmt
 | 118
 | 297
 |-
 | cb05eh51_ae6_aq
-| semivolatile only
 | aero6 
 | acm_ae6 or acm_ae6_kmt
 |-
-| cb05e51_ae6_aq
-| cb05e51_ae6nvPOA_aq
+| cb05e51_ae6_aq, cb05e51_ae6nvPOA_aq
 | aero6 
 | acm_ae6 or acm_ae6_kmt
 | 134
 | 350
 |-
 | cb05tucl_ae6_aq
-| seminvolatile only
 | aero6 
 | acm_ae6 or acm_ae6_kmt
 | 95
 | 242
 |-
 | racm2_ae6_aq
-| semivolatile only
 | aero6 
 | acm_ae6 or acm_ae6_kmt
 |
 |
 |-
 |saprc07tb_ae6_aq
-| semivolatile only
 | aero6 
 | acm_ae6 or acm_ae6_kmt
 |-
 |saprc07tc_ae6_aq
-| semivolatile only
 | aero6 
 | acm_ae6 or acm_ae6_kmt
 |-
-|saprc07tic_ae6i_aq
-|saprc07tic_ae6invPOA_aq
+|saprc07tic_ae6i_aq, saprc07tic_ae6invPOA_aq
 | aero6i 
 | acm_ae6
 |-
 |saprc07tic_ae6i_aqkmti
-| semivolatile only
 | aero6i 
 | acm_ae6i_kmt
 |-
 |cb05mp51_ae6_aq
-| semivolatile only
 | aero6_mp 
 | acm_ae6_mp
 | 134
 | 350
 |-
 |cb05tump_ae6_aq
-| semivolatile only
 | aero6_mp 
 | acm_ae6_mp
 | 
