@@ -115,7 +115,7 @@ Included with CMAQv5.2 is a new mechanism that has not been available in previou
 
 Running CB6r3 in CMAQ takes approximately the same amount of time as CB05e51.  
 
-In simulations, CB6 generally produces lower NO2 and lower ozone, due to multiple factors including lowered production of alkylnitrates in the winter, lack of NOx recycling from alkyl nitrates, lower HO2 by considering alkoxy radical reactions where it is not automatically produced, and heterogeneous removal of nitrates.  
+In simulations, CB6 generally produces lower NO2 and lower ozone, due to multiple factors including lowered production of alkylnitrates in the winter, lack of NOx recycling from alkyl nitrates, lower HO2 by considering alkoxy radical reactions where it is not automatically produced, and heterogeneous removal of nitrates.  Since so many reactions and species have changed, it is difficult to separate out each modification, as some will act to increase ozone and some to decrease ozone and radicals. 
 
 ''' CB6r3 References '''
 
