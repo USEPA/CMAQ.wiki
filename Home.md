@@ -1,6 +1,6 @@
 ## **CMAQ Wiki**
 
-[[CMAQ v5.2 Documentation| CMAQ v5.2 Documentation]]
+[[CMAQ v5.2 Release Notes Generation Guidance | CMAQ v5.2 Documentation]]
 
 [List of milestones (deadlines)](https://github.com/USEPA/CMAQ/milestones)
 
