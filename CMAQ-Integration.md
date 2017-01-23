@@ -19,7 +19,8 @@ Group may revisit code standards:
 * Don’t go beyond 132 columns
 * Comment formatting
 * Single vs double precision
-* These should probably go on the GitHub wiki so its proximal to the code  	
+* These should probably go on the GitHub wiki so its proximal to the code
+  
 Group should meet at transition and half-way through terms
 
 ## Timeline (aligns with fiscal year calendar):
