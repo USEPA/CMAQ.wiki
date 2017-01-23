@@ -1,18 +1,17 @@
 ## Responsibilities for Integrator
-* Review detail of documentation under Pull Request and request more if it’s inadequate
-* Monitor Pull Request Reviews
-* Monitor Issues List
-* Merge Accepted Pull Requests
-* Decide whether the developer must run standard tests:
-** Mandatory - compiling (at least one mechanism and one compiler). With debug flags on (check-bounds, uninitialized variables, fpes). Run on small domain. 
-** Monitor changes in concentrations and runtime
-** Ideally – all three compilers and multiple chemical mechanisms. Warnings on.
-* Periodically run standard test
-* Guide incremental development of standardize test
-* Implement release tags
-* Back up repo on asm
-* Present (informally) the status report to integration team and potentially CMAQ meeting
-* Enforce code Standards unless it’s an old file.
+* Review detail of documentation under Pull Request and request more if it’s inadequate  
+* Monitor Pull Request Reviews  
+* Monitor Issues List  
+* Merge Accepted Pull Requests  
+* Decide whether the developer must run standard tests:   
+  * Mandatory - compiling (at least one mechanism and one compiler). With debug flags on (check-bounds, uninitialized variables, fpes). Run on small domain. Monitor changes in concentrations and runtime  
+  * Ideally – all three compilers and multiple chemical mechanisms. Warnings on.  
+* Periodically run standard test  
+* Guide incremental development of standardize test  
+* Implement release tags  
+* Back up repo on asm  
+* Present (informally) the status report to integration team and potentially CMAQ meeting  
+* Enforce code Standards unless it’s an old file.  
 
 ## Group Responsibilities
 Group may revisit code standards:
