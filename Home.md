@@ -1,5 +1,7 @@
 ## **CMAQ Wiki**
 
+[[Integration Team - Responsibilities and Schedule | CMAQ Integration ]]
+
 [[CMAQ v5.2 Release Notes Generation Guidance | CMAQ v5.2 Documentation]]
 
 [[Code Review Guide| Code Review]]
