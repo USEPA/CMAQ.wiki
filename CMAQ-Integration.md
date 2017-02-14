@@ -42,5 +42,3 @@ The "Test Generation Team" met Friday Feb. 10 to begin work on this task. Member
 * Tanya started the MCIP process  
 * Sergey started the windowing process  
 * Ben and Havala made it through the config and bldit scripts. The code doesn't compile yet. Still need to update the runscript so that it will run this particular tets case. Where will we store the input data?  
-
-
