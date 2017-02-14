@@ -35,4 +35,12 @@ April 1 – Jun 30: **Chris?**
 
 ## Standardized Test
 1. Standard script that compiles with debug flags
-2. Window to southeast US – 2 week run
+2. Window to southeast US
+
+The "Test Generation Team" met Friday Feb. 10 to begin work on this task. Members included: Shawn Roselle, Sergey Napelenok, Tanya Spero, Donna Schwede, Daiwen Kang, Kristen Foley, Havala Pye, and Ben Murphy. Accomplishments included:
+**Decided on a domain and duration
+**Tanya started the MCIP process
+**Sergey started the windowing process
+**Ben and Havala made it through the config and bldit scripts. The code doesn't compile yet. Still need to update the runscript so that it will run this particular tets case. Where will we store the input data?
+
+
