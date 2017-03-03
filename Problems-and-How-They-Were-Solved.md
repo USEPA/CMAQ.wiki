@@ -1,10 +1,12 @@
-**Extremely low ozone.** For example issue #185 https://github.com/USEPA/CMAQ_Dev/issues/185
+### Extremely low ozone. 
+For example issue #185 https://github.com/USEPA/CMAQ_Dev/issues/185
 * Check that MCIP output is nonzero on first timestep
 * Check library consistency (intel 13.1 vs 15)
 * Check for bugs
 
 
-**Simulation "Killed."** Run does not complete and debug flags do not provide any additional information.  
+### Simulation "Killed."  
+Run does not complete and debug flags do not provide any additional information.  
 Possible reason: out of memory  
 Compute nodes have 32 GB, 48 GB (columns 2 and 5), or 148 GB (sandy_bridge, column 6) of memory.
 Ways to look at how much memory your job is using:
