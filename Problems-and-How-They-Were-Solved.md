@@ -12,6 +12,7 @@ Ways to look at how much memory your job is using:
 `qstat -f -u <username>`
 * After the run completes, use the following to see memory usage for recently completed runs.  
 `postja -memuse`  
-You can request large memory nodes using one of these
-`#PBS -l nodes=m48g`
+
+You can request large memory nodes using one of these  
+`#PBS -l nodes=m48g`  
 `#PBS -l nodes=m128g`
