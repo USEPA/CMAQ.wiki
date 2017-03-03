@@ -6,6 +6,8 @@
 
 [[Code Review Guide| Code Review]]
 
+[[Problems and How They Were Solved| Problems and How They Were Solved]]
+
 ## **Getting Help**
 [[Wiki Help | https://help.github.com/categories/wiki/]]  
 [[MediaWiki Format Help | https://help.github.com/articles/supported-mediawiki-formats/ ]]  
