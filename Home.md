@@ -4,8 +4,6 @@
 
 [[CMAQ v5.2 Release Notes Generation Guidance | CMAQ v5.2 Documentation]]
 
-[[Code Review Guide| Code Review]]
-
 [[Problems and How They Were Solved| Problems and How They Were Solved]]
 
 ## **Getting Help**
@@ -14,3 +12,6 @@
 [[Demo of Linking to GitHub Elements in Markdown | RefTips]]
 
 [[Link to File in CMAQ wiki | https://intrawiki.epa.gov/amad/index.php/File:SmoothScatter_example.jpeg]]
+
+## **Old, Less Relevant Items** ##
+[[Code Review Guide| Code Review]]
