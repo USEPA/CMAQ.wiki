@@ -46,7 +46,7 @@ The config_cmaq.csh script will automatically generate links to the compatible l
 # Building the CCTM  
 To build the CCTM, navigate to `$CMAQ_HOME/CCTM/scripts`. Then execute the following command:
 ```
-./bldit_cctm.csh [compiler] [_optional: compilerVrsn_]
+./bldit_cctm.csh [compiler] [ optional: compilerVrsn ]
 ```
 You must enter a choice of compiler. This will be passed to config_cmaq.csh to configure your run. Your choices are clear: intel, gcc, or pgi. Starting with CMAQv5.2, you have the option of adding a version number to options. Look in the file
 ```
