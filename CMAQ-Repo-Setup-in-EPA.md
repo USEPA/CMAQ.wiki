@@ -35,7 +35,7 @@ The config_cmaq.csh has long provided a convenient way to set the compiler and l
 You must remove the comment for the line beginning "source /work":
 ```
 #> Apply Specific Module and Library Location Settings for those working inside EPA
- #source /work/MOD3DEV/cmaq_common/cmaq_env.csh  #>>> Comment out if not at EPA
+ source /work/MOD3DEV/cmaq_common/cmaq_env.csh  #>>> Comment out if not at EPA
 ```
 The config_cmaq.csh script will automatically generate links to the compatible libraries and place them in `$CMAQ_HOME/lib`. Every build script is expecting to find the libraries in this path and will create Makefiles to take advantage of it as well. You DO NOT have to run config_cmaq.csh on its own to configure your system. Each build script will run it when building the model.
 
