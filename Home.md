@@ -3,10 +3,10 @@
 
 ## **CMAQ Wiki**
 
-[[Integration Team - Responsibilities and Schedule | CMAQ Integration ]]
-[[CMAQ v5.2 Release Notes Generation Guidance | CMAQ v5.2 Documentation]]
-[[Setting up and Working with the CMAQ Repo | CMAQ Repo Setup in EPA]]
-[[Problems and How They Were Solved| Problems and How They Were Solved]]
+[[Integration Team - Responsibilities and Schedule | CMAQ Integration ]]  
+[[CMAQ v5.2 Release Notes Generation Guidance | CMAQ v5.2 Documentation]]  
+[[Setting up and Working with the CMAQ Repo | CMAQ Repo Setup in EPA]]  
+[[Problems and How They Were Solved| Problems and How They Were Solved]]  
 
 ## **Getting Help**
 [[Wiki Help | https://help.github.com/categories/wiki/]]  
