@@ -1,5 +1,6 @@
 # Background and Motivation  
 One task during most or all CMAQ releases is to disseminate updates to the scripts that build and run the model to the outside user community. Historically, this is done by handing an example script used internally to CMAS and letting them create a streamlined and generalized version to pass to their members. This version has rarely fed back to EPA and informed workflows or design choices internally. As a result, the process of synchronizing functionality between "inside" scripts and "outside" scripts is not only arduous, but grows over time.  
+
 With the release of CMAQv5.2, a concerted effort has been made to synchronize the scripts fully and to take steps to reduce the stressors that lead to divergence in these scripts over time. For example, small inconsistencies in choices of compiler or library versions or even compiler flags can make users within EPA apprehensive about adopting a new build script, even when the updates to that script are important for them to incorporate in order to take advantage of new functionality in the model. In order to alleviate this, the config_cmaq.csh script in the current repository references a common shell script with environment variables so that all users at EPA work with consistent settings.  
 
 # CMAQ Workflows  
