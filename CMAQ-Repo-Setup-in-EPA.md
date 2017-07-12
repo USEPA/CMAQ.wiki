@@ -8,6 +8,8 @@ Other steps have been taken to simplify the steps involved in configuring, compi
 # CMAQ Workflows  
 In discussion with CMAS, it became clear that many users (including non-developers), would benefit from being able to build and run the model directly inside the repository folder structure. However, users and developers at EPA have long avoided this approach as it increases the risk of accidentally making changes to the common source code (e.g. on the master branch). EPA users have generally relied on a "protected" version of the source code existing in one central location in their workspace. They then pull files from that repository and build project files, executables, etc. In this way, the repository itself is untouched. Both of these workflows are now accommodated.  
 
+This wikipage will not go into detail on how to build the model inside the repository structure. For that instruction, please go to the [User Guide | https://github.com/USEPA/CMAQ_Dev/blob/master/DOCS/User_Manual/CMAQ_OGD_quick_start.md]
+
 # Build a CMAQ "Project" Outside of the Repository  
 The bldit_project.csh script has been created to facilitate users who want to build the model and its tools outside of the repository. For EPA users, a minimal number of lines have been added that refer to specific scripts on EPA servers designed to add in the functionality needed to run on the EPA system.
 
