@@ -30,9 +30,7 @@ The title of each note file is up to the user (please make it close to the title
 
 (*for example*) Byun, D.W. and K.L. Schere (2006), Review of governing equations, computational algorithms, and other components of the models-3 Community Multiscale Air Quality (CMAQ) modeling system, Applied Mechanics Review, 59, 51-77.
 
------
-## Internal Records:
-#### Relevant Pull Requests:
+#### Internal EPA Corresponding Pull Requests:
 [PR #20](https://github.com/usepa/cmaq_dev/pulls/20)  
 [PR #32](https://github.com/usepa/cmaq_dev/pulls/32)
 
