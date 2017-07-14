@@ -24,7 +24,7 @@ Importantly, the script will also automatically insert the location of the repos
 Finally, for users inside the EPA, the script will insert job scheduler information in the header of all runscripts so that you do not have to take this step either, although you will have to customize it with your own user and group information. Simply remove the comment for the line beginning "source /work":
 ```
 # Insert Job Scheduler Preface into Run Scripts for those working inside EPA
- source /work/MOD3DEV/cmaq_common/pbs_run.csh  #>>> Comment Out if not at EPA
+ source /work/MOD3DEV/cmaq_common/epa_scheduler.csh  #>>> Comment Out if not at EPA
 ```
 This particular line sets up the runscripts for the PBS scheduler, which is run on Sol. An alternative script for setting up SLURM headers (used on Atmos) does exist and will be implemented. When the Sol system is taken offline, the PBS option will disappear.
 
