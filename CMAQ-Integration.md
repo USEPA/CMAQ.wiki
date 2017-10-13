@@ -6,7 +6,7 @@
 * Decide whether the developer must run standard tests:   
   * Mandatory - compiling (at least one mechanism and one compiler). With debug flags on (check-bounds, uninitialized variables, fpes). Run on small domain. Monitor changes in concentrations and runtime  
   * Ideally – all three compilers and multiple chemical mechanisms. Warnings on.  
-* Periodically run standard test  
+* [[Periodically run standard test | CMAQ Integration Log]] 
 * Guide incremental development of standardize test  
 * Implement release tags  
 * Back up repo on asm  
