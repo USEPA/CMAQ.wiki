@@ -35,7 +35,7 @@ Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision o
 | O3 (ppb)     |    |    |   |  
 | OH (ppb)     |    |    |   |  
 | ASO4J (ug/m3)     |    |    |   |  
-| Elapsed time per day     |   |  |    |  
+| Elapsed time per day     | 1152  | 1261.7 | 1280   |  
   		
 
 Benchmark results reviewed by:  
