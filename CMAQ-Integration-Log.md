@@ -24,9 +24,9 @@ Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision o
  
 | Metric       | Minimum           | Average  | Maximum |  
 | ------------- | ------------- | ------------- | ------------- |   
-| Elapsed time per day     |   |  |    |  
+| Elapsed time per day     | 384  | 457 |  512  |  
   		
-Benchmark results reviewed by: TBD
+Benchmark results reviewed by: HOT Pye. Note that the elapse time per day has significantly increased. Also the same number of processors (32) were requested, previous runs (10/6 and 10/13) used NPCOL*NPROW=8. This one used NPCOL*NPROW=32.
 
 ### Time and date:	2017-10-13 1:00:00 PM  
 Integrator:	H.O.T. Pye  
