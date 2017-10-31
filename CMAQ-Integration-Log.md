@@ -39,3 +39,23 @@ Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision o
   		
 
 Benchmark results reviewed by:  
+
+## Time and date:	2017-10-31 10:00:00 AM  
+Integrator:	H.O.T. Pye  
+Current SHA id: 	a8b8db37668bb8992b70a9c9a5f77dc3a78ff16e 
+Code location:				/work/MOD3DEV/has/benchmarks/CMAQ_REPO20171031  
+Number of PR closed since last test: 	2   
+Overview of closed PRs:	removed duplicate s07tc reaction, updates to compilation/include paths  
+Number of open PR: 	2   
+Filepath: /work/MOD3DEV/has/benchmarks/CMAQ_project20171031   
+Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision of ACONC, n=32): 
+ 
+| Metric       | Minimum           | Average  | Maximum |  
+| ------------- | ------------- | ------------- | ------------- |   
+| O3 (ppb)     |    |    |   |  
+| OH (ppb)     |    |    |   |  
+| ASO4J (ug/m3)     |    |    |   |  
+| Elapsed time per day     |   |  |    |  
+  		
+
+Benchmark results reviewed by: 
