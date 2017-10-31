@@ -8,8 +8,9 @@
 ## Results of integration tests
 |appl|start.time|end.time|xorig|yorig|N|O3.units|O3.min|O3.mean|O3.max|OH.units|OH.min|OH.mean|OH.max|ASO4J.units|ASO4J.min|ASO4J.mean|ASO4J.max|
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|v52_intel_SE52BENCH_20171013|2011-07-14 00:00:00|2011-07-14 23:00:00|798|-1074|192000|ppmV|9.716263e-05|4.086113e-02|1.079542e-01|ppmV|2.131302e-10|8.833469e-08|9.976122e-07|micrograms/m**3|2.007774e-03|2.620556e+00|1.924195e+01|  
-|v52_intel_SE52BENCH_20171006|2011-07-14 00:00:00|2011-07-14 23:00:00|798|-1074|192000|ppmV|9.738040e-05|4.087495e-02|1.081693e-01|ppmV|2.131370e-10|8.847075e-08|9.977788e-07|micrograms/m**3|1.944729e-03|2.631127e+00|1.947323e+01|
+|v52_intel_SE52BENCH_20171031|2011-07-14 00:00:00|2011-07-14 23:00:00|798|-1074|192000|ppmV|9.71624831e-05|4.08610938e-02|1.07955359e-01|ppmV|2.13131540e-10|8.83341286e-08|9.97736151e-07|micrograms/m**3|2.00755754e-03|2.62056481e+00|1.92418060e+01|  
+|v52_intel_SE52BENCH_20171013|2011-07-14 00:00:00|2011-07-14 23:00:00|798|-1074|192000|ppmV|9.71626287e-05|4.08611272e-02|1.07954234e-01|ppmV|2.13130166e-10|8.83346854e-08|9.97612233e-07|micrograms/m**3|2.00777384e-03|2.62055582e+00|1.92419548e+01|  
+|v52_intel_SE52BENCH_20171006|2011-07-14 00:00:00|2011-07-14 23:00:00|798|-1074|192000|ppmV|9.73803981e-05|4.08749535e-02|1.08169332e-01|ppmV|2.13137008e-10|8.84707498e-08|9.97778784e-07|micrograms/m**3|1.94472866e-03|2.63112737e+00|1.94732323e+01|  
 
 ## Log Notes
 ### Time and date:	2017-10-31 10:00:00 AM  
@@ -26,7 +27,7 @@ Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision o
 | ------------- | ------------- | ------------- | ------------- |   
 | Elapsed time per day     | 384  | 457 |  512  |  
   		
-Benchmark results reviewed by: HOT Pye. Note that the elapse time per day has significantly increased. Also the same number of processors (32) were requested, previous runs (10/6 and 10/13) used NPCOL*NPROW=8. This one used NPCOL*NPROW=32.
+Benchmark results reviewed by: HOT Pye. Note that the elapse time per day has significantly increased. Also the same number of processors (32) were requested, previous runs (10/6 and 10/13) used NPCOL*NPROW=8. This one used NPCOL*NPROW=32. Results for O3, OH, and ASO4J were consistent with the previous test.
 
 ### Time and date:	2017-10-13 1:00:00 PM  
 Integrator:	H.O.T. Pye  
