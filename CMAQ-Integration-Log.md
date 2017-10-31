@@ -1,5 +1,11 @@
 # CMAQ Integration Log
 
+|appl|start.time|end.time|xorig|yorig|N|O3.units|O3.min|O3.mean|O3.max|OH.units|OH.min|OH.mean|OH.max|ASO4J.units|ASO4J.min|ASO4J.mean|ASO4J.max|
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|v52_intel_SE52BENCH_20171006|2011-07-14 00:00:00|2011-07-14 23:00:00|798|-1074|192000|ppmV|9.738040e-05|4.087495e-02|1.081693e-01|ppmV|2.131370e-10|8.847075e-08|9.977788e-07|micrograms/m**3|1.944729e-03|2.631127e+00|1.947323e+01|
+|v52_intel_SE52BENCH_20171013|2011-07-14 00:00:00|2011-07-14 23:00:00|798|-1074|192000|ppmV|9.716263e-05|4.086113e-02|1.079542e-01|ppmV|2.131302e-10|8.833469e-08|9.976122e-07|micrograms/m**3|2.007774e-03|2.620556e+00|1.924195e+01|
+
+
 ## Time and date:	2017-10-06 12:00:00 PM  
 Integrator:	H.O.T. Pye  
 Current SHA id: 	ab5066760b8eadd4ea4022e330c2773715a72865  
@@ -12,9 +18,6 @@ Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision o
 
 | Metric       | Minimum           | Average  | Maximum |  
 | ------------- | ------------- | ------------- | ------------- |  
-| O3 (ppb)     |    |    |   |  
-| OH (ppb)     |    |    |   |  
-| ASO4J (ug/m3)     |    |    |   |  
 | Elapsed time per day     |  1152  |  1261.7   |   1280 |  
 
 
@@ -32,9 +35,6 @@ Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision o
  
 | Metric       | Minimum           | Average  | Maximum |  
 | ------------- | ------------- | ------------- | ------------- |   
-| O3 (ppb)     |    |    |   |  
-| OH (ppb)     |    |    |   |  
-| ASO4J (ug/m3)     |    |    |   |  
 | Elapsed time per day     | 1152  | 1261.7 | 1280   |  
   		
 
@@ -42,7 +42,7 @@ Benchmark results reviewed by:
 
 ## Time and date:	2017-10-31 10:00:00 AM  
 Integrator:	H.O.T. Pye  
-Current SHA id: 	a8b8db37668bb8992b70a9c9a5f77dc3a78ff16e 
+Current SHA id: 	a8b8db37668bb8992b70a9c9a5f77dc3a78ff16e   
 Code location:				/work/MOD3DEV/has/benchmarks/CMAQ_REPO20171031  
 Number of PR closed since last test: 	2   
 Overview of closed PRs:	removed duplicate s07tc reaction, updates to compilation/include paths  
@@ -52,9 +52,6 @@ Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision o
  
 | Metric       | Minimum           | Average  | Maximum |  
 | ------------- | ------------- | ------------- | ------------- |   
-| O3 (ppb)     |    |    |   |  
-| OH (ppb)     |    |    |   |  
-| ASO4J (ug/m3)     |    |    |   |  
 | Elapsed time per day     |   |  |    |  
   		
 
