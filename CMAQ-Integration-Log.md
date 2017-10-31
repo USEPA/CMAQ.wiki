@@ -59,3 +59,7 @@ Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision o
 | Elapsed time per day     |  1152  |  1261.7   |   1280 |  
 
 Benchmark results reviewed by:	HOT Pye  
+
+## Future testing
+* Greater detection of extreme changes (current focus on mean state)
+* Larger domain?
