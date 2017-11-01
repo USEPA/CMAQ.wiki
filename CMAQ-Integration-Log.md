@@ -27,7 +27,7 @@ Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision o
 | ------------- | ------------- | ------------- | ------------- |   
 | Elapsed time per day     | 384  | 457 |  512  |  
   		
-Benchmark results reviewed by: HOT Pye. Note that the elapse time per day has significantly increased. Also the same number of processors (32) were requested, previous runs (10/6 and 10/13) used NPCOL*NPROW=8. This one used NPCOL*NPROW=32. Results for O3, OH, and ASO4J were consistent with the previous test.
+Benchmark results reviewed by: HOT Pye. Note that the elapsed time per day has significantly decreased. Although the same number of processors (32) were requested, previous runs (10/6 and 10/13) used NPCOLxNPROW=8. This one used NPCOLxNPROW=32. Results for O3, OH, and ASO4J were consistent with the previous test.
 
 ### Time and date:	2017-10-13 1:00:00 PM  
 Integrator:	H.O.T. Pye  
