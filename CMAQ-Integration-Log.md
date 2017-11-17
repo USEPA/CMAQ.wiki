@@ -15,9 +15,9 @@
 ## Log Notes
 ### Time and date:	2017-11-17 4:00:00 PM  
 Integrator:	H.O.T. Pye  
-Current SHA id: 	   
+Current SHA id: 	c78e9c90c7ccf4527ed63826599f07634e8ab02a     
 Code location:				/work/MOD3DEV/has/benchmarks/CMAQ_REPO20171117  
-Number of PR closed since last test: 	2   (252)
+Number of PR closed since last test: 	2   (252)  
 Overview of closed PRs:	aerosol IC/BC checks improved   
 Number of open PR: 	5   
 Filepath: /work/MOD3DEV/has/benchmarks/CMAQ_project20171117   
