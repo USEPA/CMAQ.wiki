@@ -13,6 +13,22 @@
 |v52_intel_SE52BENCH_20171006|2011-07-14 00:00:00|2011-07-14 23:00:00|798|-1074|192000|ppmV|9.73803981e-05|4.08749535e-02|1.08169332e-01|ppmV|2.13137008e-10|8.84707498e-08|9.97778784e-07|micrograms/m**3|1.94472866e-03|2.63112737e+00|1.94732323e+01|  
 
 ## Log Notes
+### Time and date:	2017-11-17 4:00:00 PM  
+Integrator:	H.O.T. Pye  
+Current SHA id: 	   
+Code location:				/work/MOD3DEV/has/benchmarks/CMAQ_REPO20171117  
+Number of PR closed since last test: 	2   (252)
+Overview of closed PRs:	aerosol IC/BC checks improved   
+Number of open PR: 	5   
+Filepath: /work/MOD3DEV/has/benchmarks/CMAQ_project20171117   
+Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision of ACONC, n=32): 
+ 
+| Metric       | Minimum           | Average  | Maximum |  
+| ------------- | ------------- | ------------- | ------------- |   
+| Elapsed time per day     |   |  |    |  
+  		
+Benchmark results reviewed by:
+
 ### Time and date:	2017-10-31 10:00:00 AM  
 Integrator:	H.O.T. Pye  
 Current SHA id: 	a8b8db37668bb8992b70a9c9a5f77dc3a78ff16e   
