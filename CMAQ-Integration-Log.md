@@ -13,6 +13,22 @@
 |v52_intel_SE52BENCH_20171006|2011-07-14 00:00:00|2011-07-14 23:00:00|798|-1074|192000|ppmV|9.73803981e-05|4.08749535e-02|1.08169332e-01|ppmV|2.13137008e-10|8.84707498e-08|9.97778784e-07|micrograms/m**3|1.94472866e-03|2.63112737e+00|1.94732323e+01|  
 
 ## Log Notes
+### Time and date:	2017-12-21 3:30:00 PM  
+Integrator:	H.O.T. Pye  
+Current SHA id: 	 64b1fa5da04c7525ce4aed3b3430f2f3fc5c366c    
+Code location:				/work/MOD3DEV/has/benchmarks/CMAQ_REPO20171221  
+Number of PR closed since last test: 	1   (merged: 266)  
+Overview of closed PRs:	option to invoke debug flags in makefile at build time   
+Number of open PR: 	4   
+Filepath: /work/MOD3DEV/has/benchmarks/CMAQ_project20171221  
+Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision of ACONC, n=32): 
+ 
+| Metric       | Minimum           | Average  | Maximum |  
+| ------------- | ------------- | ------------- | ------------- |   
+| Elapsed time per day     |   |  |    |  
+  		
+Benchmark results reviewed by:
+
 ### Time and date:	2017-12-01 3:00:00 PM  
 Integrator:	H.O.T. Pye  
 Current SHA id: 	956692f44be40e89f691b03387dff66bd54183a7     
@@ -20,7 +36,7 @@ Code location:				/work/MOD3DEV/has/benchmarks/CMAQ_REPO20171201
 Number of PR closed since last test: 	3   (merged: 257, 258, 255; closed and not merged: 254)  
 Overview of closed PRs:	combine post processing update, save attribute on l2sg, Hay land use   
 Number of open PR: 	4   
-Filepath: /work/MOD3DEV/has/benchmarks/CMAQ_project2017201   
+Filepath: /work/MOD3DEV/has/benchmarks/CMAQ_project20171201   
 Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision of ACONC, n=32): 
  
 | Metric       | Minimum           | Average  | Maximum |  
