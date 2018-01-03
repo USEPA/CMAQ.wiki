@@ -17,13 +17,8 @@ Number of PR closed since last test: 	1   (merged: 266)
 Overview of closed PRs:	option to invoke debug flags in makefile at build time   
 Number of open PR: 	4   
 Filepath: /work/MOD3DEV/has/benchmarks/CMAQ_project20171221  
-Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision of ACONC, n=32): 
- 
-| Metric       | Minimum           | Average  | Maximum |  
-| ------------- | ------------- | ------------- | ------------- |   
-| Elapsed time per day     |   |  |    |  
-  		
-Benchmark results reviewed by:
+Benchmark 7/14 day elapsed time:   512 sec	 	
+Benchmark results reviewed by: Pye, no major changes in O3, OH, or ASO4J  
 
 ### Time and date:	2017-12-01 3:00:00 PM  
 Integrator:	H.O.T. Pye  
@@ -33,13 +28,8 @@ Number of PR closed since last test: 	3   (merged: 257, 258, 255; closed and not
 Overview of closed PRs:	combine post processing update, save attribute on l2sg, Hay land use   
 Number of open PR: 	4   
 Filepath: /work/MOD3DEV/has/benchmarks/CMAQ_project20171201   
-Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision of ACONC, n=32): 
- 
-| Metric       | Minimum           | Average  | Maximum |  
-| ------------- | ------------- | ------------- | ------------- |   
-| Elapsed time per day     |   |  |    |  
-  		
-Benchmark results reviewed by:
+Benchmark 7/14 day elapsed time:   512 sec	 	
+Benchmark results reviewed by: Pye, no major changes in O3, OH, or ASO4J
 
 ### Time and date:	2017-11-17 4:00:00 PM  
 Integrator:	H.O.T. Pye  
@@ -49,13 +39,8 @@ Number of PR closed since last test: 	1   (252)
 Overview of closed PRs:	aerosol IC/BC checks improved   
 Number of open PR: 	5   
 Filepath: /work/MOD3DEV/has/benchmarks/CMAQ_project20171117   
-Benchmark simulation results (SEUS domain-wide, 7/14, digits reflect precision of ACONC, n=32): 
- 
-| Metric       | Minimum           | Average  | Maximum |  
-| ------------- | ------------- | ------------- | ------------- |   
-| Elapsed time per day     |   |  |    |  
-  		
-Benchmark results reviewed by:
+Benchmark 7/14 day elapsed time:   512 sec  	 	
+Benchmark results reviewed by: Pye, slight increases in O3 (40.86 to 40.98 ppb) and OH, slight decrease in ASO4J (2.62 to 2.48 ug/m3 domain-wide average decrease).
 
 ### Time and date:	2017-10-31 10:00:00 AM  
 Integrator:	H.O.T. Pye  
