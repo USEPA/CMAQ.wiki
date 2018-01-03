@@ -6,7 +6,7 @@
 * Provide a record that can be used to determine the influence of code updates
 
 ## Results of integration tests
-[[CSV log of integration test metrics | link to csv info]]
+[[CSV log of integration test metrics | CSV log of integration test metrics]]
 
 ## Log Notes
 ### Time and date:	2017-12-21 3:30:00 PM  
