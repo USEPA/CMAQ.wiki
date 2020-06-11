@@ -49,7 +49,7 @@ Execute the build project script:
  The build script should also automatically compile your CCTM executable after creating the build directory and extracting the source files (i.e. `set MakeFileOnly` is commented out in the build script). This is advantageous since the compiler environment has already been set by config_cmaq.csh. If you decide to compile the executable manually, you will need to set up your environment yourself and ensure it is compatible with the way the Makefile is configured.
 
 # Running the CCTM
- The model is preconfigured to run the CMAQ southeast US (July 1-14, 2011) benchmark case that resides in the common MOD3DEV space (`/work/MOD3DEV/cmaq_bench`). The output will go to `$CMAQ_HOME/data`. Make any customized changes you wish and run the model as usual.
+ The model is preconfigured to run the CMAQ southeast US (July 1-14, 2011) benchmark case that resides in the common MOD3DEV space (`/work/MOD3DATA/SE53BENCH`). The output will go to `$CMAQ_HOME/data`. Make any customized changes you wish and run the model as usual.
 
 # Questions?
  Contact Ben Murphy (murphy.benjamin@epa.gov) if you have concerns or suggestions on how to make the workflow better.
