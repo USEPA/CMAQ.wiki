@@ -26,7 +26,7 @@ Find the appropriate section below.  Copy and fill out the following template wi
 ## Instrumented Models
 
 ## Chemistry
-### *AERO7* monoterpene SOA from photoxodiation
+### [Example based on v5.3 Release Note] *AERO7* monoterpene SOA from photoxodiation
 
 [Havala O. T. Pye](mailto:pye.havala@epa.gov), U.S. Environmental Protection Agency  
 
