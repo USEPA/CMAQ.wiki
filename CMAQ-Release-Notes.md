@@ -30,11 +30,11 @@ Find the appropriate section below.  Copy and fill out the following template wi
 
 [Havala O. T. Pye](mailto:pye.havala@epa.gov), U.S. Environmental Protection Agency  
 
-**Type of update** Science Update      
+**Type of update:** Science Update      
 
-** Release Version, Date ** CMAQv5.3, Aug 2019
+**Release Version, Date:** CMAQv5.3, Aug 2019
 
-**Description**  Monoterpene oxidation accounts for half the organic aerosol in the southeastern U.S. in summer, yet it is significantly underestimated in CMAQv5.2 with *aero6* (Zhang et al. 2018). This update replaces the Odum 2-product monoterpene SOA in *aero6* with updated yields based on more recent 
+**Description:**  Monoterpene oxidation accounts for half the organic aerosol in the southeastern U.S. in summer, yet it is significantly underestimated in CMAQv5.2 with *aero6* (Zhang et al. 2018). This update replaces the Odum 2-product monoterpene SOA in *aero6* with updated yields based on more recent 
 experiments by Saha and Greishop (2016). The new yields are represented using a volatility basis set (VBS) fit and applied to both OH and ozone oxidation 
 of monoterpenes. The fit allows for prompt formation of low-volatility material, which is more consistent with recent observations. No additional 
 chemistry, such as oligomerization, is applied to the prompt yields. This update was implemented in Xu et al. (2018) and additional information is available in their supporting information. Note that 7 VBS bins were used in the implementation of Xu et al. The highest volatility bin was not included in the CMAQ v5.3 implementation as it had very minor contributions to the SOA even under cold conditions with high loadings. 
@@ -42,8 +42,7 @@ chemistry, such as oligomerization, is applied to the prompt yields. This update
 New Species: AMT1-6J, SVMT1-6  
 Deprecated species: ATRP1-2J, SV_TRP1-2
 
-**Significance and Impact**  
-Significantly increases organic aerosol and dry PM<sub>2.5</sub> mass, particularly in summer in the southeast U.S.
+**Significance and Impact:**  Significantly increases organic aerosol and dry PM<sub>2.5</sub> mass, particularly in summer in the southeast U.S.
 Minor increases in mass occur at other times of year, including winter.  
 
 **References**  
@@ -55,8 +54,7 @@ Xu, L., Pye, H. O. T., He, J., Chen, Y., Murphy, B. N., and Ng, N. L.: Experimen
 
 Zhang, H, et al.: Monoterpenes are the largest source of summertime organic aerosol in the southeastern United States, *Proceedings of the National Academy of Sciences*, **115**, 2038-2043, https://doi.org/10.1073/pnas.1717513115, 2018
 
-**Internal PRs**  
-[PR#346](https://github.com/USEPA/CMAQ_Dev/pull/346),
+**Internal PRs:**  [PR#346](https://github.com/USEPA/CMAQ_Dev/pull/346),
 [PR#346](https://github.com/USEPA/CMAQ_Dev/pull/341),
 [PR#346](https://github.com/USEPA/CMAQ_Dev/pull/353),
 [PR#346](https://github.com/USEPA/CMAQ_Dev/pull/335)
