@@ -21,7 +21,7 @@ Find the appropriate section below.  Copy and fill out the following template wi
 **Description**  
 **Significance and Impact**  
 **References**  
-**Internal PR** [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
+**Internal PRs** [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
 
 ## Instrumented Models
 
@@ -53,7 +53,7 @@ Xu, L., Pye, H. O. T., He, J., Chen, Y., Murphy, B. N., and Ng, N. L.: Experimen
 
 Zhang, H, et al.: Monoterpenes are the largest source of summertime organic aerosol in the southeastern United States, *Proceedings of the National Academy of Sciences*, **115**, 2038-2043, https://doi.org/10.1073/pnas.1717513115, 2018
 
-**Internal PR**  
+**Internal PRs**  
 [PR#346](https://github.com/USEPA/CMAQ_Dev/pull/346),
 [PR#346](https://github.com/USEPA/CMAQ_Dev/pull/341),
 [PR#346](https://github.com/USEPA/CMAQ_Dev/pull/353),
