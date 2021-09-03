@@ -1,4 +1,3 @@
-# CMAQv6.0 Release Notes 
 ## Table of Contents
 * [Template](#Template)
 * [Instrumented Models](#Instrumented-Models)
@@ -18,6 +17,7 @@ Find the appropriate section below.  Copy and fill out the following template wi
 ### Title
 [Contact name](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update** [examples: bug fix, science update, documentation, new feature]  
+**Release Version/Date**  
 **Description**  
 **Significance and Impact**  
 **References**  
@@ -26,11 +26,13 @@ Find the appropriate section below.  Copy and fill out the following template wi
 ## Instrumented Models
 
 ## Chemistry
-### [Example based on v5.3 Release Note] *AERO7* monoterpene SOA from photoxodiation
+### *AERO7* monoterpene SOA from photoxodiation
 
 [Havala O. T. Pye](mailto:pye.havala@epa.gov), U.S. Environmental Protection Agency  
 
 **Type of update** Science Update      
+
+** Release Version, Date ** CMAQv5.3, Aug 2019
 
 **Description**  Monoterpene oxidation accounts for half the organic aerosol in the southeastern U.S. in summer, yet it is significantly underestimated in CMAQv5.2 with *aero6* (Zhang et al. 2018). This update replaces the Odum 2-product monoterpene SOA in *aero6* with updated yields based on more recent 
 experiments by Saha and Greishop (2016). The new yields are represented using a volatility basis set (VBS) fit and applied to both OH and ozone oxidation 
