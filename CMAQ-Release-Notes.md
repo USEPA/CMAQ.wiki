@@ -30,6 +30,14 @@ Find the appropriate section below.  Copy and fill out the following template wi
 ## Transport Processes
 
 ## Air-Surface Exchange
+### New Aerosol Deposition Model (aero_depv)
+[Jon Pleim](mailto:pleim.jon@epa.gov), U.S. Environmental Protection Agency  
+**Type of update:** Science Update
+**Release Version/Date:** CMAQv5.4  
+**Description**  
+**Significance and Impact**  
+**References**  
+**Internal PRs** [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
 
 ## Emissions Updates
 
