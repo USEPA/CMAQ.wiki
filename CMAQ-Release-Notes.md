@@ -1,19 +1,6 @@
-## Table of Contents
-* [Template](#Template)
-* [Instrumented Models](#Instrumented-Models)
-* [Chemistry](#Chemistry)
-* [Transport Processes](#Transport-Processes)
-* [Air-Surface Exchange](#Air-Surface-Exchange)
-* [Emissions Updates](#Emissions-Updates)
-* [Process Analysis](#Process-Analysis)
-* [Structural Improvement](#Structural-Improvement)
-* [Diagnostic Options](#Diagnostic-Options)
-* [Pre-processors, Post-processors, and Utilities](Pre-processors-Post-processors-and-Utilities)
-
-***
-
 ## Template
-Find the appropriate section below.  Copy and fill out the following template with the information about your code change. 
+Find the appropriate section below.  Copy and fill out the following template with the information about your code change. Feel free to add additional topics or subtopics to improve the overall organization. 
+
 ### Title
 [Contact name](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update** [examples: bug fix, science update, documentation, new feature]  
@@ -24,13 +11,19 @@ Find the appropriate section below.  Copy and fill out the following template wi
 **Internal PRs** [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
 
 ## Instrumented Models
+### CMAQ-ISAM
+### CMAQ-DDM-3D
 
 ## Chemistry
+### Gas Phase Chemistry
+### Aerosol Dynamics and Chemistry
+### Aqueous Chemistry, Scavenging and Wet Deposition
 
 ## Transport Processes
 
-## Air-Surface Exchange
-### New Aerosol Deposition Model (aero_depv)  
+## Dry Deposition/Air-Surface Exchange
+### M3DRY
+#### New Aerosol Deposition Model (aero_depv)  
 [Jon Pleim](mailto:pleim.jon@epa.gov), U.S. Environmental Protection Agency  
 **Type of update:** Science Update  
 **Release Version/Date:** CMAQv5.4  
@@ -44,7 +37,15 @@ Pleim, J., Ran, L., Saylor, R. Willison, J., Binkowski, F. 2022. A New Aerosol D
 
 **Internal PRs** [PR#842](https://github.com/USEPA/CMAQ_Dev/pull/842) 
 
+### STAGE
+
 ## Emissions Updates
+### DESID
+### Biogenic Emissions
+#### MEGAN
+#### BEIS
+### Lightning Emissions
+### Sea Spray Emissions
 
 ## Process Analysis
 
@@ -52,4 +53,18 @@ Pleim, J., Ran, L., Saylor, R. Willison, J., Binkowski, F. 2022. A New Aerosol D
 
 ## Diagnostic Options
 
-## Pre-processors, Post-processors, and Utilities
+## Pre-processors and Utilities
+### MCIP
+### ICON
+### BCON
+### create_OMI
+### create_ebi
+### inline_phot_preproc
+
+## Post-processors
+### calc_tmetric
+### combine
+### hr2day
+### sitecmp
+### sitecmp_dailyo3
+
