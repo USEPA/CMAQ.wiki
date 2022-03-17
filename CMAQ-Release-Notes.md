@@ -133,6 +133,18 @@ This update to STAGE has three primary parts:
 #### BEIS
 ### Lightning Emissions
 ### Sea Spray Emissions
+### Windblown Dust Emissions 
+[Jeff Willison](mailto:willison.jeffrey@epa.gov), U.S. Environmental Protection Agency  
+**Type of update:** Science Update  
+**Release Version/Date:** CMAQv5.4  
+**Description**  
+Several updates have been made to the windblown dust routine for CMAQ 5.4. The module has been updated to include additional PX soil texture information from WRF when available. The fugitive dust subroutines tfabove.F and tfbelow.F have been removed, since these were not originally intended to be used with windblown dust sources. 
+
+The option of using BELD3 as a windblown dust input has been deprecated. BELD3 is outdated and in CMAQ 5.3 the windblown dust module did not support BELD4 or BELD5. Beginning in CMAQ 5.4 the necessary land use information for windblown dust is taken from MCIP input files or WRF. For CMAQ 5.4 we strongly recommend the use of WRFv4.1+ and the PX LSM when enabling windblown dust emissions. All of these changes act to significantly increase windblown dust emissions.
+
+
+**References**  
+**Internal PRs** [PR #887](https://github.com/USEPA/CMAQ_Dev/pull/877)
 
 ## Process Analysis
 
