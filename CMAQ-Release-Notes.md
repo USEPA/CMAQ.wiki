@@ -49,13 +49,17 @@ WHERE ( szone .LT. 0.001 ) szone = 0.0  ! ensure values are greater than 0.001
 
 Third change:
 
-The simple halogen chemistry is activated when OPEN+SURF value in any grid-cell > 0.001; otherwise it is inactive. When the simple halogen chemistry is active, halogen mediated ozone loss occurs with a prescribed first order rate constant. In the existing implementation, the prescribed first order rate constant does not vary with the values of OPEN+SURF. Values of OPEN+SURF is 1.0 over open ocean; however, values can be less than 1.0 near coastal areas. In the updated implementation, the prescribed first order rate constant is multiplied by the value of OPEN+SURF to account for the halogen mediated ozone loss. The full extent of the halogen mediated ozone loss occurs over open ocean since OPEN+SURF = 1.0 over such areas. In contrast, impact of the halogen mediated ozone loss is reduced over coastal areas since OPEN+SURF < 1.0 over such areas.
+The condensed halogen chemistry is activated when OPEN+SURF value in any grid-cell > 0.001; otherwise it is inactive. When the condensed halogen chemistry is active, halogen mediated ozone loss occurs with a prescribed first order rate constant. In the existing implementation, the prescribed first order rate constant does not vary with the values of OPEN+SURF. Values of OPEN+SURF is 1.0 over open ocean; however, values can be less than 1.0 near coastal areas. In the updated implementation, the prescribed first order rate constant is multiplied by the value of OPEN+SURF to account for the halogen mediated ozone loss. The full extent of the halogen mediated ozone loss occurs over open ocean since OPEN+SURF = 1.0 over such areas. In contrast, impact of the halogen mediated ozone loss is reduced over coastal areas since OPEN+SURF < 1.0 over such areas. SEAICE can be present in some grid-cells. The presence of SEAICE was previously used to simply turn-on or turn-off the condensed halogen chemistry. It is now included in the calculation of the halogen mediated rate constant.
 
-Existing implementation of the simple halogen chemistry:
-k = prescribed first order halogen mediated rate constant
+Existing implementation of the condensed halogen chemistry:
+k = prescribed first order halogen mediated rate constant when OPEN+SURF > 0.001 and no SEAICE is present.
+k = 0 when OPEN+SURF = < 0.001 or SEAICE is present
 
-Updated implementation of the simple halogen chemistry:
-k = (OPEN+SURF) × prescribed first order halogen mediated rate constant 
+Updated implementation of the condensed halogen chemistry:
+Fractional seawater surface area = maximum (0.0, OPEN + SURF - SEAICE)
+k = Fractional seawater surface area × prescribed first order halogen mediated rate constant
+k = 0 when OPEN+SURF = < 0.001
+
 
 **Significance and Impact**  
 
