@@ -53,12 +53,11 @@ The condensed halogen chemistry is activated when OPEN+SURF value in any grid-ce
 
 Existing implementation of the condensed halogen chemistry:
 k = prescribed first order halogen mediated rate constant when OPEN+SURF > 0.001 and no SEAICE is present.
-k = 0 when OPEN+SURF = < 0.001 or SEAICE is present
+k = 0 when OPEN+SURF ≤ 0.001 or SEAICE is present
 
 Updated implementation of the condensed halogen chemistry:
-Fractional seawater surface area = maximum (0.0, OPEN + SURF - SEAICE)
-k = Fractional seawater surface area × prescribed first order halogen mediated rate constant
-k = 0 when OPEN+SURF = < 0.001
+k = (OPEN + SURF - SEAICE) × prescribed first order halogen mediated rate constant when OPEN+SURF > 0.001
+k = 0 when OPEN+SURF ≤ 0.001
 
 
 **Significance and Impact**  
