@@ -12,8 +12,22 @@ Find the appropriate section below.  Copy and fill out the following template wi
 
 ## Instrumented Models
 ### CMAQ-ISAM
-### CMAQ-DDM-3D
+[Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
+**Type of update** science update  
+**Release Version/Date** CMAQv5.4
+**Description**  
+**Significance and Impact**  
+**References**  
+**Internal PRs** [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
 
+### CMAQ-DDM-3D
+[Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
+**Type of update** science update  
+**Release Version/Date** CMAQv5.4
+**Description**  
+**Significance and Impact**  
+**References**  
+**Internal PRs** [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
 ## Chemistry
 ### Gas Phase Chemistry
 
