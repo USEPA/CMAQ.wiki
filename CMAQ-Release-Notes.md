@@ -14,7 +14,7 @@ Find the appropriate section below.  Copy and fill out the following template wi
 ### CMAQ-ISAM
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update** science update  
-**Release Version/Date** CMAQv5.4
+**Release Version/Date** CMAQv5.4 
 **Description**  
 **Significance and Impact**  
 **References**  
@@ -23,7 +23,7 @@ Find the appropriate section below.  Copy and fill out the following template wi
 ### CMAQ-DDM-3D
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update** science update  
-**Release Version/Date** CMAQv5.4
+**Release Version/Date** CMAQv5.4 
 **Description**  
 **Significance and Impact**  
 **References**  
