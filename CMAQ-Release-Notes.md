@@ -15,10 +15,24 @@ Find the appropriate section below.  Copy and fill out the following template wi
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update** science update  
 **Release Version/Date** CMAQv5.4  
-**Description**  
+**Description**
+The changes to ISAM include the added flexibility for the user to define how secondarily formed gaseous species are assigned to sources of parent reactants. Previously, daughter products were always assigned equally among the parents. However, in some applications, particularly in O3 apportionment, other assignment schemes are desired and requested by the users. The following options are now available in CMAQ-ISAM:
+
+Option 1. Equal assignment (previous version).
+
+Option 2. If parent reactants include the species NO, NO2, NO3, HONO, or ANO3, assignment to these sources only.  Reactions without these species proceed with equal assignment.
+
+Option 3. Option 2 with species list expanded to include reactive VOC species and radicals. Reactions without these species proceed with equal assignment.
+
+Option 4. If parent reactants include the reactive VOC species and radicals, assignment to these sources only.  Reactions without these species proceed with equal assignment.
+
+Option 5. Assignment is based on the ratio of production H2O2 to production HNO3. Reactions without the nitrogen species listed above and reactive VOCs proceed with equal assignment.
+
+Additionally, the transitional value for Option 5 is also customizable (default is PH2O2/PHNO3=0.35).  
+
 **Significance and Impact**  
 **References**  
-**Internal PRs** [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
+**Internal PRs** [PR#473], [PR#571], [PR#579], [PR#620], [PR#644], [PR#649], [PR#650], [PR#655], [PR#661], [PR#657], [PR#676], [PR#699], [PR#778], (https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
 
 ### CMAQ-DDM-3D
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
