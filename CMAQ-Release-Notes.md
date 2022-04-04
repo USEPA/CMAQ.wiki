@@ -134,8 +134,11 @@ Two different model simulations were completed using the existing and updated im
 Dimethyl sulfide (DMS) chemistry was previously added in the hemispheric CMAQ model. The details of the chemistry, emissions and theirs impact on model results over the Northern Hemisphere are described in Zhao et al. (2021). Here, DMS chemistry is combined with cb6r5 chemical mechanism and implemented into the regional CMAQ model. The DMS chemistry consists of 2 chemical reactions wih OH, 1 reaction with NO3, and 1 reaction with Cl. 
 
 DMS + OH = SO2 + MEO2 + FORM (abstraction channel)
+
 DMS + OH = 0.75 × SO2 + 0.25 × MSA + MEO2 (addition channel)
+
 DMS + NO3 = SO2 + HNO3 + MEO2 + FORM
+
 DMS + Cl = 0.86 × SO2 + 0.14 × MSA + MEO2 + 0.45 × FORM + 0.45 × HCl + 0.55 ×ClO
 
 These reactions produce SO2 which is then oxidized into sulfate via gas-phase and aqueous-phase chemical reactions. DMS emissions from ocean are calculated using the gas transfer velocity and climatological DMS concentrations in seawater reported by Lana et al. (2011).
