@@ -62,7 +62,7 @@ A simple halogen mediated first order ozone loss was previously developed by usi
 
 k_O3 (P)=〖min⁡( 2.0×10〗^(-06), 〖6.7006×10〗^(-11)  e^(10.7435×P)+ 〖3.4153×10〗^(-8)  e^(-0.6713×P))
 
-k_O3 (P)=〖min⁡( 2.0×10^(-06), 〖6.7006×10〗^(-11)  e^(10.7435×P)+ 〖3.4153×10〗^(-8)  e^(-0.6713×P))
+k_O3 (P)=min⁡( 2.0×10E(-06), 6.7006×10E-11 exp(10.7435×P)+ (3.4153×10E-8 exp(-0.6713×P))
 
 Where kO3 (s-1) is the first-order rate constant and P is the atmospheric pressure (atm). It is applied to grid-cells over oceanic areas. The revised halogen mediated first-order rate constant for ozone loss is lower than the previous value.
 
