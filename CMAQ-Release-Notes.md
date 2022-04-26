@@ -218,7 +218,9 @@ Two aerosol deposition options have been added that better capture the observed 
 The aerosol deposition options can be selected in the run script by setting the following environmental variables to Y:
 
 `setenv CTM_STAGE_P22 N       #> Pleim et al. 2022 Aerosol deposition model [default: N]`
+
 `setenv CTM_STAGE_E20 Y       #> Emerson et al. 2020 Aerosol deposition model [default: Y]`
+
 `setenv CTM_STAGE_S22 N       #> CMAQ v5.3 Aerosol deposition model [default: N]`
 
 
