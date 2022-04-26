@@ -216,9 +216,10 @@ The STAGE option in CMAQ v5.4 now allows the user to specify key land use parame
 Two aerosol deposition options have been added that better capture the observed relationship between the observed aerosol dry deposition velocity and particle diameter. The Emerson et al. 2020 option has been made the default in STAGE and results in PM2.5 concentrations similar to the STAGE CMAQ v5.3 scheme while the Pleim et al. 2022 option results in a higher rates of aerosol deposition in the J mode and results in lower ambient PM2.5 concentrations.  
 
 The aerosol deposition options can be selected in the run script by setting the following environmental variables to Y:
-setenv CTM_STAGE_P22 N       #> Pleim et al. 2022 Aerosol deposition model [default: N]
-setenv CTM_STAGE_E20 Y       #> Emerson et al. 2020 Aerosol deposition model [default: Y]
-setenv CTM_STAGE_S22 N       #> CMAQ v5.3 Aerosol deposition model [default: N]
+
+<setenv CTM_STAGE_P22 N       #> Pleim et al. 2022 Aerosol deposition model [default: N]>
+<setenv CTM_STAGE_E20 Y       #> Emerson et al. 2020 Aerosol deposition model [default: Y]>
+<setenv CTM_STAGE_S22 N       #> CMAQ v5.3 Aerosol deposition model [default: N]>
 
 
 This update to STAGE has 5 primary parts:
