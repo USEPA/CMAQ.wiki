@@ -168,7 +168,24 @@ Existing ocean files will not work with the DMS chemistry; new ocean files with 
 
 **Internal PRs** [PR#888](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
 
-### Aerosol Dynamics and Chemistry
+### The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) Version 1.0
+[Havala O. T. Pye](mailto:pye.havala@epa.gov), U.S. Environmental Protection Agency  
+**Type of update:** Science Update  
+**Release Version/Date:** CMAQv5.4  
+**Description:**  The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) builds on the history of the Regional Atmospheric Chemistry Mechanism, Version 2 (RACM2) and aims to couple gas- and particle-phase chemistry by treating the entire pool of atmospheric reactive organic carbon (ROC) relevant to present-day emissions. CRACMM species were developed to represent the total emissions of ROC, considering the OH reactivity, ability to form ozone and secondary organic aerosol (SOA), and other properties of individual emitted compounds. The chemistry of CRACMM, which includes autoxidation, multigenerational oxidation, and the treatment of semivolatile and intermediate volatility compounds, was built using a variety of sources including literature and other mechanisms (MCM, GECKO, and SAPRC18/mechgen). Compared to RACM2, the number of traditional volatile organic carbon species is reduced and the number of oxygenated and semivolatile to intermediate volatility precursors are increased in the mechanism. In addition, explicit hazardous air pollutants (toluene; 1,3-butadiene; and acrolein) are added to better characterize exposures relevant for human health. The development of CRACMM is described by Pye et al. and the application of CRACMM within CMAQ to the northeast U.S. in summer 2018 as well as comparison with other mechanisms is presented by Place et al. In conjunction with the release of base CRACMM version 1.0 in CMAQv5.4, CRACMM1-AMORE is being distributed as a branch in the [CMAQ github repository](https://github.com/USEPA/CMAQ). CRACMM-AMORE replaces the base isoprene chemistry of CRACMMv1 with a graph theory-based condensation of a detailed isoprene mechanism and is documented in work by Wiser et al.
+
+Supporting data for CRACMM, including information on how to map emissions to the mechanism, will be available in a [CRACMM github repository](https://github.com/USEPA/CRACMM) .
+
+**Significance and Impact:**  CRACMM couples SOA formation with radical chemistry and updates the representation of a number of chemical systems. CRACMM is being released as a research mechanism so that it may undergo testing in various applications with the aim of making it the default chemistry option in the future. A fact sheet describing the CRACMM effort is available on [EPA's CMAQ website](https://www.epa.gov/cmaq/cmaq-fact-sheets).
+
+**References:**  
+1. Pye, H., B. Place, B. Murphy, K. Seltzer, C. Allen, I. Piletic, E. D'Ambro, R. Schwantes, M. Coggon, S. Farrell, E. Saunders, L. Xu, G. Sarwar, W. Hutzell, K. Foley, G. Pouliot and W. Stockwell, Linking Gas, Particulate, and Toxic Endpoints to Air Emissions In The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) version 1.0, in preparation for Atmospheric Chemistry and Physics.
+2. Place, B, K. Seltzer, C. Allen, B. Murphy, K. Appel, I. Piletic, E. D'Ambro, R. Schwantes, M. Coggon, S. Farrell, E. Saunders, L. Xu, G. Sarwar, W. Hutzell, W. Stockwell, A. Torres-Vazquez, J. Pleim and H. Pye, Application of the Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) to simulation of air quality in the Northeast USA, in preparation for Atmospheric Chemistry and Physics.
+3. Wiser, F., B. Place, H. Pye, and V. F. McNeill, Development and application of the AMORE isoprene chemistry condensation, in preparation for Geoscientific Model Development.
+
+**Internal PRs:** [PR#908](https://github.com/USEPA/CMAQ_Dev/pull/908) 
+
+### Aerosol Dynamics
 ### Aqueous Chemistry, Scavenging and Wet Deposition
 
 ## Transport Processes
