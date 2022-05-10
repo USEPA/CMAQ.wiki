@@ -18,9 +18,10 @@ CMAQ is being updated more frequently to provide bug fixes to the community in a
 CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancements and new features.
 
 #### CMAQv5.4 System Updates
-
+* 
 
 #### New Features and Processes in v5.4
+* 
 
 #### Further information on v5.4
 * CMAQv5.4 Fact Sheet 
