@@ -17,42 +17,10 @@ CMAQ is being updated more frequently to provide bug fixes to the community in a
 ## Do I need to update from v5.3.3 to v5.4?
 CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancements and new features.
 
-#### Aerosols and Gas Chemistry Updates in v5.4
-* Research version of the Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM)
-* Minor updates to the aerosol microphysics in aero7
-* Updates to simple halogen chemistry in CB6 (cb6r5_ae7_aq), reducing ozone loss along coastlines
-* Updates to detailed halogen chemistry (cb6r5m_ae7_aq)
-* Streamlined chemical mechanism generation process
-* Update from Cb6 revision 3 to revision 5 (cb6r3 -- > cb6r5)
-	
-#### Dry Deposition Updates in v5.4
-* M3DRY
-  * New treatment of aerosol deposition within M3DRY based on Pleim et al. 2022 scheme
-* STAGE
-  * Added flexibility within STAGE by including three science options for treating aerosol deposition: 
-  * Emerson et al. 2022 scheme (default)
-  * Pleim et al. 2022 scheme 
-  * STAGE CMAQv5.3.3 scheme
+#### CMAQv5.4 System Updates
 
-#### Biogenics and Land Use Updates in v5.4
-* BEIS
-  * Updated to version 4 which requires fewer input files (no bioseason file)
-* BELD 
-  * Land use data have been updated to BELD version 6.  The combination of BEIS4 and BELD6 improves isoprene performance compared to observations
-* MEGAN
-  * CMAQv5.4 and beyond will now support online biogenic emissions from the Model of Emissions of Gases and Aerosols from Nature (MEGAN) version 3.2 as an alternative to the BEIS model for biogenic VOCs and soil NO
-  * Two different algorithms for soil NO are supported in the CMAQ implementation of MEGAN3.2.
 
-#### Coupled and Instrumented Models in v5.4
-* WRF-CMAQ: Streamlined build process for the WRFv4.4+ with CMAQv5.4+
-* CMAQ-ISAM: Source Apportionment of all gas and particle species with new options for gas-phase attribution
-* CMAQ-DDM: Automatic inline Jacobian generation to improve compatibility with more gas chemistry mechanisms.  Now fully integrated with the base model as a compile time option. 
-
-#### Diagnostics and Tools in v5.4
-* New online budget tool: Tracks hourly mass changes for every species through all chemical processes
-* DESID: Update offers greater flexibility and more robust error checking
-* Explicit and Lumped air quality Model Output (ELMO) Synthesizer: Streamlines the definition, calculation, and maintenance of over 170 aggregate particulate matter parameters online in CMAQ
-* AMETv1.5: New analysis scripts on both the MET and AQ sides of AMET; new and improved interactive scripts; improved error checking; various bug fixes
+#### New Features and Processes in v5.4
 
 #### Further information on v5.4
 * CMAQv5.4 Fact Sheet 
