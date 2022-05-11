@@ -392,7 +392,7 @@ Lastly, a bug was corrected that was causing low erodibility values and dust emi
 
 
 **References**  
-**Internal PRs** [PR #887](https://github.com/USEPA/CMAQ_Dev/pull/877)
+**Internal PRs** [PR #877](https://github.com/USEPA/CMAQ_Dev/pull/877)
 
 ## Process Analysis
 
