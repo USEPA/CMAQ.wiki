@@ -423,7 +423,7 @@ Lastly, a bug was corrected that was causing low erodibility values and dust emi
 ### sitecmp
 ### sitecmp_dailyo3
 
-## UTILities
+## Utilities
 
 ### create_ebi and inline_phot_preproc
 
@@ -434,3 +434,4 @@ Lastly, a bug was corrected that was causing low erodibility values and dust emi
 **Significance and Impact**  None, but allows to more efficiently use the CMAQ repository on Windows and Macintosh operating systems.      
 **Internal PRs** [PR#899](https://github.com/USEPA/CMAQ_Dev/pull/899) 
 
+## Bugfixes
