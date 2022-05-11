@@ -51,7 +51,7 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 1. The exact species available per Tagclass depends on the chemical mechanism and the name-lists used.
 
 **Significance and Impact** Based on the chemical mechanism used, the new tagclasses allow simulating how the emissions source contribute to concentrations and deposition of HAPS in air toxic assessments.     
-**Internal PRs** [PR#887](https://github.com/USEPA/CMAQ_Dev/pull/887), [PR#773](https://github.com/USEPA/CMAQ_Dev/pull/773), [PR#669](https://github.com/USEPA/CMAQ_Dev/pull/699) 
+**Internal PRs** [PR#887](https://github.com/USEPA/CMAQ_Dev/pull/887), [PR#773](https://github.com/USEPA/CMAQ_Dev/pull/773), [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699) 
 ### CMAQ-DDM-3D
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update** science update  
