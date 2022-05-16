@@ -200,6 +200,23 @@ Supporting data for CRACMM, including information on how to map emissions to the
 **Internal PRs:** [PR#908](https://github.com/USEPA/CMAQ_Dev/pull/908) 
 
 ### Aerosol Dynamics
+
+### Two-Moment Option for Particle Coagulation
+[Contact name](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update** [examples: bug fix, science update, documentation, new feature]  
+**Release Version/Date**  CMAQv5.4
+
+**Description**  
+The current three-moment approach for modeling coagulation for the Aitken and Accumulation modes (intermodal and intramodal coagulation) was found to be inconsistent with sectional and particle-resolved approaches via box modeling. A two-moment approach was documented by Whitby et al. (1991) and is implemented here as a default option.
+
+**Significance and Impact**  
+Minimal change to PM concentration predictions or code structure. Non-negligible impact on fine-mode particle sizes and number concentrations.
+
+**References**  
+Whitby, McMurry, Shankar, and Binkowski. Modal Aerosol Dynamics Modeling, Report to the Atmospheric Research and Exposure Assessment Laboratory, US EPA, 1991.
+
+**Internal PRs** [PR#879](https://github.com/USEPA/CMAQ_Dev/pull/879) 
+
 ### Aqueous Chemistry, Scavenging and Wet Deposition
 
 ## Transport Processes
