@@ -199,11 +199,11 @@ Supporting data for CRACMM, including information on how to map emissions to the
 
 **Internal PRs:** [PR#908](https://github.com/USEPA/CMAQ_Dev/pull/908) 
 
-### Aerosol Dynamics
+## Aerosol Dynamics
 
 ### Two-Moment Option for Particle Coagulation
-[Contact name](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update** [examples: bug fix, science update, documentation, new feature]  
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update** bug fix/science update 
 **Release Version/Date**  CMAQv5.4
 
 **Description**  
