@@ -217,6 +217,21 @@ Whitby, McMurry, Shankar, and Binkowski. Modal Aerosol Dynamics Modeling, Report
 
 **Internal PRs** [PR#879](https://github.com/USEPA/CMAQ_Dev/pull/879) 
 
+### Sulfuric Acid Conservation in VOLINORG
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update** bug fix
+**Release Version/Date**  CMAQv5.4
+
+**Description**  
+The current implementation of sulfuric acid mass transfer from the gas to particle phase in the VOLINORG subroutine assumes that the sulfuric acid concentration leaving the subroutine equals the concentration calculated using a pseudo-steady-state assumption with the gas production rate divided by the condensation sink. This concentration could be higher or lower than the abundance of sulfuric acid predicted after execution of the chemistry model, so sulfur is not conserved. Since H2SO4 at the beginning of VOLINORG already has the gas-phase production in it from the chemistry module, a more conservative approach is now used, equivalent to:
+H2SO4_FINAL = H2SO4_INITIAL - [Change in ASO4]* MWSO4/MWH2SO4.
+
+**Significance and Impact**  
+Differences in sulfuric acid concentrations at the surface up to a factor of 100, but these are always during cases where the absolute concentration is below 0.1 ug m-3. Generally dry and wet deposition decrease, but not by large amounts when run on the Southeast benchmark case. 
+
+**References**  
+**Internal PRs** [PR#636](https://github.com/USEPA/CMAQ_Dev/pull/636) 
+
 ### Aqueous Chemistry, Scavenging and Wet Deposition
 
 ## Transport Processes
