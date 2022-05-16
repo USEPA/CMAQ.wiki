@@ -199,9 +199,9 @@ Supporting data for CRACMM, including information on how to map emissions to the
 
 **Internal PRs:** [PR#908](https://github.com/USEPA/CMAQ_Dev/pull/908) 
 
-## Aerosol Dynamics
+### Aerosol Dynamics
 
-### Two-Moment Option for Particle Coagulation
+#### Two-Moment Option for Particle Coagulation
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update** bug fix/science update 
 **Release Version/Date**  CMAQv5.4
@@ -217,7 +217,7 @@ Whitby, McMurry, Shankar, and Binkowski. Modal Aerosol Dynamics Modeling, Report
 
 **Internal PRs** [PR#879](https://github.com/USEPA/CMAQ_Dev/pull/879) 
 
-### Sulfuric Acid Conservation in VOLINORG
+#### Sulfuric Acid Conservation in VOLINORG
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update** bug fix
 **Release Version/Date**  CMAQv5.4
@@ -232,7 +232,7 @@ Differences in sulfuric acid concentrations at the surface up to a factor of 100
 **References**  
 **Internal PRs** [PR#636](https://github.com/USEPA/CMAQ_Dev/pull/636) 
 
-## Aqueous Chemistry, Scavenging and Wet Deposition
+### Aqueous Chemistry, Scavenging and Wet Deposition
 
 ## Transport Processes
 
