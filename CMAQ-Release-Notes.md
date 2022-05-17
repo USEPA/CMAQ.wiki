@@ -561,9 +561,13 @@ Lastly, a bug was corrected that was causing low erodibility values and dust emi
 **Description** 
 Introduction of the Autochem utility script that processes new chemical mechanism files, including EBI files if necessary, for user-defined mechanisms when mech.def and chemcial namelist files are provided. The script executes utilities that are already present in the CMAQ repo including chemmech and create_ebi. It also copies and transfers files among directories that are used for driving the utilities. 
 
-The purpose of Autochem is to reduce the burden of introducing new chemical mechanisms to CMAQ. 
+The purpose of Autochem is to reduce the burden of introducing new chemical mechanisms to CMAQ. The script can be executed as part of the bldit_cctm.csh script. Just uncomment the line containing:  
+set build_mech  
+By default, the script will copy any new mechanism files produced back into the CMAQ repo so they can be used in the future. If there are existing mechanism files there that you would like to overwrite, uncomment  
+set clobber_mech  
 
 **Significance and Impact**  None, but allows to more efficiently use the CMAQ repository.
+
 **Internal PRs** [PR#643](https://github.com/USEPA/CMAQ_Dev/pull/643) 
 
 ## Bugfixes
