@@ -515,10 +515,48 @@ Lastly, a bug was corrected that was causing low erodibility values and dust emi
 **Internal PRs** [PR #877](https://github.com/USEPA/CMAQ_Dev/pull/877)
 
 ## Process Analysis
+### Introduction of Budget Reporting Tool
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Feature
+**Release Version/Date**: CMAQv5.4  
+**Description**: 
+The existing Process Analysis module outputs process rates for variables or families of variables on a gridded domain. The Budget Reporting Tool added here outputs as a text file, the domain-wide process rates and total abundance change for every variable or family requested by the user in the CMAQ_Control_Misc.nml file.
+
+Output is produced for every output time step (generally hourly). Units for both gases and particles are in kilograms.
+  
+**Significance and Impact**: No impact on results for the cases tested.  
+**References**: N/A  
+**Internal PRs** [PR#810](https://github.com/USEPA/CMAQ_Dev/pull/810), [PR#634](https://github.com/USEPA/CMAQ_Dev/pull/634), [PR#669](https://github.com/USEPA/CMAQ_Dev/pull/669)  
+
 
 ## Structural Improvements
+### Improvement of Logfile output and error reporting
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: minor bug fixes and log improvements  
+**Release Version/Date**: CMAQv5.4  
+**Description**: 
+- Propagated SHA ID from git repository to configuration file and execution ID to support versioning and matching code state to results.
+- Propagated (mostly documentation) improvements to v5.4 branch from existing v5.3 release branch. 
+- Added M3EXIT output to Main logfile to improve discoverability.
+  
+**Significance and Impact**: No impact on results for the cases tested.  
+**References**: N/A  
+**Internal PRs** [PR#639](https://github.com/USEPA/CMAQ_Dev/pull/639), [PR#637](https://github.com/USEPA/CMAQ_Dev/pull/637), [PR#769](https://github.com/USEPA/CMAQ_Dev/pull/769)  
 
 ## Diagnostic Options
+### Improvement of Logfile output and error reporting
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: minor bug fixes and log improvements  
+**Release Version/Date**: CMAQv5.4  
+**Description**: 
+- Propagated SHA ID from git repository to configuration file and execution ID to support versioning and matching code state to results.
+- Propagated (mostly documentation) improvements to v5.4 branch from existing v5.3 release branch. 
+- Added M3EXIT output to Main logfile to improve discoverability.
+  
+**Significance and Impact**: No impact on results for the cases tested.  
+**References**: N/A  
+**Internal PRs** [PR#639](https://github.com/USEPA/CMAQ_Dev/pull/639), [PR#637](https://github.com/USEPA/CMAQ_Dev/pull/637), [PR#769](https://github.com/USEPA/CMAQ_Dev/pull/769)  
+
 
 ## Pre-processors and Utilities
 ### MCIP
