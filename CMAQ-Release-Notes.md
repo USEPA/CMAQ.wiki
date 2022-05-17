@@ -554,4 +554,16 @@ Lastly, a bug was corrected that was causing low erodibility values and dust emi
 **Significance and Impact**  None, but allows to more efficiently use the CMAQ repository on Windows and Macintosh operating systems.      
 **Internal PRs** [PR#899](https://github.com/USEPA/CMAQ_Dev/pull/899) 
 
+### Autochem
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update** feature  
+**Release Version/Date** CMAQ Version 5.4
+**Description** 
+Introduction of the Autochem utility script that processes new chemical mechanism files, including EBI files if necessary, for user-defined mechanisms when mech.def and chemcial namelist files are provided. The script executes utilities that are already present in the CMAQ repo including chemmech and create_ebi. It also copies and transfers files among directories that are used for driving the utilities. 
+
+The purpose of Autochem is to reduce the burden of introducing new chemical mechanisms to CMAQ. 
+
+**Significance and Impact**  None, but allows to more efficiently use the CMAQ repository.
+**Internal PRs** [PR#643](https://github.com/USEPA/CMAQ_Dev/pull/643) 
+
 ## Bugfixes
