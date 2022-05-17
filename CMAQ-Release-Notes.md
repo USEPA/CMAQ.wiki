@@ -544,14 +544,18 @@ Output is produced for every output time step (generally hourly). Units for both
 **Internal PRs** [PR#639](https://github.com/USEPA/CMAQ_Dev/pull/639), [PR#637](https://github.com/USEPA/CMAQ_Dev/pull/637), [PR#769](https://github.com/USEPA/CMAQ_Dev/pull/769)  
 
 ## Diagnostic Options
-### Improvement of Logfile output and error reporting
+### Introduction of the Explicit and Lumped air quality Model Output module (ELMO)
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: minor bug fixes and log improvements  
+**Type of update**: Feature
 **Release Version/Date**: CMAQv5.4  
 **Description**: 
-- Propagated SHA ID from git repository to configuration file and execution ID to support versioning and matching code state to results.
-- Propagated (mostly documentation) improvements to v5.4 branch from existing v5.3 release branch. 
-- Added M3EXIT output to Main logfile to improve discoverability.
+The ELMO module streamlines the output of useful chemical and meteorological variables and for the first time allows users to output aggregate variables directly from CMAQ without having to post-process them with a chemical recipe file (e.g. SpecDef file via the COMBINE utility). 
+
+Users can specify, for example, to include variables like PM2.5, PM10, POA, SOA, or particle number above 40 nanometers and ELMO will calculate these values online using variable metadata information in the AERO_DATA and SOA_DEFN tables.
+
+Shortcut keywords are also available to allow direct output of all variables needed for the AMET model performance program, for groups of meteorological variables like temperature, pressure, RH, etc, and for variables useful for comparison to satellite observations like AOD, NO2 column, cloud fraction, etc.
+
+ELMO allows both instantaneous and average files to be output with parameters available for specifying the number of layers of each independently. The files ELMO (instantaneous values) and AELMO (average values) replace the PMDIAG and APMDIAG files output in previous CMAQ versions.
   
 **Significance and Impact**: No impact on results for the cases tested.  
 **References**: N/A  
