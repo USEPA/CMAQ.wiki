@@ -425,7 +425,7 @@ The DESID Emission Control file has been restructured and several minor updates 
 - Variables and comments have been revised for clarity.
 - Chemical families have been revised to so they are accessed globally by other modules like ELMO.
 
-**Internal PRs** [PR #817](https://github.com/USEPA/CMAQ_Dev/pull/817), [PR #809](https://github.com/USEPA/CMAQ_Dev/pull/809), [PR #766](https://github.com/USEPA/CMAQ_Dev/pull/766), [PR #714](https://github.com/USEPA/CMAQ_Dev/pull/714), [PR #709](https://github.com/USEPA/CMAQ_Dev/pull/709), [PR #648](https://github.com/USEPA/CMAQ_Dev/pull/648), [PR #894](https://github.com/USEPA/CMAQ_Dev/pull/894)
+**Internal PRs** [PR #817](https://github.com/USEPA/CMAQ_Dev/pull/817), [PR #809](https://github.com/USEPA/CMAQ_Dev/pull/809), [PR #766](https://github.com/USEPA/CMAQ_Dev/pull/766), [PR #714](https://github.com/USEPA/CMAQ_Dev/pull/714), [PR #709](https://github.com/USEPA/CMAQ_Dev/pull/709), [PR #648](https://github.com/USEPA/CMAQ_Dev/pull/648), [PR #894](https://github.com/USEPA/CMAQ_Dev/pull/894), [PR #638](https://github.com/USEPA/CMAQ_Dev/pull/638), [PR #772](https://github.com/USEPA/CMAQ_Dev/pull/772) 
 
 **References**  
 
@@ -568,6 +568,6 @@ set clobber_mech
 
 **Significance and Impact**  None, but allows to more efficiently use the CMAQ repository.
 
-**Internal PRs** [PR#643](https://github.com/USEPA/CMAQ_Dev/pull/643) 
+**Internal PRs** [PR#643](https://github.com/USEPA/CMAQ_Dev/pull/643), [PR#770](https://github.com/USEPA/CMAQ_Dev/pull/770)  
 
 ## Bugfixes
