@@ -295,6 +295,18 @@ No impact on predictions should be observed.
 ## Transport Processes
 
 ## Dry Deposition/Air-Surface Exchange
+### Activate Dry Deposition Diagnostic Output for PMOTHR
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update:** Science Update  
+**Release Version/Date:** CMAQv5.4  
+**Description**  
+The diagnostic output for dry deposition of PMOTHR species was activated in the AE namelist by default.
+ 
+**Significance and Impact** 
+None.
+**References**  
+**Internal PRs** [PR#808](https://github.com/USEPA/CMAQ_Dev/pull/808) 
+
 ### M3DRY
 #### New Aerosol Deposition Model (aero_depv)  
 [Jon Pleim](mailto:pleim.jon@epa.gov), U.S. Environmental Protection Agency  
@@ -411,6 +423,7 @@ The DESID Emission Control file has been restructured and several minor updates 
 - Diagnostic options have been expanded so that users can choose which variables and sources will populate individual output files.
 - A bug in the processing of region-based scaling parameters was discovered and revised.
 - Variables and comments have been revised for clarity.
+- Chemical families have been revised to so they are accessed globally by other modules like ELMO.
 
 **Internal PRs** [PR #817](https://github.com/USEPA/CMAQ_Dev/pull/817), [PR #809](https://github.com/USEPA/CMAQ_Dev/pull/809), [PR #766](https://github.com/USEPA/CMAQ_Dev/pull/766), [PR #714](https://github.com/USEPA/CMAQ_Dev/pull/714), [PR #709](https://github.com/USEPA/CMAQ_Dev/pull/709), [PR #648](https://github.com/USEPA/CMAQ_Dev/pull/648), [PR #894](https://github.com/USEPA/CMAQ_Dev/pull/894)
 
