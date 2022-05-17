@@ -232,6 +232,32 @@ Differences in sulfuric acid concentrations at the surface up to a factor of 100
 **References**  
 **Internal PRs** [PR#636](https://github.com/USEPA/CMAQ_Dev/pull/636) 
 
+#### Update Aerosol Size Distribution Check for ICs and BCs
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update** bug fix/science update 
+**Release Version/Date**  CMAQv5.4
+
+**Description**  
+The aerosol size distribution parameters (number, surface area, and speciated mass) from the initial and boundary conditions is read in and 'conditioned' by the aero_check_icbc routine in AERO_DATA.F. This routine checks to make sure that the total aerosol mass, number and surface area are above zero and that they combine to give appropriate modal diameter and standard deviation (i.e. within the bounds asserted in AERO_DATA.F). If the parameters do not meet the constraints imposed, then the number and/or surface area may be adjusted in order to fit reference values for diameter and standard deviation.
+
+There are complexities to this issue that were not adequately accounted for in the current Research branch implementation. First, the current implementation only supports inputs where the surface area specifies the dry distribution, but inputs could be configured for the wet deposition and thus contradict the expectations of the conditioning module. An option is now provided in the CCTM runscript to specify the nature of the surface area input for initial and boundary conditions independently.
+
+Secondly, it is possible that no surface area parameter is provided on the inputs. This use case is now supported with options on the CCTM runscript that control the initial and boundary conditions independently.
+
+Third, the consideration of grid cells has been limited to just those actually on the boundaries of the grid domain. All boundary cells for interior subdomains and interior boundary cells for subdomains on the domain edge are ignored. This saves model computation time.
+
+Finally, the logical flow has been made more thorough and robust to catch extreme errors in diameter and standard deviation, but pass minor errors (i.e. sigma = 1.04999 instead of 1.05) and correct them without warning.
+
+Deprecated variables including AVISDIAG, ZERO_PCSOA and AOD are also removed since their functionality is no longer supported.
+
+A related and potentially more impactful issue looms with respect to how CMAQ is treating SOA. Currently semivolatile organic species are considered 'wet' and their impact is negated when transporting aerosol surface area. It is difficult to disentangle that option from the assumptions of the boundary conditions. With this Pull Request, we will have the option to ignore the aerosol surface area from the BCs (BC_AERO_M2USE = F), which will provide an incremental step toward allowing the SOA to be treated as 'dry'.
+
+**Significance and Impact**  
+Impact on surface concentrations and domain-wide budget were assessed for a July 2016 case. Average PM2.5 surface concentrations changed by les than 0.025 ug m-3. Average Accumulation and Aitken mode diameters changed by less than 2.5 nm.
+
+**References**  
+**Internal PRs** [PR#874](https://github.com/USEPA/CMAQ_Dev/pull/874) 
+
 #### Reclassify all SOA species as 'dry' aerosol
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update** science update 
