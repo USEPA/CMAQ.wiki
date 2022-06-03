@@ -180,7 +180,27 @@ Existing ocean files will not work with the DMS chemistry; new ocean files with 
 1. Zhao, J., Sarwar, G., Gantt, B., Foley, K., Kang, D., Fahey, K., Mathur, R., Henderson, B. H., Pye, H. O. T., Zhang, Y., Saiz-Lopez, A., 2021. Impact of dimethylsulfide chemistry on air quality over the Northern Hemisphere, Atmospheric Environment, 244, 117961:1-10.
 2. Lana, A., Bell, T.G., Simó, R., Vallina, S.M., Ballabrera-Poy, J., Kettle, A.J., Dachs, J., Bopp, L., Saltzman, E.S., Stefels, J., Johnson, J.E., Liss, P.S., 2011. An updated climatology of surface dimethlysulfide concentrations and emission fluxes in the global ocean. Global Biogeochemical Cycles, 25, GB1004,doi:10.1029/2010GB003850.
 
-**Internal PRs** [PR#888](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
+
+
+**Internal PRs** [PR#888](https://github.com/USEPA/CMAQ_Dev/pull/888) 
+
+
+### Carbon Bond Chemical Mechanism Version Version 6 Release 5  (CB6r5)
+[Golam Sarwar](mailto:sarwar.golam@epa.gov), U.S. Environmental Protection Agency  
+**Type of update:** Science update 
+**Release Version/Date:** CMAQv5.4  
+**Description:** 
+
+**Internal PRs:** [PR#731](https://github.com/USEPA/CMAQ_Dev/pull/731) 
+
+
+### Regional Atmospheric Chemistry Mechanism Version 2 (RACM2)
+[Golam Sarwar](mailto:sarwar.golam@epa.gov), U.S. Environmental Protection Agency  
+**Type of update:** Bugfix 
+**Release Version/Date:** CMAQv5.4  
+**Description:** 
+
+**Internal PRs:** [PR#790](https://github.com/USEPA/CMAQ_Dev/pull/790) 
 
 ### The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) Version 1.0
 [Havala O. T. Pye](mailto:pye.havala@epa.gov), U.S. Environmental Protection Agency  
