@@ -616,4 +616,3 @@ set clobber_mech
 
 **Internal PRs** [PR#643](https://github.com/USEPA/CMAQ_Dev/pull/643), [PR#770](https://github.com/USEPA/CMAQ_Dev/pull/770)  
 
-## Bugfixes
