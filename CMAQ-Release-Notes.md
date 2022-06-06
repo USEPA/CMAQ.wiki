@@ -74,10 +74,13 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 **Description:** 
 
 Ramboll, the developer of the Carbon Bond chemical mechanism, recently updated the chemical mechanism (CB6r5) and implemented it into the Comprehensive Air quality Model with extensions (CAMx) (Yarwood et al., 2020). CMAQ currently uses CB6r3 chemical mechanism which is updated into CB6r5. Following changes are included in CB6r5.
+
 • Updated rate constants for 41 reactions
+
 • Updated photolysis rates for 6 reactions: formaldehyde (two channels), acetaldehyde, higher aldehyde, glyco-aldehyde, glyoxal
-• Updated reaction products and yields for several reactions
+
 • An additional reaction (Amedro et al., 2020): NO2 + OH + H2O = HNO3 + H2O; H2O is more effective as a third body than N2 or O2 and the reaction is more effective in humid regions.
+
 • No changes in emissions are needed for CB6r5
 
 **Significance and Impact**  
