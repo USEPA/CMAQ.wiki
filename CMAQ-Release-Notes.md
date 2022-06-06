@@ -64,13 +64,39 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 ### Gas Phase Chemistry
 
 ### Carbon Bond Chemical Mechanism Version Version 6 Release 5  (CB6r5)
+
 [Golam Sarwar](mailto:sarwar.golam@epa.gov), U.S. Environmental Protection Agency  
+
 **Type of update:** Science update 
+
 **Release Version/Date:** CMAQv5.4  
+
 **Description:** 
 
-**Internal PRs:** [PR#731](https://github.com/USEPA/CMAQ_Dev/pull/731) 
+Ramboll, the developer of the Carbon Bond chemical mechanism, recently updated the chemical mechanism (CB6r5) and implemented it into the Comprehensive Air quality Model with extensions (CAMx) (Yarwood et al., 2020). CMAQ currently uses CB6r3 chemical mechanism which is updated into CB6r5. Following changes are included in CB6r5.
+• Updated rate constants for 41 reactions
+• Updated photolysis rates for 6 reactions: formaldehyde (two channels), acetaldehyde, higher aldehyde, glyco-aldehyde, glyoxal
+• Updated reaction products and yields for several reactions
+• An additional reaction (Amedro et al., 2020): NO2 + OH + H2O = HNO3 + H2O; H2O is more effective as a third body than N2 or O2 and the reaction is more effective in humid regions.
+• No changes in emissions are needed for CB6r5
 
+**Significance and Impact**  
+
+Model simulations were completed with the CB6r3 and CB6r5 over the continental United States for a winter (January) and a summer (July) month in 2016. The update increases monthly mean ozone in both month (Figure 1); however, it also decreases ozone over some areas by small margin. Overall, the impacts of the update on model predictions are small. The impacts are slightly larger in summer than those in winter. It affects Model Bias both at AQS and CASTNET sites (Figure 2) by small margins.
+
+![image](https://user-images.githubusercontent.com/17162838/172222534-0323ac35-1cc7-490a-a43a-827062182504.png)
+
+Figure 1: Impact of CB6r5 on monthly mean ozone
+
+![image](https://user-images.githubusercontent.com/17162838/172222590-a19d6f4e-bba6-46e7-b9e4-4eff003c3f7f.png)
+
+Figure 2: Impact of CB6r5 on monthly mean Model Bias at AQS and CASTNET sites
+
+References:
+1. Yarwood, G.; Shi, Y.; Beardsley, R., 2020. Impact of CB6r5 mechanism changes on air pollutant modeling in Texas. Final Report for the Texas Commission on Environmental Quality, Work Order No. 582-20-11221-014.
+2. Amedro, D., Berasategui, M., Bunkan, A. J. C., Pozzer, A., Lelieveld, J., and Crowley, J. N.: Kinetics of the OH + NO2 reaction: effect of water vapour and new parameterization for global modelling, Atmos. Chem. Phys., 20, 3091–3105, https://doi.org/10.5194/acp-20-3091-2020, 2020.
+
+**Internal PRs:** [PR#731](https://github.com/USEPA/CMAQ_Dev/pull/731) 
 
 ### Detailed halogen chemistry update
 
