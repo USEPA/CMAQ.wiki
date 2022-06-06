@@ -415,6 +415,20 @@ Supporting data for CRACMM, including information on how to map emissions to the
 
 **Internal PRs:** [PR#908](https://github.com/USEPA/CMAQ_Dev/pull/908) 
 
+### EBI solver update
+
+[Golam Sarwar](mailto:sarwar.golam@epa.gov), U.S. Environmental Protection Agency  
+
+**Type of update** Science update
+
+**Description**  
+
+**Significance and Impact**  
+
+**References**  
+
+**Internal PRs** [PR#782](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
+
 ### Aerosol Dynamics
 
 #### Two-Moment Option for Particle Coagulation
