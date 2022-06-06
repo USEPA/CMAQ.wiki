@@ -213,12 +213,18 @@ Existing ocean files will not work with the DMS chemistry; new ocean files with 
 
 **Description:** 
 
-RACM2 in CMAQv533 contains several bugs (described below) which are fixed in this pull request.
+Two different types of bugs are fixed in RACM2:
+
+CMAQ has two options for calculating in-line biogenic emissions: BEIS and MEGAN. For BEIS, CMAQ uses an emission profile for calculating in-line biogenic emissions. Xiaoyang Chen at Northeastern University notified that CMAQ (BEIS) does not generate any monoterpene emissions when in-line option is enabled with RACM2. Emission profile “B10RD” is currently used for RACM2; however, it does not contain correct mapping which results in no monoterpene emissions. An emission profile “B3V10” was generated when RACM2 was initially implemented in CMAQ which contains correct mapping of model species. The model is revised to remove emission profile “B10RD” and add the emission profile “B3V10”. Biogenic emissions calculation using MEGAN does not use this profile and works properly.
+
+RACM2 in CMAQv533 contains several bugs related to rate constant and photolysis which are now corrected.
 (1)	Rate constant for reaction #R40 is missing a negative sign (mech_racm2_ae6_aq.def)
 (2)	Bill Stockwell identified that raw data files for HCHO photolysis contain error and provided updated raw data files (HCHO_MOL_RACM2 and HCHO_RAD_RACM2)
 (3)	CSQY_DATA.F contains an initialization problem (CSQY_DATA.F)
 
 **Significance and Impact** 
+
+Model tests were completed with the revised emissions profile. It generates correct biogenic emissions for RACM2 using BEIS.
 
 Model sensitivity runs were completed using the existing and updated models for 10 days in summer. Ratios of predicted 10-day mean HCHO photolysis rate coefficients with the existing and updated models are shown in Figure 1. For HCHO photolysis, the updated model increases photolysis rate coefficients for the molecular channel [Figure 1(a)] while reducing the photolysis rate coefficients for the radical channel [Figure 1(b)]. 
 
@@ -239,6 +245,7 @@ Impacts on other model species are also small. For example, differences in predi
 Figure 3: (a) Differences in predicted mean sulfate concentrations with the updated and existing models (predictions with updated model – predictions with existing model) (b) differences in predicted mean aerosol nitrate concentrations with the updated and existing models (predictions with updated model – predictions with existing model)
 
 
+**Internal PRs:** [PR#739](https://github.com/USEPA/CMAQ_Dev/pull/739) 
 **Internal PRs:** [PR#790](https://github.com/USEPA/CMAQ_Dev/pull/790) 
 
 ### The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) Version 1.0
