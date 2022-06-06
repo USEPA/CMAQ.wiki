@@ -355,7 +355,11 @@ Existing ocean files will not work with the DMS chemistry; new ocean files with 
 
 Two different types of bugs are fixed in RACM2:
 
+The first update:
+
 CMAQ has two options for calculating in-line biogenic emissions: BEIS and MEGAN. For BEIS, CMAQ uses an emission profile for calculating in-line biogenic emissions. Xiaoyang Chen at Northeastern University notified that CMAQ (BEIS) does not generate any monoterpene emissions when in-line option is enabled with RACM2. Emission profile “B10RD” is currently used for RACM2; however, it does not contain correct mapping which results in no monoterpene emissions. An emission profile “B3V10” was generated when RACM2 was initially implemented in CMAQ which contains correct mapping of model species. The model is revised to remove emission profile “B10RD” and add the emission profile “B3V10”. Biogenic emissions calculation using MEGAN does not use this profile and works properly.
+
+The second update:
 
 RACM2 in CMAQv533 contains several bugs related to kinetics which are now corrected.
 (1)	Rate constant for reaction #R40 is missing a negative sign (mech_racm2_ae6_aq.def)
@@ -364,7 +368,11 @@ RACM2 in CMAQv533 contains several bugs related to kinetics which are now correc
 
 **Significance and Impact** 
 
+The first update:
+
 Model tests were completed with the revised emissions profile. It generates correct biogenic emissions for RACM2 using BEIS.
+
+The second update:
 
 Model sensitivity runs were completed using the existing and updated models (by correcting kinetics information) for 10 days in summer. Ratios of predicted 10-day mean HCHO photolysis rate coefficients with the existing and updated models are shown in Figure 1. For HCHO photolysis, the updated model increases photolysis rate coefficients for the molecular channel [Figure 1(a)] while reducing the photolysis rate coefficients for the radical channel [Figure 1(b)]. 
 
