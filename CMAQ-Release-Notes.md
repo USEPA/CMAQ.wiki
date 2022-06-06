@@ -79,6 +79,8 @@ Ramboll, the developer of the Carbon Bond chemical mechanism, recently updated t
 
 • Updated photolysis rates for 6 reactions: formaldehyde (two channels), acetaldehyde, higher aldehyde, glyco-aldehyde, glyoxal
 
+• Updated reaction products and yields for several reactions
+
 • An additional reaction (Amedro et al., 2020): NO2 + OH + H2O = HNO3 + H2O; H2O is more effective as a third body than N2 or O2 and the reaction is more effective in humid regions.
 
 • No changes in emissions are needed for CB6r5
