@@ -245,8 +245,9 @@ Impacts on other model species are also small. For example, differences in predi
 Figure 3: (a) Differences in predicted mean sulfate concentrations with the updated and existing models (predictions with updated model – predictions with existing model) (b) differences in predicted mean aerosol nitrate concentrations with the updated and existing models (predictions with updated model – predictions with existing model)
 
 
-**Internal PRs:** [PR#739](https://github.com/USEPA/CMAQ_Dev/pull/739) 
-**Internal PRs:** [PR#790](https://github.com/USEPA/CMAQ_Dev/pull/790) 
+**Internal PRs:** 
+[PR#739](https://github.com/USEPA/CMAQ_Dev/pull/739) 
+[PR#790](https://github.com/USEPA/CMAQ_Dev/pull/790) 
 
 ### The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) Version 1.0
 [Havala O. T. Pye](mailto:pye.havala@epa.gov), U.S. Environmental Protection Agency  
