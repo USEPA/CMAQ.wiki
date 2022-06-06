@@ -113,7 +113,49 @@ References:
 
 **Description**
 
-**Internal PRs** [PR#717](https://github.com/USEPA/CMAQ_Dev/pull/717) 
+Two different updates are implemented into the detailed halogen chemistry:
+
+The first update:
+
+Detailed halogen (bromine and iodine) chemistry was previously incorporated into the CB6r3 chemical mechanism and implemented into the CMAQ model (Sarwar et al., 2015; Sarwar et al., 2019). The combined chemical mechanism containing CB6r3 and detailed halogen chemistry is named as CB6r3m. Several halogen reactions and emissions estimates are updated.
+	Existing CB6r3m includes several bromine reactions in cloud following Long et al., (2013, 2014). These bromine reactions in cloud are removed in the updated chemistry. The existing chemistry used the AQCHEM-KMT cloud module (kmtbr); the updated chemistry uses the standard cloud model (aq).
+	Existing CB6r3m includes several heterogenous reactions of iodine and bromine species. CMAQ estimates total aerosol surface area which was used for calculating heterogeneous rate rates for these reactions. The chemistry is revised to use sea-salt surface area (Saiz-Lopez et al., 2014; Badia et al., 2019):
+	V = 10-9× [ CNA / ρNA + CCL / ρCL + CMG / ρMG + CCA / ρCA + CK / ρK + 0.2514 CNA / ρSO4]
+	S=V∙6/D_g ∙e^(0.5∙(logσ_g )^2 )
+	V = volume of sea-salt aerosol, C = concentration, ρ = density, S = surface area of sea-salt aerosol, D_g  = particle diameter, σ_g  = geometric standard deviation, NA = sodium, Cl = chloride, SO4=sulfate, MG=magnesium, CA=calcium, K=potasium, 0.2514 is the emission ratio of SO4/NA in sea-salt emission.
+	Added heterogenous reactions of BrNO3 and BrNO2 following Fernandez et al. (2014). Reaction product yields used by Fernandez et al. (2014) are incorporated into heterogeneous rate constants (AEROSOL_CHEMISTRY.F). Revised product yields of the heterogenous reaction of HOBr following Fernandez et al. (2014).
+	BrNO3 + ACl = BrCl + HNO3 
+	BrNO3 + ABr = Br2 + HNO3
+	BrNO2  + ACl = BrCl + HONO 
+	BrNO2 + ABr = Br2 + HONO
+	HOBr + ACl = BrCl 
+	HOBr + ABr = Br2
+	Added two gas-phase iodine reactions
+	I2O2 = IO + IO (Ordonez et al., 2012)
+	HOI + NO3 = IO + HNO3 (Saiz-Lopez et al., 2016)
+	Existing CB6r3m contains heterogeneous loss of HI on aerosols following Sherwen et al. (2016a, 2016b) while other studies do not include such loss (Saiz-Lopez et al., 2014; Badia et al., 2019). This heterogeneous loss of HI is removed in the updated chemistry.
+	Existing CB6r3m contains a reaction for CH3Br (CH3Br + OH = Br + FORM). The reaction was added for future expansion as the model does not include any CH3Br emissions. The reaction is now removed from the model.
+	Existing model includes heterogeneous hydrolysis of ClNO3 and BrNO3 on J-mode aerosols; now they are added on both I- and J-mode aerosols.
+	Existing model includes heterogeneous losses of I2O2, I2O3, I2O4 on J-mode aerosols; now they are added on both I- and J-mode aerosols.
+	Halocarbon emissions are estimated using monthly climatological chlorophyll values from satellite. Chlorophyll values are used without any limitation. However, these values can be high in some coastal areas which can cause atomic iodine concentration to reach high levels in some coastal grid-cells. Chlorophyll values are now limited to a value of 1.0 following the procedure used in the Comprehensive Air quality Model with extensions (CAMx) (Yarwood et al., 2014). The following revised parametrization is used to estimate halocarbon emissions:
+	EHC = 4.31×10-8 × AGC × fHC × fDP × chl-a  
+	Rosenbrock is the most efficient solver for halogen chemistry and is set as the default solver.
+
+
+The second update:
+
+Ramboll, the developer of the Carbon Bond chemical mechanism, recently updated the chemical mechanism (CB6r5) and implemented it into the Comprehensive Air quality Model with extensions (CAMx) (Yarwood et al., 2020). The Carbon Bond chemical mechanism in CMAQ  has recently been updated into CB6r5 (PR #731). Here, the updates related to CB6r5 are incorporated into the combined chemical mechanism containing the Carbon Bond chemical mechanism and the detailed halogen chemistry (CB6r5m_ae7_aq). Here, no changes to the detailed halogen chemistry are incorporated. 
+
+**Significance and Impact**  
+
+The first update:
+
+
+
+The second update:
+
+
+**Internal PRs** [PR#717, PR#738](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
 
 ### Simple halogen chemistry update
 
