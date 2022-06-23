@@ -753,6 +753,15 @@ Wilson, Barry Tyler; Woodall, Christopher W.; Griffith, Douglas M. 2013b. Forest
 **Internal PRs** [PR #868](https://github.com/USEPA/CMAQ_Dev/pull/868)
 
 ### Lightning Emissions
+[Contact name](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
+**Type of update** [examples: bug fix, science update, documentation, new feature]  
+**Release Version/Date**  
+**Description**  
+**Significance and Impact**  
+**References**  
+**Internal PRs** [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
+
+
 ### Sea Spray Emissions
 ### Windblown Dust Emissions 
 [Jeff Willison](mailto:willison.jeffrey@epa.gov), U.S. Environmental Protection Agency  
