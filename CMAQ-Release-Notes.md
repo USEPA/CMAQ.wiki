@@ -753,7 +753,7 @@ Wilson, Barry Tyler; Woodall, Christopher W.; Griffith, Douglas M. 2013b. Forest
 **Internal PRs** [PR #868](https://github.com/USEPA/CMAQ_Dev/pull/868)
 
 ### Lightning Emissions
-[Contact name](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
+[Daiwen Kang](mailto:kang.daiwen@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**  bug fix  
 **Release Version/Date:** CMAQv5.4  
 **Description** 
