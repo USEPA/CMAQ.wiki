@@ -754,9 +754,9 @@ Wilson, Barry Tyler; Woodall, Christopher W.; Griffith, Douglas M. 2013b. Forest
 
 ### Lightning Emissions
 [Daiwen Kang](mailto:kang.daiwen@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**  bug fix  
+**Type of update**:  bug fix  
 **Release Version/Date:** CMAQv5.4  
-**Description** 
+**Description**:  
 The time steps in the lightning NOx diagnostic files were from 1 t0 24 in the previous versions. For CMAQv5.4, the time steps for the diagnostic files are from 0 to 23 in agreement with other output files.    
 **Significance and Impact**: No impact on results.  
 **References**: N/A 
