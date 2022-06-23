@@ -757,7 +757,7 @@ Wilson, Barry Tyler; Woodall, Christopher W.; Griffith, Douglas M. 2013b. Forest
 **Type of update**  bug fix  
 **Release Version/Date:** CMAQv5.4  
 **Description** 
-The time steps in the lightning NOx diagnostic files were from 1 t0 24 in the previous versions. For CMAQv5.4, the time steps for the diagnostic files are changed from 0 t0 23 in agreement with other output files.    
+The time steps in the lightning NOx diagnostic files were from 1 t0 24 in the previous versions. For CMAQv5.4, the time steps for the diagnostic files are from 0 to 23 in agreement with other output files.    
 **Significance and Impact**: No impact on results.  
 **References**: N/A 
 **Internal PRs** [PR#819](https://github.com/USEPA/CMAQ_Dev/pull/819) 
