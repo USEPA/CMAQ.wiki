@@ -664,7 +664,7 @@ Yi, X., Momentum Transfer within Canopies, J. Applied Meteorology and Climatolog
 
 **Internal PRs** [PR#883](https://github.com/USEPA/CMAQ_Dev/pull/883) 
 
-# Remove remnants of reading dry deposition velocities from MCIP
+### Remove remnants of reading dry deposition velocities from MCIP
 [Chris Nolte](mailto:nolte.chris@epa.gov), U.S. Environmental Protection Agency  
 
 **Type of Update** bug fix
