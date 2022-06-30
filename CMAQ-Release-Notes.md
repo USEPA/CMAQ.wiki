@@ -674,8 +674,7 @@ Yi, X., Momentum Transfer within Canopies, J. Applied Meteorology and Climatolog
 Dry deposition velocities used to be computed in MCIP, then read by CMAQ. The capability to compute deposition velocities online (or "inline") was added in CMAQv4.7 in December 2008. The computation of deposition velocities was later removed from MCIP. However, the CMAQ code still had `ILDEPV` as a commented-out flag in `DEPV_DEFN`, as well as the `RDDEPV` routine, which was never called. These remnants have all been removed. 
 
 **Significance and Impact**  Removes non-working option that had the potential for confusing users.
-**References**  
-none
+
 **Internal PRs** 
 [PR#679](https://github.com/USEPA/CMAQ_Dev/pull/679) 
 
