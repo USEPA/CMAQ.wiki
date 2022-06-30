@@ -664,6 +664,21 @@ Yi, X., Momentum Transfer within Canopies, J. Applied Meteorology and Climatolog
 
 **Internal PRs** [PR#883](https://github.com/USEPA/CMAQ_Dev/pull/883) 
 
+# Remove remnants of reading dry deposition velocities from MCIP
+[Chris Nolte](mailto:nolte.chris@epa.gov), U.S. Environmental Protection Agency  
+
+**Type of Update** bug fix
+**Release Version/Date** CMAQv5.4
+
+**Description** 
+Dry deposition velocities used to be computed in MCIP, then read by CMAQ. The capability to compute deposition velocities online (or "inline") was added in CMAQv4.7 in December 2008. The computation of deposition velocities was later removed from MCIP. However, the CMAQ code still had `ILDEPV` as a commented-out flag in `DEPV_DEFN`, as well as the `RDDEPV` routine, which was never called. These remnants have all been removed. 
+
+**Significance and Impact**  Removes non-working option that had the potential for confusing users.
+**References**  
+none
+**Internal PRs** 
+[PR#679](https://github.com/USEPA/CMAQ_Dev/pull/679) 
+
 ## Emissions Updates
 ### DESID
 #### Restructuring and Miscellaneous updates to the DESID Interface and Processing Features
