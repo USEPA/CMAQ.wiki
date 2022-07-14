@@ -62,7 +62,7 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 **Internal PRs** [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
 
 ### Speed up DDM3 solution of Gas Chemistry Sensitivities
-[Contact name](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
+[William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update** science or numerical update  
 **Release Version/Date**  CMAQ version 5.4
 **Description**  In DDM3D's method for solving sensitivities from gas chemistry, code changes shortened CMAQ_DDM3D runtimes by 15% to 35% dependent on the chemical mechanism used. The changes also implemented DDM3D's approach for gas chemistry in the Rosenbrock and SMVGear solvers so CMAQ_DDM3D can use any of the available gas chemistry solvers. The option better supports using CMAQ_DDM3D built with the cb6r5m_ae7_aq mechanism because the Rosenbrock solver is recommended for the cb6r5m_ae7_aq mechanism.
