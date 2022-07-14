@@ -72,6 +72,7 @@ Changes reduced runtimes by modifying setting and calculating the gas chemistry 
 **Significance and Impact**  
 
  Changes have no impact of predicted concentrations and deposition of the base model species but they do altered sensitivity predictions from the DDM3D algorithm by a few percent or less. The exception is for sulfur dioxide and aerosol sulfate in the accumulation mode.  Tests that turned off cloud chemistry removed this exception and may indicate that DDM3D has feedback between gas and cloud chemistry regarding predicted sensitivities for sulfate production. Overall the code change reduce DDM3D runtime and allow the CMAQ_DDM3D to used an EBI solver for the chemical mechanism, or a generalized  chemistry solver such Rosenbrock and SMVGear
+
 **Internal PRs** [PR#935](https://github.com/USEPA/CMAQ_Dev/pull/935) 
 
 ## Chemistry
