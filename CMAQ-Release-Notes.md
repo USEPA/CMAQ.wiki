@@ -906,3 +906,27 @@ set clobber_mech
 
 **Internal PRs** [PR#643](https://github.com/USEPA/CMAQ_Dev/pull/643), [PR#770](https://github.com/USEPA/CMAQ_Dev/pull/770)  
 
+### New Output files and Runtime Options for CHEMMECH
+
+[William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
+**Type of update** Code and Documentation Enhancements  
+**Release Version/Date** CMAQ Version 5.4      
+**Description**  The CHEMMECH utility was updated to accomplish the below items.
+
+1. Add an option that revises the mechanism definition based on how reactions change the total number of elements between reactants and products. The elements consider is a subset of all chemical elements.If a reaction does not balance the initial and final number of elements, the revised file appends the reaction with the variables and coefficients measuring the unbalance. For each unbalance element, the added variable is called DELTA_element. DELTA_element's are not active chemistry species so CHEMMECH does not output information to solve how the DELTA_element's evolve over time. Both these output files are written to the output directory.    
+
+2. Produce four matlab scripts to support the F0AM modeling that are produced by the chemmech utility. 
+
+3. Revise the chemmech README page to the new option as well the output files supporting F0AM box-model. A previous pull request added the F0AM outputs. After this numbered list, an relevant excerpt is given.
+
+4. Fix a bug in chemmech that add stoichiometric coefficients for product when the products are atmospheric constants such as the reaction. The coefficient for M should be not be added because M is not counted as product.
+
+         <R2> O + O2 + M = O3 + M # 6.00E-34^-2.6;
+
+5. Revise the chemmech source code to reduce the number of complex INTERFACE blocks. The change uses FORTRAN modules to accomplish the task. The module files combine several code files into a one file.
+
+Consult UTIL/chemmech/README.md for more Items 1 and 2.
+
+**Significance and Impact**  (1) Allows users to run the F0AM box-model when creating a CMAQ mechanism via the chemmech utility. (2) Adds to chemmech a run-time option revising the input mechanism definitions file for how each reaction changes the balance of elements such as carbon, nitrogen, and sulfur.             
+**Internal PRs** [PR#845](https://github.com/USEPA/CMAQ_Dev/pull/845) and [PR#913](https://github.com/USEPA/CMAQ_Dev/pull/913)
+
