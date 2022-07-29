@@ -5,7 +5,8 @@
 * [Why are there more frequent CMAQ releases?](#why_more_releases)
 * [Do I need to update from v5.3.3 to v5.4?](#why_update_v533_v54)
 * [What do I need to do to update from v5.3.3 to v5.4?](#update_v533_v54)
-* [What differences should I expect in my model results with v5.4 compared to v5.3.3?](#diff_v533_v54)
+* [What differences should I expect in my model output files with v5.4 compared to v5.3.3?](#diff_v533_v54_files)
+* [What differences should I expect in my model results with v5.4 compared to v5.3.3?](#diff_v533_v54_output)
 * [Additional FAQ](#additional_faq)
 * [Technical support for CMAQ](#tech_support)
 
@@ -29,9 +30,28 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 
 <a id=update_v533_v54></a>
 ## What do I need to do to update from v5.3.3 to v5.4?
-* 
-<a id=diff_v533_v54></a>
+* [new input files]
+
+<a id=diff_v533_v54_files></a>
+## What differences should I expect in my model output files with v5.4 compared to v5.3.3?
+
+Change in output files - new names and new files
+SOILOUT two different soil outs (used to only have one biogenic option now have 2):
+1.) CCTM_BSOILOUT_* (Beis)
+2.) CCTM_MSOILOUT_* (MegaN)
+potentially two soilouts can now be output from CMAQ depending on what combination of megan/beis is run for BVOC and Soil NOx
+
+Output name changes
+CCTM_PMDIAG -- > CCTM_ELMO
+CCTM_APMDIG --> CCTM_AELMO
+
+Two Additional New files:
+CCTM_BDNSP (related to Biogenics emissions in megan) 
+CCTM_BUDGET_*.txt (related to the budget tool)
+
+<a id=diff_v533_v54_output></a>
 ## What differences should I expect in my model results with v5.4 compared to v5.3.3?
+
 The following summary is based on our incremental testing of the science updates in CMAQv5.4 using v5.4 and v5.3.3 annual 2018 simulations over the CONUS (12km horizontal grid resolution, 35 vertical layers, cb6r5_ae7_aq chemical mechanism).
 ### Ozone
 * 
