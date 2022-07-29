@@ -75,6 +75,17 @@ Changes reduced runtimes by modifying setting and calculating the gas chemistry 
 
 **Internal PRs** [PR#935](https://github.com/USEPA/CMAQ_Dev/pull/935) 
 
+## WRF-CMAQ Coupled Model
+### New WRF-CMAQ model using WRFv4.4+ and CMAQv5.4
+[Contact name](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
+**Type of update** [examples: bug fix, science update, documentation, new feature]  
+**Release Version/Date**  
+**Description**  
+**Significance and Impact**  
+**References**  
+**Internal PRs** [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
+
+
 ## Chemistry
 ### Gas Phase Chemistry
 
