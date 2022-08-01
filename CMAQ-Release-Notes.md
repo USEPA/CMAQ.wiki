@@ -80,9 +80,7 @@ Changes reduced runtimes by modifying setting and calculating the gas chemistry 
 [Contact name](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**  new feature  
 **Release Version/Date**  CMAQ5.4
-**Description**  
-
-The new WRF-CMAQ model is based on WRFv4.4 and CMAQv5.4. It supports only RRTMG radiation scheme for short wave aerosol direct effect. It uses core-shell model to perform aerosol optics calculations rather than volume mixing technique as in the previous version of the WRF-CMAQ model.
+**Description**  The new WRF-CMAQ model is based on WRFv4.4 and CMAQv5.4. It supports only RRTMG radiation scheme for short wave aerosol direct effect. It uses core-shell model to perform aerosol optics calculations rather than volume mixing technique as in the previous version of the WRF-CMAQ model.
 
 The code used to couple the WRFv4.4-CMAQv5.4 models is now released as part of the CMAQ Github Repository.
 
