@@ -51,7 +51,8 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 1. The exact species available per Tagclass depends on the chemical mechanism and the name-lists used.
 
 **Significance and Impact** Based on the chemical mechanism used, the new tagclasses allow simulating how the emissions source contribute to concentrations and deposition of HAPS in air toxic assessments.     
-**Internal PRs** [PR#887](https://github.com/USEPA/CMAQ_Dev/pull/887), [PR#773](https://github.com/USEPA/CMAQ_Dev/pull/773), [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699) 
+**Internal PRs** [PR#922](https://github.com/USEPA/CMAQ_Dev/pull/922), [PR#887](https://github.com/USEPA/CMAQ_Dev/pull/887), [PR#773](https://github.com/USEPA/CMAQ_Dev/pull/773), [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699)          
+
 ### CMAQ-DDM-3D
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update** science update  
@@ -73,7 +74,7 @@ Changes reduced runtimes by modifying setting and calculating the gas chemistry 
 
  Changes have no impact of predicted concentrations and deposition of the base model species but they do altered sensitivity predictions from the DDM3D algorithm by a few percent or less. The exception is for sulfur dioxide and aerosol sulfate in the accumulation mode.  Tests that turned off cloud chemistry removed this exception and may indicate that DDM3D has feedback between gas and cloud chemistry regarding predicted sensitivities for sulfate production. Overall the code change reduce DDM3D runtime and allow the CMAQ_DDM3D to used an EBI solver for the chemical mechanism, or a generalized  chemistry solver such Rosenbrock and SMVGear
 
-**Internal PRs** [PR#935](https://github.com/USEPA/CMAQ_Dev/pull/935) 
+**Internal PRs** [PR#935](https://github.com/USEPA/CMAQ_Dev/pull/935), [PR#630](https://github.com/USEPA/CMAQ_Dev/pull/630) 
 
 ## WRF-CMAQ Coupled Model
 ### New WRF-CMAQ model using WRFv4.4 and CMAQv5.4
@@ -890,10 +891,17 @@ ELMO allows both instantaneous and average files to be output with parameters av
 ## Pre-processors and Utilities
 ### MCIP
 ### ICON
-### BCON
-### create_OMI
-### create_ebi
-### inline_phot_preproc
+### BCON    
+### Updates to the create_omi PREP tool
+
+[William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency     
+**Type of update** bug fix and scripts        
+**Release Version/Date** CMAQ Version 5.4    
+**Description**  A bug fix and script enhancement was made. The bug fix corrects format statements used to write the ASCII output file. The error and its fix were identified in a [CMAS Forum post](https://forum.cmascenter.org/t/some-questions-about-using-different-resolution-omi-file-in-cmaq5-3-2/2569/4). When the latitude and longitude resolution is greater than 360X360 degrees, the format descriptors are too small and cause the output lines to wrap around themselves. The error causes the total ozone column to be incorrectly calculated in CCTM and produce bad values of photolysis frequencies from the inline build option. The bad values do not exist the repositories version of the OMI data file under CCTM/src/phot/inline.
+ The script enhancement revises create_omi's build and run scripts so they function as similar scripts for ICON and BCON tools.      
+**Significance and Impact**  If the simulation uses an OMI data file created with lat/long resolution greater than 360X360 degrees, CCTM will calculate and use bad values of photolysis frequencies.      
+**Internal PRs** [PR#779](https://github.com/USEPA/CMAQ_Dev/pull/779)
+
 
 ## Post-processors
 ### calc_tmetric
@@ -912,7 +920,7 @@ ELMO allows both instantaneous and average files to be output with parameters av
 
 ## Utilities
 
-### create_ebi and inline_phot_preproc
+### Remove Conflicting Filenames on Window and Macintosh Operating Systems
 
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update** bug fix  
