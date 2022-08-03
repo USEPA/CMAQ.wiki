@@ -903,6 +903,16 @@ ELMO allows both instantaneous and average files to be output with parameters av
 **Significance and Impact**  If the simulation uses an OMI data file created with lat/long resolution greater than 360X360 degrees, CCTM will calculate and use bad values of photolysis frequencies.      
 **Internal PRs** [PR#779](https://github.com/USEPA/CMAQ_Dev/pull/779)
 
+## PYTOOLS
+### dmschlo
+[Barron Henderson](mailto:henderson.barron@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: new pre-processing tool  
+**Release Version/Date**: CMAQv5.4  
+**Description**:  
+**Significance and Impact**:   
+**References**: N/A  
+**Internal PRs** [PR#903](https://github.com/USEPA/CMAQ_Dev/pull/903) 
+
 
 ## Post-processors
 ### calc_tmetric
