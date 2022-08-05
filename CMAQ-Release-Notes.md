@@ -848,11 +848,25 @@ Lastly, a bug was corrected that was causing low erodibility values and dust emi
 **Description**: 
 The existing Process Analysis module outputs process rates for variables or families of variables on a gridded domain. The Budget Reporting Tool added here outputs as a text file, the domain-wide process rates and total abundance change for every variable or family requested by the user in the CMAQ_Control_Misc.nml file.
 
-Output is produced for every output time step (generally hourly). Units for both gases and particles are in kilograms.
+Output is produced for every output time step (generally hourly). Units for both gases and particles are in kilograms per output time step.
   
 **Significance and Impact**: No impact on results for the cases tested.  
 **References**: N/A  
 **Internal PRs** [PR#810](https://github.com/USEPA/CMAQ_Dev/pull/810), [PR#634](https://github.com/USEPA/CMAQ_Dev/pull/634), [PR#669](https://github.com/USEPA/CMAQ_Dev/pull/669)  
+
+### Resolve omission of organic condensable vapors from aerosol process analysis
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bugfix
+**Release Version/Date**: CMAQv5.4  
+**Description**: 
+The flux of every condensable inorganic and organic vapor should be aggregated and saved in the processanalysis arrays for aerosol condensation (i.e. COND). This procedure was overlooked for the organic species, although it was implemented for the inorganics.
+  
+**Significance and Impact**: This is particularly important for ISAM and the Budget Tool which will use these net changes in aerosol processing to perform source apportionment and some domain-wide totals.
+ 
+**References**: N/A  
+**Internal PRs** [PR#810](https://github.com/USEPA/CMAQ_Dev/pull/810), [PR#634](https://github.com/USEPA/CMAQ_Dev/pull/634), [PR#669](https://github.com/USEPA/CMAQ_Dev/pull/669)  
+
+
 
 
 ## Structural Improvements
