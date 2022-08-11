@@ -2,7 +2,6 @@
 [Link to CMAQv5.3.3 FAQ as an example](https://github.com/USEPA/CMAQ/blob/main/DOCS/Release_Notes/CMAQ_FAQ.md)
 
 ## Table of Contents:
-* [Why are there more frequent CMAQ releases?](#why_more_releases)
 * [Do I need to update from v5.3.3 to v5.4?](#why_update_v533_v54)
 * [What do I need to do to update from v5.3.3 to v5.4?](#update_v533_v54)
   * [What differences should I expect in the required model input files?](#diff_v533_v54_input_files)
@@ -10,10 +9,6 @@
 * [What differences should I expect in my model results with v5.4 compared to v5.3.3?](#diff_v533_v54_output)
 * [Additional FAQ](#additional_faq)
 * [Technical support for CMAQ](#tech_support)
-
-<a id=why_more_releases></a>
-## Why are there more CMAQ releases?
-CMAQ is being updated more frequently to provide bug fixes to the community in a more timely fashion. For these minor releases, users should carefully read the release notes associated with the new version and evaluate the impact of the updates for their application to inform their decision on whether the newer version is beneficial. 
 
 <a id=why_update_v533_v54></a>
 ## Do I need to update from v5.3.3 to v5.4?
