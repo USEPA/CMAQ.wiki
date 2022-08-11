@@ -5,7 +5,8 @@
 * [Why are there more frequent CMAQ releases?](#why_more_releases)
 * [Do I need to update from v5.3.3 to v5.4?](#why_update_v533_v54)
 * [What do I need to do to update from v5.3.3 to v5.4?](#update_v533_v54)
-* [What differences should I expect in my model output files with v5.4 compared to v5.3.3?](#diff_v533_v54_files)
+  * [What differences should I expect in the required model input files?](#diff_v533_v54_input_files)
+  * [What differences should I expect in my model output files?](#diff_v533_v54_ouput_files)
 * [What differences should I expect in my model results with v5.4 compared to v5.3.3?](#diff_v533_v54_output)
 * [Additional FAQ](#additional_faq)
 * [Technical support for CMAQ](#tech_support)
@@ -33,10 +34,14 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 
 <a id=update_v533_v54></a>
 ## What do I need to do to update from v5.3.3 to v5.4?
-* [new input files]
 
-<a id=diff_v533_v54_files></a>
-## What differences should I expect in my model output files with v5.4 compared to v5.3.3?
+<a id=diff_v533_v54_input_files></a>
+### What differences should I expect in the required model input files?
+* New variables needed in the ocean file...
+* The option of using BELD3 as a windblown dust input has been removed. BELD3 is outdated and in CMAQ 5.3 the windblown dust module did not support BELD4 or BELD5. Beginning in CMAQ 5.4 the necessary land use information for windblown dust is taken from MCIP input files or WRF. For CMAQ 5.4 we strongly recommend the use of WRFv4.1+ and the PX LSM when enabling windblown dust emissions.
+
+<a id=diff_v533_v54_output_files></a>
+### What differences should I expect in my model output files?
 
 Two key output files (CCTM_PMDIAG and CCTM_APMDIAG) have been replaced with output files from the Explicit and Lumped CMAQ Model Output (ELMO) Module. These files are prefixed with CCTM_ELMO and CCTM_AELMO for instantaneous and average files, respectively. 
 - CCTM_PMDIAG -- > CCTM_ELMO
