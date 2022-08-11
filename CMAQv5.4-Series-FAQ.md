@@ -22,7 +22,10 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 * 
 
 #### New Features and Processes in v5.4
-* 
+* Explicit and Lumped CMAQ Model Output (ELMO) Module
+* Budget Tool 
+* New Diagnostics for the Detailed Emission Scaling, Isolation, and Diagnostics (DESID) Module
+* Automatic chemical reaction mechanism source-code generation with Autochem
 
 #### Further information on v5.4
 * CMAQv5.4 Fact Sheet 
@@ -35,15 +38,18 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 <a id=diff_v533_v54_files></a>
 ## What differences should I expect in my model output files with v5.4 compared to v5.3.3?
 
+Two key output files (CCTM_PMDIAG and CCTM_APMDIAG) have been replaced with output files from the Explicit and Lumped CMAQ Model Output (ELMO) Module. These files are prefixed with CCTM_ELMO and CCTM_AELMO for instantaneous and average files, respectively. 
+- CCTM_PMDIAG -- > CCTM_ELMO
+- CCTM_APMDIG --> CCTM_AELMO
+The new ELMO files allow users to directly output CMAQ scalars (e.g. O3, SO2, NO, ASO4J, AECJ, etc.) and aggregates (e.g. PM25, PMF_OA, etc.). Please see Appendix G of the CMAQ User Guide for detailed information.
+
+A new ascii file for output of Budget information (CCTM_BUDGET_xxx.txt) reports domain-wide process magnitudes. The destination folder must be specified in the RunScript with $OUTDIR or the file will be written to the root directory.
+
 Change in output files - new names and new files
 SOILOUT two different soil outs (used to only have one biogenic option now have 2):
 1.) CCTM_BSOILOUT_* (Beis)
 2.) CCTM_MSOILOUT_* (MegaN)
 potentially two soilouts can now be output from CMAQ depending on what combination of megan/beis is run for BVOC and Soil NOx
-
-Output name changes
-CCTM_PMDIAG -- > CCTM_ELMO
-CCTM_APMDIG --> CCTM_AELMO
 
 Two Additional New files:
 CCTM_BDNSP (related to Biogenics emissions in megan) 
