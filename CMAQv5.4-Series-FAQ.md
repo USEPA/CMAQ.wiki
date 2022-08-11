@@ -41,6 +41,7 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 Two key output files (CCTM_PMDIAG and CCTM_APMDIAG) have been replaced with output files from the Explicit and Lumped CMAQ Model Output (ELMO) Module. These files are prefixed with CCTM_ELMO and CCTM_AELMO for instantaneous and average files, respectively. 
 - CCTM_PMDIAG -- > CCTM_ELMO
 - CCTM_APMDIG --> CCTM_AELMO  
+
 The new ELMO files allow users to directly output CMAQ scalars (e.g. O3, SO2, NO, ASO4J, AECJ, etc.) and aggregates (e.g. PM25, PMF_OA, etc.). Please see Appendix G of the CMAQ User Guide for detailed information.
 
 A new ascii file for output of Budget information (CCTM_BUDGET_xxx.txt) reports domain-wide process magnitudes. The destination folder must be specified in the RunScript with $OUTDIR or the file will be written to the root directory.
