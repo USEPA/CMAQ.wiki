@@ -940,6 +940,12 @@ For each parameter, the subroutine CALC_PMDIAG_DATA is called to lookup the calc
 
 
 ## Post-processors
+### Removal of appendwrf, bldoverlay and blockextract  
+**Type of update**: removal of post-processing tools  
+**Release Version/Date**: CMAQv5.4    
+**Description**: 
+The POST tools appendwrf, bldoverlay, and blockextract are no longer maintained and have been removed from the CMAQ code repository beginning with version 5.4. These tools can still be accessed through previous CMAQ versions.
+
 ### calc_tmetric
 ### combine
 ### hr2day
