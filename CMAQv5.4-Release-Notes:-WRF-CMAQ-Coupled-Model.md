@@ -1,13 +1,13 @@
 # WRF-CMAQ Coupled Model
 ## New WRF-CMAQ model using WRFv4.4 and CMAQv5.4
-[Contact name](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**  new feature  
-**Release Version/Date**  CMAQ5.4  
-**Description**  The new WRF-CMAQ model is based on WRFv4.4 and CMAQv5.4. It supports only RRTMG radiation scheme for short wave aerosol direct effect. It uses core-shell model to perform aerosol optics calculations rather than volume mixing technique as in the previous version of the WRF-CMAQ model.
+[David Wong](mailto:wong.david-c@epa.gov@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: new feature  
+**Release Version/Date**: CMAQv5.4  
+**Description**: The new WRF-CMAQ model is based on WRFv4.4 and CMAQv5.4. It supports only RRTMG radiation scheme for short wave aerosol direct effect. It uses core-shell model to perform aerosol optics calculations rather than volume mixing technique as in the previous version of the WRF-CMAQ model.
 
 The code used to couple the WRFv4.4-CMAQv5.4 models is now released as part of the CMAQ Github Repository.
 
-Starting from WRF V4.4 and CMAQ v5.3.3, user can construct the coupled model with any version of WRF (v4.4 or later) and any version of CMAQ (v5.3.3 or later) with the following steps:
+Starting from WRF V4.4 and CMAQ v5.4, users can construct the coupled model with any version of WRF (v4.4 or later) and any version of CMAQ (v5.4 or later) with the following steps:
 
 * download the desirable version of WRF
 * download the desirable version of CMAQ
@@ -21,9 +21,20 @@ Starting from WRF V4.4 and CMAQ v5.3.3, user can construct the coupled model wit
 
 The "setenv WRF_CMAQ 1" must be there when you compile or recompile code and the "setenv IOAPI the_path_IOAPI" must be there before typing configure.
 
-A complete step by step build process and run instructions are provided in the WRF-CMAQ Tutorial.
+A complete step by step build process and run instructions are provided in the [WRF-CMAQ Tutorial](https://github.com/USEPA/CMAQ/blob/main/DOCS/Users_Guide/Tutorials/CMAQ_UG_tutorial_WRF-CMAQ_build_gcc.md).
 
 **Significance and Impact**  This simplifies the WRF-CMAQ coupled model construction process and lets users have choices to build the coupled model with a desirable version of WRF and CMAQ.
  
-**References**  
-**Internal PRs** [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
+**References**: N/A  
+**Internal PRs**: N/A
+
+## WRF-CMAQ model Aerosol Feedback Bugfix
+[David Wong](mailto:wong.david-c@epa.gov@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: bugfix  
+**Release Version/Date**: CMAQv5.4  
+**Description**: A bug was identified within the CMAQ to WRF coupling routine (twoway_feedback.F90) where aerosol feedback information is transferred from CMAQ to WRF. In doing so, it was found that WRF was not receiving the correct aerosol feedback information due to a looping error relating to the number of layers set to 1 in some cases. 
+
+**Significance and Impact**: For those running the coupled WRF-CMAQ model with short wave radiative feedback, the bugfix now correctly captures the variations in the aerosol optical properties and consequently the direct feedback effects through all layers.
+ 
+**References**: N/A  
+**Internal PRs**: [PR 951](https://github.com/USEPA/CMAQ_Dev/pull/951)
