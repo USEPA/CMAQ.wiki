@@ -1,4 +1,3 @@
-# WRF-CMAQ Coupled Model
 ## New WRF-CMAQ model using WRFv4.4 and CMAQv5.4
 [David Wong](mailto:wong.david-c@epa.gov@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: new feature  
