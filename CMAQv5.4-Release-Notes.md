@@ -1,6 +1,6 @@
 This page contains links to Wiki pages describing current and past CMAQ changes.
 
-   * [Instrumented Models](./CMAQv5.4-Release-Notes%3A-Instrumented-Models)
+   * [Instrumented Models](./CMAQv5.4-Release-Notes:-Instrumented-Models)
    * [WRF-CMAQ Coupled Model](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-WRF-CMAQ-Coupled-Model)
    * [Chemistry](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Chemistry)
    * [Aerosol Dynamics](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Aerosol-Dynamics)
