@@ -15,13 +15,14 @@
 CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancements and new features.
 
 #### CMAQv5.4 System Updates
-* 
-
-#### New Features and Processes in v5.4
 * Explicit and Lumped CMAQ Model Output (ELMO) Module
 * Budget Tool 
 * New Diagnostics for the Detailed Emission Scaling, Isolation, and Diagnostics (DESID) Module
 * Automatic chemical reaction mechanism source-code generation with Autochem
+
+#### New Features and Processes in v5.4
+* An updated version of Carbon Bond version 6 (CB6r5) is available.
+* The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) is a new chemical mechanism available for the first time in CMAQv5.4. More information about the motivation of CRACMM is available on an [EPA Fact Sheet](https://www.epa.gov/cmaq/cmaq-fact-sheets). CRACMM includes new parameterizations for both the gas and particle species.
 
 #### Further information on v5.4
 * CMAQv5.4 Fact Sheet 
