@@ -2,7 +2,7 @@
   # [[Home]]
   # [CMAQ Bugfix Branch](https://github.com/USEPA/CMAQ/wiki/CMAQ-Bugfix-Branch)
   # [[CMAQv5.4 Release Notes]]
-   * [Instrumented Models](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Instrumented-Models)
+   * [Instrumented Models](./CMAQv5.4-Release-Notes%3A-Instrumented-Models)
    * [WRF-CMAQ Coupled Model](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-WRF-CMAQ-Coupled-Model)
    * [Chemistry](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Chemistry)
    * [Aerosol Dynamics](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Aerosol-Dynamics)
