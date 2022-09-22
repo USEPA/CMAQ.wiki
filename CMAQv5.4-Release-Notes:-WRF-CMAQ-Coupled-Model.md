@@ -27,3 +27,14 @@ A complete step by step build process and run instructions are provided in the [
  
 **References**: N/A  
 **Internal PRs**: N/A
+
+## WRF-CMAQ model Aerosol Feedback Bugfix
+[David Wong](mailto:wong.david-c@epa.gov@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: bugfix  
+**Release Version/Date**: CMAQv5.4  
+**Description**: A bug was identified within the CMAQ to WRF coupling routine (twoway_feedback.F90) where aerosol feedback information is transferred from CMAQ to WRF. In doing so, it was found that WRF was not receiving the correct aerosol feedback information due to a looping error relating to the number of layers set to 1 in some cases. 
+
+**Significance and Impact**: For those running the coupled WRF-CMAQ model with short wave radiative feedback, the bugfix now correctly captures the variations in the aerosol optical properties and consequently the direct feedback effects through all layers.
+ 
+**References**: N/A  
+**Internal PRs**: N/A
