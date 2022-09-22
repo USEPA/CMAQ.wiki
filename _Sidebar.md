@@ -5,8 +5,6 @@
    * [Instrumented Models](./CMAQv5.4-Release-Notes%3A-Instrumented-Models)
    * [WRF-CMAQ Coupled Model](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-WRF-CMAQ-Coupled-Model)
    * [Chemistry](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Chemistry)
-   * [Aerosol Dynamics](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Aerosol-Dynamics)
-   * [Aqueous Chemistry, Scavenging and Wet Deposition](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Aqueous-Chemistry-Scavenging-and-Wet-Deposition)
    * [Transport Processes](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Transport-Processes)
    * [Dry Deposition/Air-Surface Exchange](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Dry-Deposition/Air-Surface-Exchange)
    * [Process Analysis](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Process-Analysis)
