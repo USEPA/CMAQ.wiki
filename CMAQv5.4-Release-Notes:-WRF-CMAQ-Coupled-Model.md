@@ -37,4 +37,4 @@ A complete step by step build process and run instructions are provided in the [
 **Significance and Impact**: For those running the coupled WRF-CMAQ model with short wave radiative feedback, the bugfix now correctly captures the variations in the aerosol optical properties and consequently the direct feedback effects through all layers.
  
 **References**: N/A  
-**Internal PRs**: N/A
+**Internal PRs**: [PR 951](https://github.com/USEPA/CMAQ_Dev/pull/951)
