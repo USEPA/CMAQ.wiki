@@ -1,6 +1,6 @@
 
   # [[Home]]
-  # [CMAQ Bugfix Branch](https://github.com/USEPA/CMAQ/wiki/CMAQ-Bugfix-Branch)
+  # [[CMAQ Bugfix Branch]]
   # [[CMAQv5.4 Release Notes]]
    * [Instrumented Models](./CMAQv5.4-Release-Notes%3A-Instrumented-Models)
    * [WRF-CMAQ Coupled Model](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-WRF-CMAQ-Coupled-Model)
