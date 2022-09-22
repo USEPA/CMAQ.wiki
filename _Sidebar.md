@@ -3,7 +3,7 @@
   # [[CMAQ Bugfix Branch]]
   # [[CMAQv5.4 Release Notes]]
    * [Instrumented Models](./CMAQv5.4-Release-Notes%3A-Instrumented-Models)
-   * [WRF-CMAQ Coupled Model](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-WRF-CMAQ-Coupled-Model)
+   * [WRF-CMAQ Coupled Model](./CMAQv5.4-Release-Notes:-WRF-CMAQ-Coupled-Model)
    * [Chemistry](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Chemistry)
    * [Aerosol Dynamics](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Aerosol-Dynamics)
    * [Aqueous Chemistry, Scavenging and Wet Deposition](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%3A-Aqueous-Chemistry-Scavenging-and-Wet-Deposition)
