@@ -1,4 +1,3 @@
-# Instrumented Models
 ## CMAQ-ISAM
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: science update  
