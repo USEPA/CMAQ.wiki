@@ -1,6 +1,6 @@
 ## New WRF-CMAQ model using WRFv4.4 and CMAQv5.4
 [David Wong](mailto:wong.david-c@epa.gov@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: new feature  
+**Type of update**: New Feature  
 **Release Version/Date**: CMAQv5.4  
 **Description**: The new WRF-CMAQ model is based on WRFv4.4 and CMAQv5.4. It supports only RRTMG radiation scheme for short wave aerosol direct effect. It uses core-shell model to perform aerosol optics calculations rather than volume mixing technique as in the previous version of the WRF-CMAQ model.
 
@@ -29,7 +29,7 @@ A complete step by step build process and run instructions are provided in the [
 
 ## WRF-CMAQ model Aerosol Feedback Bugfix
 [David Wong](mailto:wong.david-c@epa.gov@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: bugfix  
+**Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.4  
 **Description**: A bug was identified within the CMAQ to WRF coupling routine (twoway_feedback.F90) where aerosol feedback information is transferred from CMAQ to WRF. In doing so, it was found that WRF was not receiving the correct aerosol feedback information due to a looping error relating to the number of layers set to 1 in some cases. 
 
