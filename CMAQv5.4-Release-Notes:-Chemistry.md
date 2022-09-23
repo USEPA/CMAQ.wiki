@@ -1,10 +1,10 @@
 ## Gas Phase Chemistry
 
-### Carbon Bond Chemical Mechanism Version Version 6 Release 5  (CB6r5)
+### Carbon Bond Chemical Mechanism Version 6 Release 5  (CB6r5)
 
 [Golam Sarwar](mailto:sarwar.golam@epa.gov), U.S. Environmental Protection Agency  
 
-**Type of update:** Science update 
+**Type of update:** Science Update 
 
 **Release Version/Date:** CMAQv5.4  
 
@@ -40,15 +40,15 @@ References:
 
 **Internal PRs:** [PR#731](https://github.com/USEPA/CMAQ_Dev/pull/731) 
 
-### Detailed halogen chemistry update
+### Detailed Halogen Chemistry Update
 
 [Golam Sarwar](sarwar.golam.email@epa.gov), U.S. Environmental Protection Agency  
 
-**Type of update** science update   
+**Type of update**: Science Update   
 
-**Release Version/Date**  CMAQv5.4
+**Release Version/Date**: CMAQv5.4
 
-**Description**
+**Description**:
 
 Two different updates are implemented into the detailed halogen chemistry:
 
