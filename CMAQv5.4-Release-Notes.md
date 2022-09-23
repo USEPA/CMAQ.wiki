@@ -25,11 +25,11 @@ Find the appropriate section below.  Copy and fill out the following template wi
 
 ### Title
 [Contact name](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
-**Type of update** [examples: bug fix, science update, documentation, new feature]  
-**Release Version/Date**  
-**Description**  
-**Significance and Impact**  
-**References**  
-**Internal PRs** [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
+**Type of update**: [examples: Bug Fix, Science Update, Documentation, New Feature]  
+**Release Version/Date**: 
+**Description**:
+**Significance and Impact**:  
+**References**:  
+**Internal PRs**: [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
 
 ```
