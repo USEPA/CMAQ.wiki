@@ -1,5 +1,5 @@
 <p align="center" width="100%">
-    <img width="50%" src="https://github.com/fisidi/CMAQ/wiki/CMAQ_Logo.png">
+    <img width="75%" src="https://github.com/fisidi/CMAQ/wiki/CMAQ_Logo.png">
 </p>
 
   # [[Home]]
