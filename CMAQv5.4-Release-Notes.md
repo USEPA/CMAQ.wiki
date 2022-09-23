@@ -5,6 +5,7 @@ This page contains links to Wiki pages describing current and past changes to th
    * [Chemistry](./CMAQv5.4-Release-Notes:-Chemistry)
    * [Transport Processes](./CMAQv5.4-Release-Notes:-Transport-Processes)
    * [Dry Deposition/Air-Surface Exchange](./CMAQv5.4-Release-Notes:-Dry-Deposition-Air-Surface-Exchange)
+   * [Emissions Updates](./CMAQv5.4-Release-Notes:-Emissions-Updates)
    * [Process Analysis](./CMAQv5.4-Release-Notes:-Process-Analysis)
    * [Structural Improvements](./CMAQv5.4-Release-Notes%:-Structural-Improvements)
    * [Diagnostic Options](./CMAQv5.4-Release-Notes:-Diagnostic-Options)
