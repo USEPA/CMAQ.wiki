@@ -1,4 +1,4 @@
-<p align="right">
+<p align="center">
     <img src="https://github.com/fisidi/CMAQ/wiki/CMAQ_Logo.png">
 </p>
 
