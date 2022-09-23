@@ -22,7 +22,7 @@ Ramboll, the developer of the Carbon Bond chemical mechanism, recently updated t
 
 • No changes in emissions are needed for CB6r5
 
-**Significance and Impact**  
+**Significance and Impact**:
 
 Model simulations were completed with the CB6r3 and CB6r5 over the continental United States for a winter (January) and a summer (July) month in 2016. The update increases monthly mean ozone in both month (Figure 1); however, it also decreases ozone over some areas by small margin. Overall, the impacts of the update on model predictions are small. The impacts are slightly larger in summer than those in winter. It affects Model Bias both at AQS and CASTNET sites (Figure 2) by small margins.
 
@@ -107,7 +107,7 @@ The second update:
 
 Ramboll, the developer of the Carbon Bond chemical mechanism, recently updated the chemical mechanism (CB6r5) and implemented it into the Comprehensive Air quality Model with extensions (CAMx) (Yarwood et al., 2020). The Carbon Bond chemical mechanism in CMAQ  has recently been updated into CB6r5 (PR #731). Here, the updates related to CB6r5 are incorporated into the combined chemical mechanism containing the Carbon Bond chemical mechanism and the detailed halogen chemistry (CB6r5m_ae7_aq). In summary, Cb6r3m is updated into Cb6r5m keeping the detailed halogen chemistry updates contained in Cb6r3m. 
 
-**Significance and Impact**  
+**Significance and Impact**:  
 
 The first update:
 
@@ -161,15 +161,15 @@ References:
 
 **Internal PRs** [PR#717, PR#738](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
 
-### Simple halogen chemistry update
+### Simple Halogen Chemistry Update
 
 [Golam Sarwar](sarwar.golam.email@epa.gov), U.S. Environmental Protection Agency  
 
-**Type of update** science update   
+**Type of update**: Science Update   
 
-**Release Version/Date**  CMAQv5.4
+**Release Version/Date**: CMAQv5.4
 
-**Description**  Several changes were made to the simple halogen chemistry which are described below:
+**Description**: Several changes were made to the simple halogen chemistry which are described below:
 
 First change:
 
@@ -206,7 +206,7 @@ k = (OPEN + SURF - SEAICE) × prescribed first order halogen mediated rate const
 k = 0 when OPEN+SURF ≤ 0.001
 
 
-**Significance and Impact**  
+**Significance and Impact**:  
 
 First change:
 
@@ -229,24 +229,24 @@ Two different model simulations were completed using the existing and updated im
 ![image](https://user-images.githubusercontent.com/2692799/167717690-4e217cf9-5432-4f2d-8ed4-50a269f156e5.png)  
 **Figure 3: Impact of the updated implementation of halogen chemistry on O3**
 
-**References**  
+**References**:  
 
 1.	Sarwar, G.; Gantt, B.; Foley, K.; Fahey, K.; Spero T. L.; Kang, D., Mathur, Rohit M., Hosein F.; Xing, J.; Sherwen, T.; Saiz-Lopez, A., 2019: Influence of bromine and iodine chemistry on annual, seasonal, diurnal, and background ozone: CMAQ simulations over the Northern Hemisphere, Atmospheric Environment, 213, 395-404.
 2.	Sarwar, G.; Gantt, B.; Schwede, D.; Foley, K.; Mathur, M.; Saiz-Lopez, A., 2015: Impact of enhanced ozone deposition and halogen chemistry on tropospheric ozone over the Northern Hemisphere, Environmental Science & Technology, 49(15):9203-9211.
 
 **Internal PRs** [PR#712, PR#784, PR#870](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
 
-### DMS chemistry
+### DMS Chemistry
 
 [Golam Sarwar](sarwar.golam.email@epa.gov), U.S. Environmental Protection Agency 
 
-**Type of update** new feature  
+**Type of update**: New Feature  
 
-**Release Version/Date**  CMAQv5.4
+**Release Version/Date**: CMAQv5.4
 
-**Description**  
+**Description**:  
 
-Dimethyl sulfide (DMS) chemistry was previously added in the hemispheric CMAQ model. The details of the chemistry, emissions and theirs impact on model results over the Northern Hemisphere are described in Zhao et al. (2021). Here, DMS chemistry is combined with cb6r5 chemical mechanism and implemented into the regional CMAQ model. The DMS chemistry consists of 2 chemical reactions wih OH, 1 reaction with NO3, and 1 reaction with Cl. 
+Dimethyl sulfide (DMS) chemistry was previously added in the hemispheric CMAQ model. The details of the chemistry, emissions and their impact on model results over the Northern Hemisphere are described in Zhao et al. (2021). Here, DMS chemistry is combined with cb6r5 chemical mechanism and implemented into the regional CMAQ model. The DMS chemistry consists of 2 chemical reactions with OH, 1 reaction with NO3, and 1 reaction with Cl. 
 
 DMS + OH = SO2 + MEO2 + FORM (abstraction channel)
 
@@ -258,9 +258,9 @@ DMS + Cl = 0.86 × SO2 + 0.14 × MSA + MEO2 + 0.45 × FORM + 0.45 × HCl + 0.55 
 
 These reactions produce SO2 which is then oxidized into sulfate via gas-phase and aqueous-phase chemical reactions. DMS emissions from ocean are calculated using the gas transfer velocity and climatological DMS concentrations in seawater reported by Lana et al. (2011).
 
-**Significance and Impact**  
+**Significance and Impact**:  
 
-Model sensitivity simulations were completed using cb6r5_ae7_aq chemical mechanism without and with the DMS chemistry over the continental US domain for January and July in 2016. DMS chemistry enhances SO2 over seawater and adjacent land areas by 0-45 pptv in January and 0-60 ppt in July (Figure 1). It  enhances sulfate over seawater and adjacent land areas by 0-0.2 μg/m3 in January and 0-0.7 μg/m3 in July (Figure 2). Impact over the interior portion of the modeling domain is generally small.
+Model sensitivity simulations were completed using cb6r5_ae7_aq chemical mechanism without and with the DMS chemistry over the continental US domain for January and July in 2016. DMS chemistry enhances SO2 over seawater and adjacent land areas by 0-45 pptV in January and 0-60 pptV in July (Figure 1). It  enhances sulfate over seawater and adjacent land areas by 0-0.2 μg/m3 in January and 0-0.7 μg/m3 in July (Figure 2). Impact over the interior portion of the modeling domain is generally small.
 
 Impact of the DMS chemistry on model performance was calculated using data from all networks (Figure 3). It can affect Normalized Mean Bias for sulfate at CASTNET, CSN and IMPROVE networks. However, the impacts are generally small when all sites are considered for calculating Normalized Mean Bias. Impacts on Normalized Mean Bias can be higher in coastal areas. It’s impact on ozone is small (< ±0.3 ppb) and impact on model performance is negligible.
 
@@ -273,7 +273,7 @@ Impact of the DMS chemistry on model performance was calculated using data from 
 
 Existing ocean files will not work with the DMS chemistry; new ocean files with DMS concentrations in seawater are needed and can be generated using a new python based tool.
 
-**References**  
+**References**:  
 
 1. Zhao, J., Sarwar, G., Gantt, B., Foley, K., Kang, D., Fahey, K., Mathur, R., Henderson, B. H., Pye, H. O. T., Zhang, Y., Saiz-Lopez, A., 2021. Impact of dimethylsulfide chemistry on air quality over the Northern Hemisphere, Atmospheric Environment, 244, 117961:1-10.
 2. Lana, A., Bell, T.G., Simó, R., Vallina, S.M., Ballabrera-Poy, J., Kettle, A.J., Dachs, J., Bopp, L., Saltzman, E.S., Stefels, J., Johnson, J.E., Liss, P.S., 2011. An updated climatology of surface dimethlysulfide concentrations and emission fluxes in the global ocean. Global Biogeochemical Cycles, 25, GB1004,doi:10.1029/2010GB003850.
@@ -284,26 +284,26 @@ Existing ocean files will not work with the DMS chemistry; new ocean files with 
 
 [Golam Sarwar](mailto:sarwar.golam@epa.gov), U.S. Environmental Protection Agency  
 
-**Type of update:** Bugfix 
+**Type of update**: Bug Fix 
 
-**Release Version/Date:** CMAQv5.4  
+**Release Version/Date**: CMAQv5.4  
 
-**Description:** 
+**Description**: 
 
 Two different types of bugs are fixed in RACM2:
 
 The first update:
 
-CMAQ has two options for calculating in-line biogenic emissions: BEIS and MEGAN. For BEIS, CMAQ uses an emission profile for calculating in-line biogenic emissions. Xiaoyang Chen at Northeastern University notified that CMAQ (BEIS) does not generate any monoterpene emissions when in-line option is enabled with RACM2. Emission profile “B10RD” is currently used for RACM2; however, it does not contain correct mapping which results in no monoterpene emissions. An emission profile “B3V10” was generated when RACM2 was initially implemented in CMAQ which contains correct mapping of model species. The model is revised to remove emission profile “B10RD” and add the emission profile “B3V10”. Biogenic emissions calculation using MEGAN does not use this profile and works properly.
+CMAQv5.4 has two options for calculating in-line biogenic emissions: BEIS and MEGAN. For BEIS, CMAQ uses an emission profile for calculating in-line biogenic emissions. Xiaoyang Chen at Northeastern University notified that CMAQ (BEIS) does not generate any monoterpene emissions when in-line option is enabled with RACM2. Emission profile “B10RD” is currently used for RACM2; however, it does not contain correct mapping which results in no monoterpene emissions. An emission profile “B3V10” was generated when RACM2 was initially implemented in CMAQ which contains correct mapping of model species. The model is revised to remove emission profile “B10RD” and add the emission profile “B3V10”. Biogenic emissions calculation using MEGAN does not use this profile and works properly.
 
 The second update:
 
 RACM2 in CMAQv533 contains several bugs related to kinetics which are now corrected.
 (1)	Rate constant for reaction #R40 is missing a negative sign (mech_racm2_ae6_aq.def)
-(2)	Bill Stockwell identified that raw data files for HCHO photolysis contain error and provided updated raw data files (HCHO_MOL_RACM2 and HCHO_RAD_RACM2)
+(2)	Bill Stockwell identified that raw data files for HCHO photolysis contain errors and provided updated raw data files (HCHO_MOL_RACM2 and HCHO_RAD_RACM2)
 (3)	CSQY_DATA.F contains an initialization problem (CSQY_DATA.F)
 
-**Significance and Impact** 
+**Significance and Impact**: 
 
 The first update:
 
@@ -333,32 +333,32 @@ Figure 3: (a) Differences in predicted mean sulfate concentrations with the upda
 
 ### The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) Version 1.0
 [Havala O. T. Pye](mailto:pye.havala@epa.gov), U.S. Environmental Protection Agency  
-**Type of update:** Science Update  
-**Release Version/Date:** CMAQv5.4  
-**Description:**  The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) builds on the history of the Regional Atmospheric Chemistry Mechanism, Version 2 (RACM2) and aims to couple gas- and particle-phase chemistry by treating the entire pool of atmospheric reactive organic carbon (ROC) relevant to present-day emissions. CRACMM species were developed to represent the total emissions of ROC, considering the OH reactivity, ability to form ozone and secondary organic aerosol (SOA), and other properties of individual emitted compounds. The chemistry of CRACMM, which includes autoxidation, multigenerational oxidation, and the treatment of semivolatile and intermediate volatility compounds, was built using a variety of sources including literature and other mechanisms (MCM, GECKO, and SAPRC18/mechgen). Compared to RACM2, the number of traditional volatile organic carbon species is reduced and the number of oxygenated and semivolatile to intermediate volatility precursors are increased in the mechanism. In addition, explicit hazardous air pollutants (toluene; 1,3-butadiene; and acrolein) are added to better characterize exposures relevant for human health. 
+**Type of update**: Science Update  
+**Release Version/Date**: CMAQv5.4  
+**Description**: The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) builds on the history of the Regional Atmospheric Chemistry Mechanism, Version 2 (RACM2) and aims to couple gas- and particle-phase chemistry by treating the entire pool of atmospheric reactive organic carbon (ROC) relevant to present-day emissions. CRACMM species were developed to represent the total emissions of ROC, considering the OH reactivity, ability to form ozone and secondary organic aerosol (SOA), and other properties of individual emitted compounds. The chemistry of CRACMM, which includes autoxidation, multigenerational oxidation, and the treatment of semivolatile and intermediate volatility compounds, was built using a variety of sources including literature and other mechanisms (MCM, GECKO, and SAPRC18/mechgen). Compared to RACM2, the number of traditional volatile organic carbon species is reduced and the number of oxygenated and semivolatile to intermediate volatility precursors are increased in the mechanism. In addition, explicit hazardous air pollutants (toluene; 1,3-butadiene; and acrolein) are added to better characterize exposures relevant for human health. 
 
 CRACMMv1 is available in two versions: base CRACMMv1 and CRACMMv1AMORE. The development of base CRACMMv1 is described by Pye et al. and the application of CRACMMv1 within CMAQ to the northeast U.S. in summer 2018 as well as comparison with other mechanisms is presented by Place et al. CRACMMv1AMORE replaces the base isoprene chemistry of CRACMMv1 (which was largely ported from RACM2) with a graph theory-based condensation of a detailed isoprene mechanism developed by Prof. Faye McNeill's team at Columbia University. The AMORE version is documented in work by Wiser et al.
 
 One feature of CRACMM is the specification of representative structures for all species in the mechanism. Metadata, including a representative compound name, description of explicit vs lumped nature, a [SMILES string](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system), and DTXSID identifier in the [EPA Chemicals Dashboard](https://comptox.epa.gov/dashboard/) (if available) are appended to the species namelists (GC, NR, and AE). This information is leveraged to determine conservation of mass across chemical reactions (see the CHEMMECH README in the UTIL directory), determination of species properties such as solubility, and to communicate how species are conceptualized. Representative compound information from the namelists are matched with species descriptions (a verbose string description in cracmm1_speciesdescription.csv) using python to provide markdown file descriptions of the mechanism species. See the CMAQ Users' Guide Chapter 6 for more information on CRACMM.
 
-Supporting data for CRACMM, including information on how to map emissions to the mechanism, will be available in a [CRACMM github repository](https://github.com/USEPA/CRACMM) .
+Supporting data for CRACMM, including information on how to map emissions to the mechanism, will be available in a [CRACMM github repository](https://github.com/USEPA/CRACMM).
 
-**Significance and Impact:**  CRACMM couples SOA formation with radical chemistry and updates the representation of a number of chemical systems. CRACMM is being released as a research mechanism so that it may undergo testing in various applications with the aim of making it the default chemistry option in the future. A fact sheet describing the CRACMM effort is available on [EPA's CMAQ website](https://www.epa.gov/cmaq/cmaq-fact-sheets).
+**Significance and Impact**: CRACMM couples SOA formation with radical chemistry and updates the representation of a number of chemical systems. CRACMM is being released as a research mechanism so that it may undergo testing in various applications with the aim of making it the default chemistry option in the future. A fact sheet describing the CRACMM effort is available on [EPA's CMAQ website](https://www.epa.gov/cmaq/cmaq-fact-sheets).
 
-**References:**  
+**References**:  
 1. Pye, H., B. Place, B. Murphy, K. Seltzer, C. Allen, I. Piletic, E. D'Ambro, R. Schwantes, M. Coggon, S. Farrell, E. Saunders, L. Xu, G. Sarwar, W. Hutzell, K. Foley, G. Pouliot and W. Stockwell, Linking Gas, Particulate, and Toxic Endpoints to Air Emissions In The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) version 1.0, in preparation for Atmospheric Chemistry and Physics.
 2. Place, B, K. Seltzer, C. Allen, B. Murphy, K. Appel, I. Piletic, E. D'Ambro, R. Schwantes, M. Coggon, S. Farrell, E. Saunders, L. Xu, G. Sarwar, W. Hutzell, W. Stockwell, A. Torres-Vazquez, J. Pleim and H. Pye, Application of the Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) to simulation of air quality in the Northeast USA, in preparation for Atmospheric Chemistry and Physics.
 3. Wiser, F., B. Place, H. Pye, and V. F. McNeill, Development and application of the AMORE isoprene chemistry condensation, in preparation for Geoscientific Model Development.
 
 **Internal PRs:** [PR#908](https://github.com/USEPA/CMAQ_Dev/pull/908) 
 
-### EBI solver update
+### EBI Solver Update
 
 [Golam Sarwar](mailto:sarwar.golam@epa.gov), U.S. Environmental Protection Agency  
 
-**Type of update** Science update
+**Type of update**: Science Update
 
-**Description**  
+**Description**:  
 
 CMAQ provides three different gas-phase chemistry solvers: the Euler Backward Iterative (EBI), the Rosenbrock and the Gear solvers. The EBI method is not a generalized solver and needs to be developed for each chemical mechanism. However, it is generally faster than the Rosenbrock and the Gear solvers. CMAQ uses following procedure for determining convergence in the EBI solver:
 
@@ -373,7 +373,7 @@ o	AERROR( S ) = MAX( ABS( YC(S)-YCP(S) ), 1.0D-30 )
 o	RERROR( S ) = AERROR( S ) / MAX(1.0D-08, ABS( YC(S)+YCP(S) ) )
 
 
-**Significance and Impact**  
+**Significance and Impact**: 
 
 These updates are implemented in solvers for all mechanisms and have been tested in cb6r3_ae7_aq, cb6r5_ae7_aq, racm2_ae6_aq, saprc07tic_ae7i_aq. Model sensitivity runs were completed using existing and updated convergence criteria for a 10-day period in summer using 128 processors. Model with updated convergence criteria shows some improvement in model runtime without any substantial impact on model results. For example, model with cb6r3_ae7_aq shows a runtime improvement of 2%, cb6r5_ae7_aq shows an improvement of 1%, racm2_ae6_aq shows an improvement of 3%, and saprc07tic_ae7i_aq shows an improvement of 4%. 
 
@@ -385,7 +385,7 @@ Model with updated convergence criteria has only small impacts on model results.
 Figure 1: Impact of updated convergence criteria in EBI solver on predicted ozone
 
 
-**References**  
+**References**:   
 
 None
 
@@ -395,44 +395,44 @@ None
 
 #### Two-Moment Option for Particle Coagulation
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update** bug fix/science update 
-**Release Version/Date**  CMAQv5.4
+**Type of update**: Bug Fix/Science Update 
+**Release Version/Date**: CMAQv5.4
 
-**Description**  
+**Description**:  
 The current three-moment approach for modeling coagulation for the Aitken and Accumulation modes (intermodal and intramodal coagulation) was found to be inconsistent with sectional and particle-resolved approaches via box modeling. A two-moment approach was documented by Whitby et al. (1991) and is implemented here as a default option.
 
-**Significance and Impact**  
+**Significance and Impact**:  
 Minimal change to PM concentration predictions or code structure. Non-negligible impact on fine-mode particle sizes and number concentrations.
 
-**References**  
+**References**:  
 Whitby, McMurry, Shankar, and Binkowski. Modal Aerosol Dynamics Modeling, Report to the Atmospheric Research and Exposure Assessment Laboratory, US EPA, 1991.
 
 **Internal PRs** [PR#879](https://github.com/USEPA/CMAQ_Dev/pull/879) 
 
 #### Sulfuric Acid Conservation in VOLINORG
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update** bug fix
-**Release Version/Date**  CMAQv5.4
+**Type of update**: Bug Fix
+**Release Version/Date**: CMAQv5.4
 
-**Description**  
+**Description**:   
 The current implementation of sulfuric acid mass transfer from the gas to particle phase in the VOLINORG subroutine assumes that the sulfuric acid concentration leaving the subroutine equals the concentration calculated using a pseudo-steady-state assumption with the gas production rate divided by the condensation sink. This concentration could be higher or lower than the abundance of sulfuric acid predicted after execution of the chemistry model, so sulfur is not conserved. Since H2SO4 at the beginning of VOLINORG already has the gas-phase production in it from the chemistry module, a more conservative approach is now used, equivalent to:
 H2SO4_FINAL = H2SO4_INITIAL - [Change in ASO4]* MWSO4/MWH2SO4.
 
-**Significance and Impact**  
+**Significance and Impact**: 
 Differences in sulfuric acid concentrations at the surface up to a factor of 100, but these are always during cases where the absolute concentration is below 0.1 ug m-3. Generally dry and wet deposition decrease, but not by large amounts when run on the Southeast benchmark case. 
 
-**References**  
+**References**: 
 **Internal PRs** [PR#636](https://github.com/USEPA/CMAQ_Dev/pull/636) 
 
 #### Update Aerosol Size Distribution Check for ICs and BCs
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update** bug fix/science update 
-**Release Version/Date**  CMAQv5.4
+**Type of update**: Bug Fix/Science Update 
+**Release Version/Date**: CMAQv5.4
 
-**Description**  
+**Description**:
 The aerosol size distribution parameters (number, surface area, and speciated mass) from the initial and boundary conditions is read in and 'conditioned' by the aero_check_icbc routine in AERO_DATA.F. This routine checks to make sure that the total aerosol mass, number and surface area are above zero and that they combine to give appropriate modal diameter and standard deviation (i.e. within the bounds asserted in AERO_DATA.F). If the parameters do not meet the constraints imposed, then the number and/or surface area may be adjusted in order to fit reference values for diameter and standard deviation.
 
-There are complexities to this issue that were not adequately accounted for in the current Research branch implementation. First, the current implementation only supports inputs where the surface area specifies the dry distribution, but inputs could be configured for the wet deposition and thus contradict the expectations of the conditioning module. An option is now provided in the CCTM runscript to specify the nature of the surface area input for initial and boundary conditions independently.
+There are complexities to this issue that were not adequately accounted for in the current implementation. First, the current implementation only supports inputs where the surface area specifies the dry distribution, but inputs could be configured for the wet deposition and thus contradict the expectations of the conditioning module. An option is now provided in the CCTM runscript to specify the nature of the surface area input for initial and boundary conditions independently.
 
 Secondly, it is possible that no surface area parameter is provided on the inputs. This use case is now supported with options on the CCTM runscript that control the initial and boundary conditions independently.
 
@@ -444,42 +444,44 @@ Deprecated variables including AVISDIAG, ZERO_PCSOA and AOD are also removed sin
 
 A related and potentially more impactful issue looms with respect to how CMAQ is treating SOA. Currently semivolatile organic species are considered 'wet' and their impact is negated when transporting aerosol surface area. It is difficult to disentangle that option from the assumptions of the boundary conditions. With this Pull Request, we will have the option to ignore the aerosol surface area from the BCs (BC_AERO_M2USE = F), which will provide an incremental step toward allowing the SOA to be treated as 'dry'.
 
-**Significance and Impact**  
-Impact on surface concentrations and domain-wide budget were assessed for a July 2016 case. Average PM2.5 surface concentrations changed by les than 0.025 ug m-3. Average Accumulation and Aitken mode diameters changed by less than 2.5 nm.
+**Significance and Impact**:
+Impact on surface concentrations and domain-wide budget were assessed for a July 2016 case. Average PM2.5 surface concentrations changed by less than 0.025 ug m-3. Average Accumulation and Aitken mode diameters changed by less than 2.5 nm.
 
-**References**  
+**References**: N/A
 **Internal PRs** [PR#874](https://github.com/USEPA/CMAQ_Dev/pull/874) 
 
 #### Reclassify all SOA species as 'dry' aerosol
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update** science update 
-**Release Version/Date**  CMAQv5.4
+**Type of update**: Science Update 
+**Release Version/Date**: CMAQv5.4
 
-**Description**  
+**Description**: 
 SOA is currently categorized as 'wet' aerosol for the purposes of calculating aerosol surface area for transport. CMAQ recalculates the surface area ignoring wet aerosol components in order to prevent unstable calculations during vertical updrafts. The approach of considering SOA as one of these wet components was made more than a decade ago and doesn't appear necessary for current CMAQ numerical stability.
 
 This PR builds on top of PR #874 by using the improved IC/BC size distribution conditioning. It's important to note that if all organics are treated as dry aerosol, then there is an inconsistency with existing boundary conditions, which have aerosol surface area consistent with assuming the SOA is wet. Until new boundary conditions are generated with SOA as dry, it is strongly recommended to ignore aerosol surface area inputs from ICs and BCs. This is achieved with a runscript option introduced in PR #874 (IC_AERO_M2USE and BC_AERO_M2USE).
 
-**Significance and Impact**  
+**Significance and Impact**:  
 Modest decreases to organic aerosol concentrations throughout the US domain for a July 1-31, 2016 case. Some reductions in bias, but changes are not very large.
 
-**References**  
-**Internal PRs** [PR#890](https://github.com/USEPA/CMAQ_Dev/pull/890) 
+**References**: N/A
+**Internal PRs**: [PR#890](https://github.com/USEPA/CMAQ_Dev/pull/890) 
 
 #### Simplify Aerosol Chemical Namelist
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update** interface update 
-**Release Version/Date**  CMAQv5.4
+**Type of update**: Interface Update  
+**Release Version/Date**: CMAQv5.4
 
-**Description**  
-Aerosol species are currently provided to the AE namelist with mode suffixes indicating the size of the particles the specie sis applicable for (e.g. aitken, accumulaiton, or coarse). This PR removes the suffix from all chemical species names on the AE namelist, removes duplicative species names so that only one entry for each chemical species persists, and then adds 3 columns with T/F values indicating for which modes this species should be considered. The CGIRD_SPC routine reads in the aerosol chemical species and distributes the species in modal space using a new routine added to the AERO_DATA file outside of the AERO_DATA module. This routine must be outside of AERO_DATA because AERO_DATA uses CGRID_SPCS for information as well.
+**Description**:  
+Aerosol species are currently provided to the AE namelist with mode suffixes indicating the size of the particles the species is applicable for (e.g. aitken, accumulaiton, or coarse). This PR removes the suffix from all chemical species names on the AE namelist, removes duplicative species names so that only one entry for each chemical species persists, and then adds 3 columns with T/F values indicating for which modes this species should be considered. The CGIRD_SPC routine reads in the aerosol chemical species and distributes the species in modal space using a new routine added to the AERO_DATA file outside of the AERO_DATA module. This routine must be outside of AERO_DATA because AERO_DATA uses CGRID_SPCS for information as well.
 
-Code has also been added to chemmech to process the new namelist format correctly. The depdnence on the AERO_DATA table has been removed here so there are in effect fewer checks for chemmech than there are for the CCTM, but users will still encounter the checks when they eventually run the CCTM. The alternative is to have AERO_DATA tables in two places and this is not desired at this time.
+Code has also been added to chemmech to process the new namelist format correctly. The dependence on the AERO_DATA table has been removed here so there are in effect fewer checks for chemmech than there are for the CCTM, but users will still encounter the checks when they eventually run the CCTM. The alternative is to have AERO_DATA tables in two places and this is not desired at this time.
 
-**Significance and Impact**  
+**Significance and Impact**:  
 No impact on predictions should be observed.
 
-**References**  
-**Internal PRs** [PR#885](https://github.com/USEPA/CMAQ_Dev/pull/885) 
+**References**: N/A  
+**Internal PRs**: [PR#885](https://github.com/USEPA/CMAQ_Dev/pull/885) 
 
 ## Aqueous Chemistry, Scavenging and Wet Deposition
+
+No Changes
