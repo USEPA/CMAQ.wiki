@@ -1,4 +1,4 @@
-![LOGO](./CMAQ_Logo.png)
+[[CMAQ_Logo.png]]
 
   # [[Home]]
   # [[CMAQ Bugfix Branch]]
