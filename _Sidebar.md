@@ -1,4 +1,4 @@
-[[CMAQ_Logo.png]]
+![](https://github.com/fisidi/CMAQ/wiki/CMAQ_Logo.png)
 
   # [[Home]]
   # [[CMAQ Bugfix Branch]]
