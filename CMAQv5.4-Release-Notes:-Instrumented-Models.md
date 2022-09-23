@@ -1,6 +1,6 @@
 ## CMAQ-ISAM
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: science update  
+**Type of update**: Science Update  
 **Release Version/Date**: CMAQv5.4  
 **Description**:  
 The changes to ISAM include the added flexibility for the user to define how secondarily formed gaseous species are assigned to sources of parent reactants. Previously, daughter products were always assigned equally among the parents. However, in some applications, particularly in O3 apportionment, other assignment schemes are desired and requested by the users. The following options are now available in CMAQ-ISAM:
@@ -24,7 +24,7 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 
 ## CMAQ-ISAM tagclasses for Hazardous Air Pollutants (HAPs)
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: new feature  
+**Type of update**: New Feature  
 **Release Version/Date**: CMAQv5.4     
 **Description**: Several tagclasses were added to CMAQ-ISAM to track the source contributions for HAPs. The below table lists the tagclasses and their HAPs.
 
@@ -42,7 +42,7 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 
 ## CMAQ-DDM-3D
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: science update  
+**Type of update**: Science Update  
 **Release Version/Date**: CMAQv5.4  
 **Description**:  
 **Significance and Impact**:  
@@ -51,7 +51,7 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 
 ## Speed up DDM3 solution of Gas Chemistry Sensitivities
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: science or numerical update  
+**Type of update**: Science/Numerical Update  
 **Release Version/Date**:  CMAQ version 5.4
 
 **Description**: In DDM3D's method for solving sensitivities from gas chemistry, code changes shortened CMAQ_DDM3D runtimes by 15% to 35% dependent on the chemical mechanism used. The changes also implemented DDM3D's approach for gas chemistry in the Rosenbrock and SMVGear solvers so CMAQ_DDM3D can use any of the available gas chemistry solvers. The option better supports using CMAQ_DDM3D built with the cb6r5m_ae7_aq mechanism because the Rosenbrock solver is recommended for the cb6r5m_ae7_aq mechanism.
