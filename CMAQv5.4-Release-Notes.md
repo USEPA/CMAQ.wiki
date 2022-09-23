@@ -14,7 +14,7 @@ This page contains links to Wiki pages describing current and past changes to th
    * [Utilities](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%Utilities)
 
 
-For a high level summary and comparison to previous verisons please see the [CMAQv5.4 Series FAQ](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Series-FAQ)
+For a high level summary and comparison to previous versions please see the [CMAQv5.4 Series FAQ](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Series-FAQ)
 
 To add new enteries to the release notes Wiki Page please use the template below.
 
