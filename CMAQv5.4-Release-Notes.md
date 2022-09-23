@@ -1,4 +1,4 @@
-This page contains links to Wiki pages describing current and past CMAQ changes.
+This page contains links to Wiki pages describing current and past changes to the CMAQ system.
 
    * [Instrumented Models](./CMAQv5.4-Release-Notes:-Instrumented-Models)
    * [WRF-CMAQ Coupled Model](./CMAQv5.4-Release-Notes:-WRF-CMAQ-Coupled-Model)
