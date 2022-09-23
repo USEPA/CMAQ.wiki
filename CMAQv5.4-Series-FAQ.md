@@ -28,6 +28,7 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 * STAGE structural and aerosol dry deposition updates ...
 * MEGAN online biogenic emission option ... 
 * The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) is a new chemical mechanism available for the first time in CMAQv5.4. More information about the motivation of CRACMM is available on an [EPA Fact Sheet](https://www.epa.gov/cmaq/cmaq-fact-sheets). CRACMM includes new parameterizations for both the gas and particle species.
+* Community partners from Tsinghua University have contributed a research-grade chemical mechanism that implements the Two-Dimensional Volatility Basis Set (2D-VBS) for SOA formation and aging. It is built upon the SAPRC07 gas-phase mechanism and is available from the Github repo via a dedicated branch ('2DVBS').  
 
 #### Further information on v5.4
 * CMAQv5.4 Fact Sheet 
