@@ -7,7 +7,7 @@ This page contains links to Wiki pages describing current and past changes to th
    * [Dry Deposition/Air-Surface Exchange](./CMAQv5.4-Release-Notes:-Dry-Deposition-Air-Surface-Exchange)
    * [Emissions Updates](./CMAQv5.4-Release-Notes:-Emissions-Updates)
    * [Process Analysis](./CMAQv5.4-Release-Notes:-Process-Analysis)
-   * [Structural Improvements](./CMAQv5.4-Release-Notes%:-Structural-Improvements)
+   * [Structural Improvements](./CMAQv5.4-Release-Notes:-Structural-Improvements)
    * [Diagnostic Options](./CMAQv5.4-Release-Notes:-Diagnostic-Options)
    * [Pre-processors and Utilities](./CMAQv5.4-Release-Notes:-Pre-processors-and-Utilities)
    * [PYTOOLS](./CMAQv5.4-Release-Notes:-PYTOOLS)
