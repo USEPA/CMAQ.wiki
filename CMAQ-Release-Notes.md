@@ -61,6 +61,8 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 
 Additionally, some code structure changes were made to the DDM-3D mainly in the gas phase chemistry routines.  Of note is the ability of the model to now calculate gas phase Jacobians inline making the code more flexible to accept new chemical mechanisms as well as changes to existing ones. 
 
+**Significance and Impact** No changes to sensitivity outputs should be expected in this release outside the ones caused by modifications of the base CMAQ science routines. 
+
 **Internal PRs** [PR#609](https://github.com/USEPA/CMAQ_Dev/pull/609), [PR#630](https://github.com/USEPA/CMAQ_Dev/pull/630), [PR#922](https://github.com/USEPA/CMAQ_Dev/pull/922), [PR#929](https://github.com/USEPA/CMAQ_Dev/pull/929), [PR#930](https://github.com/USEPA/CMAQ_Dev/pull/930), [PR#935](https://github.com/USEPA/CMAQ_Dev/pull/935), [PR#946](https://github.com/USEPA/CMAQ_Dev/pull/946)
 
 ### Speed up DDM3 solution of Gas Chemistry Sensitivities
