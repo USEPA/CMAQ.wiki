@@ -17,5 +17,5 @@
    * [Pre-processors and Utilities](./CMAQv5.4-Release-Notes:-Pre-processors-and-Utilities)
    * [PYTOOLS](./CMAQv5.4-Release-Notes:-PYTOOLS)
    * [Post-processors](./CMAQv5.4-Release-Notes:-Post-processors)
-   * [Utilities](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Release-Notes%Utilities)
+   * [Utilities](./CMAQv5.4-Release-Notes:-Utilities)
 # [[CMAQv5.4-Series-FAQ]]

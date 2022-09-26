@@ -1,4 +1,4 @@
-### Activate Dry Deposition Diagnostic Output for PMOTHR
+## Activate Dry Deposition Diagnostic Output for PMOTHR
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update  
 **Release Version/Date**: CMAQv5.4  
@@ -10,8 +10,8 @@ None.
 **References**: N/A   
 **Internal PRs** [PR#808](https://github.com/USEPA/CMAQ_Dev/pull/808) 
 
-### M3DRY
-#### New Aerosol Deposition Model (aero_depv)  
+## M3DRY
+### New Aerosol Deposition Model (aero_depv)  
 [Jon Pleim](mailto:pleim.jon@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update  
 **Release Version/Date**: CMAQv5.4  
@@ -25,7 +25,7 @@ Pleim, J., Ran, L., Saylor, R. Willison, J., Binkowski, F. 2022. A New Aerosol D
 
 **Internal PRs**: [PR#842](https://github.com/USEPA/CMAQ_Dev/pull/842) 
 
-### STAGE
+## STAGE
 ### Land Use and Deposition Species Mapping
 [Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix, New Feature  
@@ -112,7 +112,7 @@ Yi, X., Momentum Transfer within Canopies, J. Applied Meteorology and Climatolog
 
 **Internal PRs**: [PR#883](https://github.com/USEPA/CMAQ_Dev/pull/883) 
 
-### Remove Remnants of Reading Dry Deposition Velocities from MCIP
+## Remove Remnants of Reading Dry Deposition Velocities from MCIP
 [Chris Nolte](mailto:nolte.chris@epa.gov), U.S. Environmental Protection Agency  
 
 **Type of Update**: Bug Fix
