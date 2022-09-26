@@ -1,4 +1,4 @@
-## Gas Phase Chemistry
+## Mechanism Updates
 
 ### Carbon Bond Chemical Mechanism Version 6 Release 5  (CB6r5)
 
@@ -385,15 +385,23 @@ Model with updated convergence criteria has only small impacts on model results.
 Figure 1: Impact of updated convergence criteria in EBI solver on predicted ozone
 
 
-**References**:   
+**References**: N/A  
 
-None
+**Internal PRs** [PR#782](https://github.com/USEPA/CMAQ_Dev/pull/782) 
 
-**Internal PRs** [PR#782](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
+### Removal of saprc07tic_ae6i_aq and saprc07tic_ae6i_aqkmti mechanisms
+
+[Golam Sarwar](sarwar.golam.email@epa.gov), U.S. Environmental Protection Agency 
+
+**Type of update**: Model Clean-up
+
+**Release Version/Date**: CMAQv5.4
+
+**Description**:  The saprc07tic_ae6i_aq and saprc07tic_ae6i_aqkmti mechanisms are no longer maintained and have been removed from the CMAQ code repository beginning with version 5.4. These mechanisms can still be accessed and run through previous CMAQ versions.
 
 ## Aerosol Dynamics
 
-#### Two-Moment Option for Particle Coagulation
+### Two-Moment Option for Particle Coagulation
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix/Science Update 
 **Release Version/Date**: CMAQv5.4
@@ -409,7 +417,7 @@ Whitby, McMurry, Shankar, and Binkowski. Modal Aerosol Dynamics Modeling, Report
 
 **Internal PRs** [PR#879](https://github.com/USEPA/CMAQ_Dev/pull/879) 
 
-#### Sulfuric Acid Conservation in VOLINORG
+### Sulfuric Acid Conservation in VOLINORG
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix
 **Release Version/Date**: CMAQv5.4
@@ -424,7 +432,7 @@ Differences in sulfuric acid concentrations at the surface up to a factor of 100
 **References**: 
 **Internal PRs** [PR#636](https://github.com/USEPA/CMAQ_Dev/pull/636) 
 
-#### Update Aerosol Size Distribution Check for ICs and BCs
+### Update Aerosol Size Distribution Check for ICs and BCs
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix/Science Update 
 **Release Version/Date**: CMAQv5.4
@@ -450,7 +458,7 @@ Impact on surface concentrations and domain-wide budget were assessed for a July
 **References**: N/A
 **Internal PRs** [PR#874](https://github.com/USEPA/CMAQ_Dev/pull/874) 
 
-#### Reclassify all SOA species as 'dry' aerosol
+### Reclassify all SOA species as 'dry' aerosol
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update 
 **Release Version/Date**: CMAQv5.4
