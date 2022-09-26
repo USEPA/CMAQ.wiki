@@ -100,7 +100,7 @@ No changes were made to Sea Spray Emissions in CMAQv5.4
 
 ## Windblown Dust Emissions 
 [Jeff Willison](mailto:willison.jeffrey@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: Science Update, Bug Fix  
+**Type of update**: Science Update and Bug Fix  
 **Release Version/Date**: CMAQv5.4  
 **Description**: 
 Several updates have been made to the windblown dust routine for CMAQ 5.4. The module has been updated to include additional PX soil texture information from WRF when available. The fugitive dust subroutines tfabove.F and tfbelow.F have been removed, since these were not originally intended to be used with windblown dust sources. 
