@@ -26,7 +26,7 @@ set clobber_mech
 
 **Internal PRs**: [PR#643](https://github.com/USEPA/CMAQ_Dev/pull/643), [PR#770](https://github.com/USEPA/CMAQ_Dev/pull/770)  
 
-### New Output files and Runtime Options for CHEMMECH
+## New Output files and Runtime Options for CHEMMECH
 
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Code and Documentation Enhancements  
