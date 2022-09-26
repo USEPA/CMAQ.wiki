@@ -33,9 +33,9 @@ Users may enable MEGAN and BEIS emission streams simultaneously to select specie
 
 ### BEIS
 [Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
-**Type of update:** Science Update and Bugfic  
-**Release Version/Date:** CMAQv5.4  
-**Description**  
+**Type of update**: Science Update and Bug Fix  
+**Release Version/Date**: CMAQv5.4  
+**Description**:  
 
 Science updates:
 1. BEIS in CMAQ is streamlined by removing the BIOSEASONS file and the BIOSW_YN and SUMMER_YN options.
@@ -57,7 +57,7 @@ BELD 6 updates:
 3. Tree species biogenic volatile organic carbon (BVOC) emission factors for tree species where taken from the NCAR Enclosure database similar to MEGAN 3
 4. Switch from area based to the leaf biomass based emission factors to utilize the new high resolution data from the US Forest Service and to utilize units more commonly reported in the literature. 
 
-**Significance and Impact**  
+**Significance and Impact**:   
 
 The seasonality updates require one less input file and two fewer environment variables. Leaf off and leaf on conditions are now represented as a gradient rather than a binary variable and are in better agreement with long term means from the U.S.A. National Phenological Network observations (USANPN). This change did not have a large impact on BVOC emissions due to the temperature dependence on emissions. 
   
@@ -69,7 +69,7 @@ The correction to the canopy light model resulted in similar emissions as BEIS3 
 ![image](https://user-images.githubusercontent.com/12100276/165358526-0f2b989e-3ef2-441e-a32f-c42163bedcb8.png)
 Daily AQS isoprene observations (grey) and July 2016 results from this merge with BELD6 emission factors (red), prior to this merge with BELD6 emission factors (blue), and the research branch with BELD5 emission factors (green)
 
-**References**  
+**References**: 
 Jenkins, J.C., Chajnocky, D.C., Heath, L.S., Birdsey, R.A., National-scale biomass estimators for United States Tree Species, Forest Science, 49(1), 12-35, https://doi.org/10.1093/forestscience/49.1.12, 2003
  
 Niinemets, U., Copolovici, L., Huve, K., High within-canopy variations in isoprene emission potentials in temperate trees: Implications for predicting canopy-scale isoprene fluxes, J. Geophys. Res.  Biogeosci. G04029, ,https://doi.org/10.1029/2010JG001436, 2010a
@@ -86,13 +86,13 @@ Wilson, Barry Tyler; Woodall, Christopher W.; Griffith, Douglas M. 2013b. Forest
 
 ## Lightning Emissions
 [Daiwen Kang](mailto:kang.daiwen@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**:  bug fix  
-**Release Version/Date:** CMAQv5.4  
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQv5.4  
 **Description**:  
 The time steps in the lightning NOx diagnostic files were from 1 t0 24 in the previous versions. For CMAQv5.4, the time steps for the diagnostic files are from 0 to 23 in agreement with other output files.    
 **Significance and Impact**: No impact on results.  
 **References**: N/A 
-**Internal PRs** [PR#819](https://github.com/USEPA/CMAQ_Dev/pull/819) 
+**Internal PRs**: [PR#819](https://github.com/USEPA/CMAQ_Dev/pull/819) 
 
 
 ## Sea Spray Emissions
@@ -100,15 +100,24 @@ No changes were made to Sea Spray Emissions in CMAQv5.4
 
 ## Windblown Dust Emissions 
 [Jeff Willison](mailto:willison.jeffrey@epa.gov), U.S. Environmental Protection Agency  
-**Type of update:** Science Update  
-**Release Version/Date:** CMAQv5.4  
-**Description**  
+**Type of update**: Science Update  
+**Release Version/Date**: CMAQv5.4  
+**Description**: 
 Several updates have been made to the windblown dust routine for CMAQ 5.4. The module has been updated to include additional PX soil texture information from WRF when available. The fugitive dust subroutines tfabove.F and tfbelow.F have been removed, since these were not originally intended to be used with windblown dust sources. 
 
 The option of using BELD3 as a windblown dust input has been removed. BELD3 is outdated and in CMAQ 5.3 the windblown dust module did not support BELD4 or BELD5. Beginning in CMAQ 5.4 the necessary land use information for windblown dust is taken from MCIP input files or WRF. For CMAQ 5.4 we strongly recommend the use of WRFv4.1+ and the PX LSM when enabling windblown dust emissions. 
 
-Lastly, a bug was corrected that was causing low erodibility values and dust emissions when using WRFv4 inputs. 
+Lastly, a bug was corrected that was causing low erodibility values and significantly lower dust emissions when using WRFv4 inputs. 
 
+**Significance and Impact**:
 
-**References**  
-**Internal PRs** [PR #877](https://github.com/USEPA/CMAQ_Dev/pull/877)
+A consequence of removing BELD as an option from windblown dust is that the DUST_LU* files are no longer needed. They have been removed from the CCTM code and the run scripts.
+
+The following plot summarizes the impact of the remaining changes above: 
+
+![image](https://user-images.githubusercontent.com/47453034/192348532-00cc147a-df4f-47dc-a5d5-b57ff315a9ec.png)
+
+Again, note, in the image above, the impacts of changing windblown dust input data from BELD to MCIP/WRF is not shown, but was not found to be a large contributor to the changes seen. As can be seen the largest impact on modeled windblown dust is a result of the bug fix that was causing low erodibility values. 
+
+**References**: N/A
+**Internal PRs**: [PR #877](https://github.com/USEPA/CMAQ_Dev/pull/877)
