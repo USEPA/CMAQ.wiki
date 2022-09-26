@@ -1,6 +1,6 @@
 ## Improvement of Logfile output and error reporting
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: minor bug fixes and log improvements  
+**Type of update**: Bug Fix and Log File Improvements  
 **Release Version/Date**: CMAQv5.4  
 **Description**: 
 - Propagated SHA ID from git repository to configuration file and execution ID to support versioning and matching code state to results.
