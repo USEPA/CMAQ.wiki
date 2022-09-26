@@ -1,9 +1,9 @@
 ## DESID
 ### Restructuring and Miscellaneous updates to the DESID Interface and Processing Features
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update:** Interface Update  
-**Release Version/Date:** CMAQv5.4  
-**Description**  
+**Type of update**: Interface Update  
+**Release Version/Date**: CMAQv5.4  
+**Description**: 
 The DESID Emission Control file has been restructured and several minor updates have been made to the functionality and features available in the DESID interface. Specific details as follows:
 - The Emission control file has been streamlined and split to improve maintainability. There are now three control files including CMAQ_Control_Misc.nml which contains input parameters for non-DESID modules like ELMO and the Budget tool, CMAQ_Control_DESID.nml which contains DESID parameters that are independent of chemical mechanism (e.g. region and are size distribution parameters), and CMAQ_Control_DESID_${MECH}.nml which contains mechanism-dependent scaling rules.
 - Area normalization - if offline streams are provided in units of area-normalized flux, DESID can now be told to multiply the flux inputs by the area of each grid cell projected to the real area on the Earth's surface, if appropriate.
@@ -13,24 +13,23 @@ The DESID Emission Control file has been restructured and several minor updates 
 - Variables and comments have been revised for clarity.
 - Chemical families have been revised to so they are accessed globally by other modules like ELMO.
 
-**Internal PRs** [PR #817](https://github.com/USEPA/CMAQ_Dev/pull/817), [PR #809](https://github.com/USEPA/CMAQ_Dev/pull/809), [PR #766](https://github.com/USEPA/CMAQ_Dev/pull/766), [PR #714](https://github.com/USEPA/CMAQ_Dev/pull/714), [PR #709](https://github.com/USEPA/CMAQ_Dev/pull/709), [PR #648](https://github.com/USEPA/CMAQ_Dev/pull/648), [PR #894](https://github.com/USEPA/CMAQ_Dev/pull/894), [PR #638](https://github.com/USEPA/CMAQ_Dev/pull/638), [PR #772](https://github.com/USEPA/CMAQ_Dev/pull/772) 
+**References**: N/A
 
-**References**  
+**Internal PRs**: [PR #817](https://github.com/USEPA/CMAQ_Dev/pull/817), [PR #809](https://github.com/USEPA/CMAQ_Dev/pull/809), [PR #766](https://github.com/USEPA/CMAQ_Dev/pull/766), [PR #714](https://github.com/USEPA/CMAQ_Dev/pull/714), [PR #709](https://github.com/USEPA/CMAQ_Dev/pull/709), [PR #648](https://github.com/USEPA/CMAQ_Dev/pull/648), [PR #894](https://github.com/USEPA/CMAQ_Dev/pull/894), [PR #638](https://github.com/USEPA/CMAQ_Dev/pull/638), [PR #772](https://github.com/USEPA/CMAQ_Dev/pull/772) 
 
 ## Biogenic Emissions
 ### MEGAN
 [Jeff Willison](mailto:willison.jeffrey@epa.gov), U.S. Environmental Protection Agency  
-**Type of update:** Science Update  
-**Release Version/Date:** CMAQv5.4  
-**Description**  
+**Type of update**: Science Update  
+**Release Version/Date**: CMAQv5.4  
+**Description**: 
 MEGAN 3.2 is available in CMAQv5.4 as an additional option for inline biogenic emissions. Input files will be available for several domains at release, but users can download the MEGAN preprocessor to create their own (https://bai.ess.uci.edu/megan/data-and-code). Soil NO can be calculated using the Berkeley-Dalhousie Soil NOx Parameterization (BDSNP) or an implementation of Yinger and Levy (YL95) when MEGAN is enabled. 
 
 Users may enable MEGAN and BEIS emission streams simultaneously to select species from a given stream through the emission control file. This approach allows the use of BDSNP with BEIS, the use of BEIS-YL95 with MEGAN, etc. See Chapter 4 of the user guide for more information about required inputs, and Chapter 6 for more information about configuration options and recommendations. 
 
-**Internal PRs** [PR #652](https://github.com/USEPA/CMAQ_Dev/pull/652), [PR #701](https://github.com/USEPA/CMAQ_Dev/pull/701), [PR #889](https://github.com/USEPA/CMAQ_Dev/pull/889)
+**References**: N/A
 
-**References**  
-Pending
+**Internal PRs**: [PR #652](https://github.com/USEPA/CMAQ_Dev/pull/652), [PR #701](https://github.com/USEPA/CMAQ_Dev/pull/701), [PR #889](https://github.com/USEPA/CMAQ_Dev/pull/889)
 
 ### BEIS
 [Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
