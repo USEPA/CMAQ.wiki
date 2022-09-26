@@ -60,7 +60,7 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 **Description**  
 **Significance and Impact**  
 **References**  
-**Internal PRs** [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
+**Internal PRs** [PR#609](https://github.com/USEPA/CMAQ_Dev/pull/609), [PR#630](https://github.com/USEPA/CMAQ_Dev/pull/630), [PR#922](https://github.com/USEPA/CMAQ_Dev/pull/922), [PR#929](https://github.com/USEPA/CMAQ_Dev/pull/929), [PR#930](https://github.com/USEPA/CMAQ_Dev/pull/930), [PR#935](https://github.com/USEPA/CMAQ_Dev/pull/935), [PR#930](https://github.com/USEPA/CMAQ_Dev/pull/930), [PR#946](https://github.com/USEPA/CMAQ_Dev/pull/946)
 
 ### Speed up DDM3 solution of Gas Chemistry Sensitivities
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
