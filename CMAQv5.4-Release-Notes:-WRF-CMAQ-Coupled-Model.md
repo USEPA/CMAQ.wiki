@@ -33,6 +33,10 @@ A complete step by step build process and run instructions are provided in the [
 **Release Version/Date**: CMAQv5.4  
 **Description**: A bug was identified within the CMAQ to WRF coupling routine (twoway_feedback.F90) where aerosol feedback information is transferred from CMAQ to WRF. In doing so, it was found that WRF was not receiving the correct aerosol feedback information due to a looping error relating to the number of layers set to 1 in some cases. 
 
+Specifically, The 3-way nested loop in the subroutine feedback_read (twoway_feedback.F90) assigns aerosol feedback information to the WRF grid structure. The outer loop runs from 1 to NLAYS3D which it is an IOAPI internal variable, and the value of NLAYS3D is establish at the end of calling IOAPI subroutine DESC3. Hence its value might differ from the value obtained in the FIRTIME block and subsequent time step. 
+
+Similarly the last block of code in the feedback_read subroutine suffers a similar problem, i.e. the top layer + 1 does not get updated properly.
+
 **Significance and Impact**: For those running the coupled WRF-CMAQ model with short wave radiative feedback, the bugfix now correctly captures the variations in the aerosol optical properties and consequently the direct feedback effects through all layers.
  
 **References**: N/A  
