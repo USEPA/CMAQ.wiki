@@ -1,4 +1,4 @@
-### Regional Atmospheric Chemistry Mechanism Version 2 (RACM2)
+### Bug Fixes to Regional Atmospheric Chemistry Mechanism Version 2 (RACM2)
 
 [Golam Sarwar](mailto:sarwar.golam@epa.gov), U.S. Environmental Protection Agency  
 
