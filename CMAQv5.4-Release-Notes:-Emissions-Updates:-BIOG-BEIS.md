@@ -1,5 +1,4 @@
-
-### BEIS
+### BEIS Updates
 [Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update and Bug Fix  
 **Release Version/Date**: CMAQv5.4  
