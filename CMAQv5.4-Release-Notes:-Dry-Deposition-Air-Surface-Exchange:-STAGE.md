@@ -1,31 +1,3 @@
-## Activate Dry Deposition Diagnostic Output for PMOTHR
-[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: Science Update  
-**Release Version/Date**: CMAQv5.4  
-**Description**:  
-The diagnostic output for dry deposition of PMOTHR species was activated in the AE namelist by default.
- 
-**Significance and Impact**: 
-None.
-**References**: N/A   
-**Internal PRs** [PR#808](https://github.com/USEPA/CMAQ_Dev/pull/808) 
-
-## M3DRY
-### New Aerosol Deposition Model (aero_depv)  
-[Jon Pleim](mailto:pleim.jon@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: Science Update  
-**Release Version/Date**: CMAQv5.4  
-**Description**:  
-A new aerosol deposition model has been developed and added to CMAQv5.4.  The model development, description, and testing are described in a new Journal article to be published in JAMES (Pleim et al, 2022).
-The inspiration for this new model comes from comparisons of currently used aerosol dry deposition models to a compendia of published field measurement studies in various landscapes that show very poor agreement over a wide range of particle sizes.  The new aerosol dry deposition model that is a modification of the current model in CMAQv5.3 agrees much better with measured dry deposition velocities across particle sizes.  The key innovation is the addition of a second inertial impaction term for microscale obstacles such as leaf hairs, microscale ridges, and needleleaf edge effects.  
-**Significance and Impact**:
-The most significant effect of the new model is to increase the mass dry deposition of the accumulation mode aerosols in CMAQ.  Accumulation mode mass dry deposition velocities increase by almost an order of magnitude in forested areas with lesser increases for shorter vegetation.  Peak PM2.5 concentrations are reduced in some forested areas by up to 40% in CMAQ simulations.   
-**References**: 
-Pleim, J., Ran, L., Saylor, R. Willison, J., Binkowski, F. 2022. A New Aerosol Dry Deposition Model for Air Quality and Climate Modeling.  Submitted to J. of Advances in Modeling Earth Systems.
-
-**Internal PRs**: [PR#842](https://github.com/USEPA/CMAQ_Dev/pull/842) 
-
-## STAGE
 ### Land Use and Deposition Species Mapping
 [Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix, New Feature  
@@ -112,16 +84,3 @@ Yi, X., Momentum Transfer within Canopies, J. Applied Meteorology and Climatolog
 
 **Internal PRs**: [PR#883](https://github.com/USEPA/CMAQ_Dev/pull/883) 
 
-## Remove Remnants of Reading Dry Deposition Velocities from MCIP
-[Chris Nolte](mailto:nolte.chris@epa.gov), U.S. Environmental Protection Agency  
-
-**Type of Update**: Bug Fix
-**Release Version/Date**: CMAQv5.4
-
-**Description**: 
-Dry deposition velocities used to be computed in MCIP, then read by CMAQ. The capability to compute deposition velocities online (or "inline") was added in CMAQv4.7 in December 2008. The computation of deposition velocities was later removed from MCIP. However, the CMAQ code still had `ILDEPV` as a commented-out flag in `DEPV_DEFN`, as well as the `RDDEPV` routine, which was never called. These remnants have all been removed. 
-
-**Significance and Impact**:  Removes non-working option that had the potential for confusing users.
-
-**Internal PRs**:
-[PR#679](https://github.com/USEPA/CMAQ_Dev/pull/679)
