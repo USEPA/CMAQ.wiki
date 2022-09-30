@@ -9,4 +9,4 @@ This page contains links to Wiki pages describing current and past changes to th
    * [Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM)](./CMAQv5.4-Release-Notes:-Chemistry:-CRACMM)
 ### [Aerosol Dynamics](./CMAQv5.4-Release-Notes:-Chemistry:-Aerosol-Dynamics):
 ### [Aqueous Chemistry Scavenging and Wet Deposition](./CMAQv5.4-Release-Notes:-Chemistry:-Aqueous-Chemistry-Scavenging-and-Wet-Deposition):
-### [Gas Phase Chemistry Solvers](././CMAQv5.4-Release-Notes:-Gas-Phase-Chem-Solvers):
+### [Gas Phase Chemistry Solvers](./CMAQv5.4-Release-Notes:-Gas-Phase-Chem-Solvers):
