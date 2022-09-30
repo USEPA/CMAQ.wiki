@@ -1,5 +1,3 @@
-## Mechanism Updates
-
 ### Carbon Bond Chemical Mechanism Version 6 Release 5  (CB6r5)
 
 [Golam Sarwar](mailto:sarwar.golam@epa.gov), U.S. Environmental Protection Agency  
