@@ -14,16 +14,14 @@
 ## Do I need to update from v5.3.3 to v5.4?
 CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancements and new features. See the v5.4 Release Notes for a description of each change.  
 
-#### CMAQv5.4 System Updates
-* Explicit and Lumped CMAQ Model Output (ELMO) Module
-* Budget Tool 
-* New Diagnostics for the Detailed Emission Scaling, Isolation, and Diagnostics (DESID) Module
-* Automatic chemical reaction mechanism source-code generation with Autochem
+#### Instrumented Models
+* CMAQ-ISAM now includes the added flexibility for the user to define how secondarily formed gaseous species are assigned to sources of parent reactants. In addition, several tagclasses were added to CMAQ-ISAM to track the source contributions for HAP. [CMAQ-ISAM Release Notes](https://github.com/kmfoley/CMAQ/wiki/CMAQv5.4-Release-Notes:-Instrumented-Models:-CMAQ-ISAM#cmaq-isam-version-54)  
+* CMAQ-DDM-3D has been fully integrated into the base model. There is no longer a separate repository, and the sensitivity calculations are accessed through compiler flags set in the build script and by completing the appropriate sections of the run script. [CMAQ-DDM-3D Release Notes](https://github.com/kmfoley/CMAQ/wiki/CMAQv5.4-Release-Notes:-Instrumented-Models:-CMAQ-DDM3D#cmaq-ddm-3d-version-54)  
 
-#### Summary of New Features and Processes in v5.4
-* CMAQ-ISAM now includes the added flexibility for the user to define how secondarily formed gaseous species are assigned to sources of parent reactants. In addition, several tagclasses were added to CMAQ-ISAM to track the source contributions for HAP. [CMAQ-ISAM Release Notes](https://github.com/kmfoley/CMAQ/wiki/CMAQv5.4-Release-Notes:-Instrumented-Models:-CMAQ-ISAM#cmaq-isam-version-54)
-* CMAQ-DDM-3D has been fully integrated into the base model. There is no longer a separate repository, and the sensitivity calculations are accessed through compiler flags set in the build script and by completing the appropriate sections of the run script. [CMAQ-DDM-3D Release Notes](https://github.com/kmfoley/CMAQ/wiki/CMAQv5.4-Release-Notes:-Instrumented-Models:-CMAQ-DDM3D#cmaq-ddm-3d-version-54)
-* The code used to couple the WRFv4.4-CMAQv5.4 models is now released as part of the CMAQ Github Repository. Users can construct the coupled model with any version of WRF (v4.4 or later) and any version of CMAQ (v5.4 or later). A bug was identified within the CMAQ to WRF coupling routine in the CMAQv5.3 series. **Users of WRF-CMAQ are strongly encouraged to update to CMAQv5.4.  See the [WRF-CMAQ Release Notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-WRF-CMAQ-Coupled-Model#new-wrf-cmaq-model-using-wrfv44-and-cmaqv54) for more information.** 
+#### WRF-CMAQ Coupled Model  
+* The code used to couple the WRFv4.4-CMAQv5.4 models is now released as part of the CMAQ Github Repository. Users can construct the coupled model with any version of WRF (v4.4 or later) and any version of CMAQ (v5.4 or later). A bug was identified within the CMAQ to WRF coupling routine in the CMAQv5.3 series. **Users of WRF-CMAQ are strongly encouraged to update to CMAQv5.4.  See the [WRF-CMAQ Release Notes] (https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-WRF-CMAQ-Coupled-Model#new-wrf-cmaq-model-using-wrfv44-and-cmaqv54) for more information.**  
+
+#### Chemistry
 * Updates to three versions of the Carbon Bond chemical mechanisms: CB6r5 Release Notes | CB6r5m Release Notes | CB6r5hap Release Notes 
 * Updates to halogen chemistry ...
 * Addition of DMS chemistry
@@ -32,6 +30,10 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 * MEGAN online biogenic emission option ... 
 * The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) is a new chemical mechanism available for the first time in CMAQv5.4. More information about the motivation of CRACMM is available on an [EPA Fact Sheet](https://www.epa.gov/cmaq/cmaq-fact-sheets). CRACMM includes new parameterizations for both the gas and particle species.
 * Community partners from Tsinghua University have contributed a research-grade chemical mechanism that implements the Two-Dimensional Volatility Basis Set (2D-VBS) for SOA formation and aging. It is built upon the SAPRC07 gas-phase mechanism and is available from the Github repo via a dedicated branch ('2DVBS'). 
+* Explicit and Lumped CMAQ Model Output (ELMO) Module
+* Budget Tool 
+* New Diagnostics for the Detailed Emission Scaling, Isolation, and Diagnostics (DESID) Module
+* Automatic chemical reaction mechanism source-code generation with Autochem
 
 #### Further information on v5.4
 * CMAQv5.4 Fact Sheet 
