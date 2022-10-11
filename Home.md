@@ -1,6 +1,6 @@
 Welcome to the CMAQ wiki!
 
-This page is intended to be a supplement to our [Documenation](https://github.com/USEPA/CMAQ/tree/main/DOCS). The last update to this Wiki was made for the version 5.4 release. 
+This page is intended to be a supplement to our [Documentation](https://github.com/USEPA/CMAQ/tree/main/DOCS). The last update to this Wiki was made for the version 5.4 release. 
 
 The Wiki provides the following pages: 
 
