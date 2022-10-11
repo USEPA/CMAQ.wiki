@@ -37,7 +37,7 @@ Specifically, The 3-way nested loop in the subroutine feedback_read (twoway_feed
 
 Similarly the last block of code in the feedback_read subroutine suffers a similar problem, i.e. the top layer + 1 does not get updated properly.
 
-**Significance and Impact**: For those running the coupled WRF-CMAQ model with short wave radiative feedback, the bugfix now correctly captures the variations in the aerosol optical properties and consequently the direct feedback effects through all layers.
+**Significance and Impact**: The bug impacts the WRF-CMAQ coupled system in the CMAQv5.3 release series (v5.3, v5.3.1, v5.3.2, v5.3.3) when running with short wave radiative feedback. The bug was not present in prior WRF-CMAQ versions.  The bugfix in CMAQv5.4 now correctly captures the variations in the aerosol optical properties and consequently the direct feedback effects through all layers.
  
 **References**: N/A  
 **Internal PRs**: [PR 951](https://github.com/USEPA/CMAQ_Dev/pull/951)
