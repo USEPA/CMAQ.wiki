@@ -37,11 +37,6 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 * CMAQv5.4 Fact Sheet 
 * CMAS presentations
 
-<a id=wrf-cmaq_bugfix></a>
-### And important bugfix for WRF-CMAQ users.
-A bug was identified within the CMAQ to WRF coupling routine (twoway_feedback.F90) where aerosol feedback information is transferred from CMAQ to WRF. In doing so, it was found that WRF was not receiving the correct aerosol feedback information due to a looping error relating to the number of layers set to 1 in some cases. The bug impacts the WRF-CMAQ coupled system in the CMAQv5.3 release series (v5.3, v5.3.1, v5.3.2, v5.3.3) when running with short wave radiative feedback. The bug was not present in prior WRF-CMAQ versions. The bugfix in CMAQv5.4 now correctly captures the variations in the aerosol optical properties and consequently the direct feedback effects through all layers. **Users of WRF-CMAQ are strongly encouraged to update to CMAQv5.4.**
-
-
 <a id=update_v533_v54></a>
 ## What do I need to do to update from v5.3.3 to v5.4?
 
