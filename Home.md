@@ -8,4 +8,3 @@ The Wiki provides the following pages:
 * [[CMAQv5.4 Release Notes]]: Release Notes corresponding to CMAQv5.4
 * [[CMAQv5.4-Series-FAQ]]: Frequently asked questions for upgrading to the latest CMAQ version
 
->>>>>>> fsidi_wiki/master
