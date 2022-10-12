@@ -5,7 +5,7 @@
 * [What do I need to do to update from v5.3.3 to v5.4?](#update_v533_v54)
   * [What differences should I expect in the required model input files?](#diff_v533_v54_input_files)
   * [What differences should I expect in my model output files?](#diff_v533_v54_ouput_files)
-* [What differences should I expect in my model results with v5.4 compared to v5.3.3?](#diff_v533_v54_output)
+* [What differences should I expect in my model results with v5.4 compared to v5.3.3?](#diff_v533_v54_model_results)
 * [Additional FAQ](#additional_faq)
 * [Technical support for CMAQ](#tech_support)
 
@@ -83,7 +83,7 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 
 * The SOILOUT output file for the CCTM online BEIS biogenic emissions option has been renamed to has been renamed to CCTM_BSOILOUT_\*. The new CCTM online MEGAN biogenic emissions option SOILOUT file is called CCTM_MSOILOUT_\*.  When using the the BDSNP option in MEGAN (i.e., environment variable BDSNP_MEGAN set to Y) these is an additional output file called CCTM_BDNSP_\*.   Please see [Chapter 7 of the CMAQ User's Guide](https://github.com/kmfoley/CMAQ_Dev/blob/v5.4_documentation/DOCS/Users_Guide/CMAQ_UG_ch07_model_outputs.md#soilout) for more information on BEIS and MEGAN output files. 
 
-<a id=diff_v533_v54_output></a>
+<a id=diff_v533_v54_model_results></a>
 ## What differences should I expect in my model results with v5.4 compared to v5.3.3?
 The following summary is based on our testing of CMAQv5.3.3 and CMAQv5.4 base configurations and two CMAQv5.4 science options (MEGAN inline biogenic emissions and CRACMM1 chemical mechanism) using annual 2018 simulations performed over both the northern hemisphere (108 km horizontal grid spacing, 44 vertical layers) and the CONUS (12 km horizontal grid resolution, 35 vertical layers). The 108 km simulations were used to generate lateral boundary conditions for the 12 km simulations, with science options (except chemical mechanisms) matching across both domains. All CMAQv5.4 108 km simulations used the cb6r5m_ae7_aq chemical mechanism that includes a detailed representation of halogen chemistry while the 12 km simulations used either the cb6r5_ae7_aq (simplified halogen chemistry) or cracmm1 chemical mechanism. CMAQv5.3 simulations used cb6r3m_ae7_kmtbr for the 108 km domain and cb6r3_ae7_aq for the 12km domain. The updates made to the representation of aerosol dry deposition in CMAQv5.4 differ markedly between the M3Dry and STAGE dry deposition schemes. CMAQv5.4 M3Dry updates are based on on Pleim et al., 2022 ([see M3DRY release notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-M3DRY#new-aerosol-deposition-model-aero_depv)) and STAGE updates in its default configuration are based on Emerson et al., 2020 ([see STAGE release notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-Surface-Tiled-Aerosol-and-Gaseous-Exchange-(STAGE))). Because of these differences, the impacts of switching from CMAQv5.3.3 to CMAQv5.4 differ depending on whether users select the M3Dry or STAGE dry deposition scheme. Therefore, all simulations comparing the base configurations and the MEGAN and CRACMM1 science options available in CMAQv5.4 were performed for both M3Dry and STAGE and results for both schemes are summarized below.
 
