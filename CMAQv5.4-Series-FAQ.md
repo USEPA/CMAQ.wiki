@@ -19,7 +19,7 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 #### WRF-CMAQ Coupled Model  
 * The code used to couple the WRFv4.4-CMAQv5.4 models is now released as part of the CMAQ Github Repository. Users can construct the coupled model with any version of WRF (v4.4 or later) and any version of CMAQ (v5.4 or later). A bug was identified within the CMAQ to WRF coupling routine in the CMAQv5.3 series. **Users of WRF-CMAQ are strongly encouraged to update to CMAQv5.4.  See the [WRF-CMAQ Release Notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-WRF-CMAQ-Coupled-Model#new-wrf-cmaq-model-using-wrfv44-and-cmaqv54) for more information.**  
 #### Chemistry
-* Updates to three versions of the Carbon Bond (CB6) chemical mechanisms, SAPRC, and RACM: 
+* Updates to three versions of the Carbon Bond (CB6) chemical mechanisms as well as bug fix updates to SAPRC and RACM: 
   * [CB6r5 Release Notes (including updates to halogen and DMS chemistry)](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Chemistry:-Carbon-Bond-6-Mechanism-(CB6)#carbon-bond-chemical-mechanism-version-6-release-5--cb6r5)  
   * [CB6r5m (detailed marine halogen chemistry mechanism) Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Chemistry:-Carbon-Bond-6-Mechanism-(CB6)-with-Detailed-Marine-Halogen-Chemistry#detailed-halogen-chemistry-update) 
   * [CB6r5hap (hazardous air pollutants mechanism) Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Chemistry:-Carbon-Bond-6-Mechanism-(CB6)-with-Hazardous-Air-Pollutants#multi-pollutant-version-of-the-cb6r5hap_ae7_aq-mechanism) 
