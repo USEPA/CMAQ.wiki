@@ -35,7 +35,7 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
   * Simplification of the aerosol chemical namelist. [Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Chemistry:-Aerosol-Dynamics#simplify-aerosol-chemical-namelist)
 * Updates to the Euler Backward Iterative (EBI) gas-phase chemistry solver. [EBI Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Chemistry:-Gas-Phase-Chem-Solvers#ebi-solver-update)
 #### Dry Deposition/Air Surface Exchange
-* New aerosol deposition model available with the M3Dry option for dry deposition. [M3DRY Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-M3DRY#new-aerosol-deposition-model-aero_depv)
+* New aerosol deposition model implemented in the M3Dry option for dry deposition. [M3DRY Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-M3DRY#new-aerosol-deposition-model-aero_depv)
 * Structural and aerosol dry deposition updates to the STAGE dry deposition option. [STAGE Release Notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-Surface-Tiled-Aerosol-and-Gaseous-Exchange-(STAGE)#land-use-and-deposition-species-mapping)
 #### Emissions
 * Restructuring and other updates to functionality and features of the Detailed Emissions Scaling Isolation and Diagnostics Module. [DESID Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Emissions-Updates:-Detailed-Emissions-Scaling-Isolation-and-Diagnostics-Module-(DESID)#restructuring-and-miscellaneous-updates-to-the-desid-interface-and-processing-features) 
