@@ -1,7 +1,7 @@
 ### Two-Moment Option for Particle Coagulation
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: Bug Fix/Science Update 
-**Release Version/Date**: CMAQv5.4
+**Type of update**: Bug Fix/Science Update  
+**Release Version/Date**: CMAQv5.4  
 
 **Description**:  
 The current three-moment approach for modeling coagulation for the Aitken and Accumulation modes (intermodal and intramodal coagulation) was found to be inconsistent with sectional and particle-resolved approaches via box modeling. A two-moment approach was documented by Whitby et al. (1991) and is implemented here as a default option.
@@ -16,8 +16,8 @@ Whitby, McMurry, Shankar, and Binkowski. Modal Aerosol Dynamics Modeling, Report
 
 ### Sulfuric Acid Conservation in VOLINORG
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: Bug Fix
-**Release Version/Date**: CMAQv5.4
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQv5.4  
 
 **Description**:   
 The current implementation of sulfuric acid mass transfer from the gas to particle phase in the VOLINORG subroutine assumes that the sulfuric acid concentration leaving the subroutine equals the concentration calculated using a pseudo-steady-state assumption with the gas production rate divided by the condensation sink. This concentration could be higher or lower than the abundance of sulfuric acid predicted after execution of the chemistry model, so sulfur is not conserved. Since H2SO4 at the beginning of VOLINORG already has the gas-phase production in it from the chemistry module, a more conservative approach is now used, equivalent to:
@@ -31,8 +31,8 @@ Differences in sulfuric acid concentrations at the surface up to a factor of 100
 
 ### Update Aerosol Size Distribution Check for ICs and BCs
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: Bug Fix/Science Update 
-**Release Version/Date**: CMAQv5.4
+**Type of update**: Bug Fix/Science Update   
+**Release Version/Date**: CMAQv5.4  
 
 **Description**:
 The aerosol size distribution parameters (number, surface area, and speciated mass) from the initial and boundary conditions is read in and 'conditioned' by the aero_check_icbc routine in AERO_DATA.F. This routine checks to make sure that the total aerosol mass, number and surface area are above zero and that they combine to give appropriate modal diameter and standard deviation (i.e. within the bounds asserted in AERO_DATA.F). If the parameters do not meet the constraints imposed, then the number and/or surface area may be adjusted in order to fit reference values for diameter and standard deviation.
@@ -57,8 +57,8 @@ Impact on surface concentrations and domain-wide budget were assessed for a July
 
 ### Reclassify all SOA species as 'dry' aerosol
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: Science Update 
-**Release Version/Date**: CMAQv5.4
+**Type of update**: Science Update  
+**Release Version/Date**: CMAQv5.4  
 
 **Description**: 
 SOA is currently categorized as 'wet' aerosol for the purposes of calculating aerosol surface area for transport. CMAQ recalculates the surface area ignoring wet aerosol components in order to prevent unstable calculations during vertical updrafts. The approach of considering SOA as one of these wet components was made more than a decade ago and doesn't appear necessary for current CMAQ numerical stability.
@@ -71,10 +71,10 @@ Modest decreases to organic aerosol concentrations throughout the US domain for 
 **References**: N/A
 **Internal PRs**: [PR#890](https://github.com/USEPA/CMAQ_Dev/pull/890) 
 
-#### Simplify Aerosol Chemical Namelist
+### Simplify Aerosol Chemical Namelist
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Interface Update  
-**Release Version/Date**: CMAQv5.4
+**Release Version/Date**: CMAQv5.4  
 
 **Description**:  
 Aerosol species are currently provided to the AE namelist with mode suffixes indicating the size of the particles the species is applicable for (e.g. aitken, accumulaiton, or coarse). This PR removes the suffix from all chemical species names on the AE namelist, removes duplicative species names so that only one entry for each chemical species persists, and then adds 3 columns with T/F values indicating for which modes this species should be considered. The CGIRD_SPC routine reads in the aerosol chemical species and distributes the species in modal space using a new routine added to the AERO_DATA file outside of the AERO_DATA module. This routine must be outside of AERO_DATA because AERO_DATA uses CGRID_SPCS for information as well.
