@@ -43,10 +43,16 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 * The windblown dust routine has been streamlined. In addition a bugfix has a substantial impact on estimated dust emissions. [Windblown Dust Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Emissions-Updates:-Wind-Blown-Dust-Emissions#windblown-dust-emissions)
 * A minor bugfix to the time steps of lightning NOx diagnostic files.  The change in the format of the diagnostic file has no impact on model results. [Lightning Emissions Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Emissions-Updates:-Lightning-Emissions#lightning-emissions)
 
+#### Process Analysis
+* A new Budget Reporting Tool is available to quantify the impact of individual model processes on each atmospheric species across the modeling domain. [Budget Reporting Tool Release Notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Process-Analysis#introduction-of-budget-reporting-tool)
+* A bugfix resolves the omission of organic condensable vapors from aerosol process analysis which impacts use of ISAM and the Budget Reporting Tool. [Process Analysis Bugfix Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Process-Analysis#resolve-omission-of-organic-condensable-vapors-from-aerosol-process-analysis)
 
-* Explicit and Lumped CMAQ Model Output (ELMO) Module
-* Budget Tool 
-* New Diagnostics for the Detailed Emission Scaling, Isolation, and Diagnostics (DESID) Module
+#### Structural Improvements
+* Improvement of Logfile output and error reporting. [Logfile Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Structural-Improvements#improvement-of-logfile-output-and-error-reporting)
+
+#### Diagnostic Options
+* Introduction of the Explicit and Lumped air quality Model Output module (ELMO) [ELMO Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Diagnostic-Options#introduction-of-the-explicit-and-lumped-air-quality-model-output-module-elmo)
+
 * Automatic chemical reaction mechanism source-code generation with Autochem
 
 #### Further information on v5.4
