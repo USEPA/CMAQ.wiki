@@ -16,10 +16,8 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 #### Instrumented Models
 * CMAQ-ISAM now includes the added flexibility for the user to define how secondarily formed gaseous species are assigned to sources of parent reactants. In addition, several tagclasses were added to CMAQ-ISAM to track the source contributions for HAP. [CMAQ-ISAM Release Note](https://github.com/kmfoley/CMAQ/wiki/CMAQv5.4-Release-Notes:-Instrumented-Models:-CMAQ-ISAM#cmaq-isam-version-54)  
 * CMAQ-DDM-3D has been fully integrated into the base model. There is no longer a separate repository, and the sensitivity calculations are accessed through compiler flags set in the build script and by completing the appropriate sections of the run script. [CMAQ-DDM-3D Release Note](https://github.com/kmfoley/CMAQ/wiki/CMAQv5.4-Release-Notes:-Instrumented-Models:-CMAQ-DDM3D#cmaq-ddm-3d-version-54)  
-
 #### WRF-CMAQ Coupled Model  
 * The code used to couple the WRFv4.4-CMAQv5.4 models is now released as part of the CMAQ Github Repository. Users can construct the coupled model with any version of WRF (v4.4 or later) and any version of CMAQ (v5.4 or later). A bug was identified within the CMAQ to WRF coupling routine in the CMAQv5.3 series. **Users of WRF-CMAQ are strongly encouraged to update to CMAQv5.4.  See the [WRF-CMAQ Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-WRF-CMAQ-Coupled-Model#new-wrf-cmaq-model-using-wrfv44-and-cmaqv54) for more information.**  
-
 #### Chemistry
 * Updates to three versions of the Carbon Bond (CB6) chemical mechanisms, SAPRC, and RACM: 
   * [CB6r5 Release Notes (including updates to halogen and DMS chemistry)](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Chemistry:-Carbon-Bond-6-Mechanism-(CB6)#carbon-bond-chemical-mechanism-version-6-release-5--cb6r5)  
@@ -31,40 +29,32 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 * Community partners from Tsinghua University have contributed a research-grade chemical mechanism that implements the Two-Dimensional Volatility Basis Set (2D-VBS) for SOA formation and aging. It is built upon the SAPRC07 gas-phase mechanism and is available from the Github repo via a dedicated branch ('2DVBS'). 
 * New two-moment option for particle coagulation. [Aerosol Dynamics Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Chemistry:-Aerosol-Dynamics#two-moment-option-for-particle-coagulation)
 * Updates to the Euler Backward Iterative (EBI) gas-phase chemistry solver. [EBI Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Chemistry:-Gas-Phase-Chem-Solvers#ebi-solver-update)
-
 #### Dry Deposition/Air Surface Exchange
 * New aerosol deposition model available with the M3Dry option for dry deposition. [M3DRY Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-M3DRY#new-aerosol-deposition-model-aero_depv)
 * Structural and aerosol dry deposition updates to the STAGE dry deposition option. [STAGE Release Notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-Surface-Tiled-Aerosol-and-Gaseous-Exchange-(STAGE)#land-use-and-deposition-species-mapping)
-
 #### Emissions
 * Restructuring and other updates to functionality and features of the Detailed Emissions Scaling Isolation and Diagnostics Module. [DESID Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Emissions-Updates:-Detailed-Emissions-Scaling-Isolation-and-Diagnostics-Module-(DESID)#restructuring-and-miscellaneous-updates-to-the-desid-interface-and-processing-features) 
 * The Biogenic Emission Inventory System (BEIS) has been updated with new, highly detailed land parameters from the Biogenic Emissions Landuse Database (BELD) version 6. [BEIS4/BELD6 Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Emissions-Updates:-BEIS-Biogenic-Emissions#beis-updates)
 * New Biogenic Emissions Option, The Model of Emissions of Gases and Aerosols from Nature (MEGAN) allows for estimation of biogenic emissions during the CMAQ simulation for any spatial domain. [MEGAN Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Emissions-Updates:-Model-of-Emissions-of-Gases-and-Aerosols-from-Nature-(MEGAN)-Biogenic-Emissions#new-biogenic-emissions-option-the-model-of-emissions-of-gases-and-aerosols-from-nature-megan)
-* The windblown dust routine has been streamlined. In addition a bugfix has a substantial impact on estimated dust emissions. [Windblown Dust Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Emissions-Updates:-Wind-Blown-Dust-Emissions#windblown-dust-emissions)
-* A minor bugfix to the time steps of lightning NOx diagnostic files.  The change in the format of the diagnostic file has no impact on model results. [Lightning Emissions Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Emissions-Updates:-Lightning-Emissions#lightning-emissions)
-
+* The windblown dust routine has been streamlined. In addition a bug fix has a substantial impact on estimated dust emissions. [Windblown Dust Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Emissions-Updates:-Wind-Blown-Dust-Emissions#windblown-dust-emissions)
+* A minor bug fix to the time steps of lightning NOx diagnostic files.  The change in the format of the diagnostic file has no impact on model results. [Lightning Emissions Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Emissions-Updates:-Lightning-Emissions#lightning-emissions)
 #### Process Analysis
 * A new Budget Reporting Tool is available to quantify the impact of individual model processes on each atmospheric species across the modeling domain. [Budget Reporting Tool Release Notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Process-Analysis#introduction-of-budget-reporting-tool)
-* A bugfix resolves the omission of organic condensable vapors from aerosol process analysis which impacts use of ISAM and the Budget Reporting Tool. [Process Analysis Bugfix Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Process-Analysis#resolve-omission-of-organic-condensable-vapors-from-aerosol-process-analysis)
-
+* A bug fix resolves the omission of organic condensable vapors from aerosol process analysis which impacts use of ISAM and the Budget Reporting Tool. [Process Analysis Bug Fix Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Process-Analysis#resolve-omission-of-organic-condensable-vapors-from-aerosol-process-analysis)
 #### Structural Improvements
 * Improvement of Logfile output and error reporting. [Logfile Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Structural-Improvements#improvement-of-logfile-output-and-error-reporting)
-
 #### Diagnostic Options
 * Introduction of the Explicit and Lumped air quality Model Output module (ELMO) [ELMO Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Diagnostic-Options#introduction-of-the-explicit-and-lumped-air-quality-model-output-module-elmo)
-
 #### Pre-processors and Utilities
 * A bug fix and script enhancement was made to the create_omi tool which supports the calculation of photolysis rates during the CMAQ simulation. [Create OMI Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Pre-processors-and-Utilities#create-omi)
 * A new Python tool, DMSCHLO, to supplement the 'Ocean' file with temporal dimethyl sulfide (DMS) and chlorophyll-a (CHLO) concentrations to support CMAQ chemical mechanisms that include DMS and halogen chemistry.  More information on the updated Ocean file is provided below. [DMSCHLO Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-PYTOOLS#dmschlo)
-
 #### Post-processors
 * Removal of appendwrf, bldoverlay and blockextract post-processing tools.
-* Clarification of W126 Daily Index Computation and Minor Code Corrections in the hr2day post-processing tool. [hr2day Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Post-processors#clarification-of-w126-daily-index-computation-and-minor-code-corrections)
-
-
-#### Further information on v5.4
-* CMAQv5.4 Fact Sheet 
-* CMAS presentations
+* Clarification of W126 Daily Index Computation and Minor Code Corrections in the hr2day post-processing tool. [HR2DAY Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Post-processors#clarification-of-w126-daily-index-computation-and-minor-code-corrections)
+#### Utilities
+* Minor bug fix to create_ebi and inline_phot_prerproc to avoid problems on Window and Macintosh Operating Systems. [Utilities Bug Fix Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Utilities#remove-conflicting-filenames-on-window-and-macintosh-operating-systems)
+* Introduction of the Autochem utility script that processes new chemical mechanism files, including EBI files if necessary, for user-defined mechanisms when mech.def and chemical namelist files are provided. [Autochem Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Utilities#autochem)
+* New output files and runtime options for the chemical mechanism processor (CHEMMECH) which allows altering a photochemical mechanisms or using a different mechanism in the CMAQ model. [CHEMMECH Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Utilities#new-output-files-and-runtime-options-for-chemmech)
 
 <a id=update_v533_v54></a>
 ## What do I need to do to update from v5.3.3 to v5.4?
