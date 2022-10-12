@@ -19,14 +19,23 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 * CMAQ-DDM-3D has been fully integrated into the base model. There is no longer a separate repository, and the sensitivity calculations are accessed through compiler flags set in the build script and by completing the appropriate sections of the run script. [CMAQ-DDM-3D Release Notes](https://github.com/kmfoley/CMAQ/wiki/CMAQv5.4-Release-Notes:-Instrumented-Models:-CMAQ-DDM3D#cmaq-ddm-3d-version-54)  
 
 #### WRF-CMAQ Coupled Model  
-* The code used to couple the WRFv4.4-CMAQv5.4 models is now released as part of the CMAQ Github Repository. Users can construct the coupled model with any version of WRF (v4.4 or later) and any version of CMAQ (v5.4 or later). A bug was identified within the CMAQ to WRF coupling routine in the CMAQv5.3 series. **Users of WRF-CMAQ are strongly encouraged to update to CMAQv5.4.  See the [WRF-CMAQ Release Notes] (https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-WRF-CMAQ-Coupled-Model#new-wrf-cmaq-model-using-wrfv44-and-cmaqv54) for more information.**  
+* The code used to couple the WRFv4.4-CMAQv5.4 models is now released as part of the CMAQ Github Repository. Users can construct the coupled model with any version of WRF (v4.4 or later) and any version of CMAQ (v5.4 or later). A bug was identified within the CMAQ to WRF coupling routine in the CMAQv5.3 series. **Users of WRF-CMAQ are strongly encouraged to update to CMAQv5.4.  See the [WRF-CMAQ Release Notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-WRF-CMAQ-Coupled-Model#new-wrf-cmaq-model-using-wrfv44-and-cmaqv54) for more information.**  
 
 #### Chemistry
-* Updates to three versions of the Carbon Bond chemical mechanisms: CB6r5 Release Notes | CB6r5m Release Notes | CB6r5hap Release Notes 
-* Updates to halogen chemistry ...
-* Addition of DMS chemistry
-* M3Dry aerosol dry deposition updates ...
-* STAGE structural and aerosol dry deposition updates ...
+* Updates to three versions of the Carbon Bond (CB6) chemical mechanisms, SAPRC, and RACM: 
+  * [CB6r5 Release Notes (including updates to halogen and DMS chemistry)](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Chemistry:-Carbon-Bond-6-Mechanism-(CB6)#carbon-bond-chemical-mechanism-version-6-release-5--cb6r5)  
+  * [CB6r5m (detailed marine halogen chemistry mechanism) Release Notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Chemistry:-Carbon-Bond-6-Mechanism-(CB6)-with-Detailed-Marine-Halogen-Chemistry#detailed-halogen-chemistry-update) 
+  * [CB6r5hap (hazardous air pollutants mechanism) Release Notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Chemistry:-Carbon-Bond-6-Mechanism-(CB6)-with-Hazardous-Air-Pollutants#multi-pollutant-version-of-the-cb6r5hap_ae7_aq-mechanism) 
+  * [State Air Pollution Research Center (SAPRC) Release Notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Chemistry:-State-Air-Pollution-Research-Center-(SAPRC)#removal-of-saprc07tic_ae6i_aq-and-saprc07tic_ae6i_aqkmti-mechanisms) 
+  * [Regional and Atmospheric Chemistry (RACM) Release Notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Chemistry:-Regional-Atmospheric-Chemistry-Mechanism-(RACM)#bug-fixes-to-regional-atmospheric-chemistry-mechanism-version-2-racm2)  
+
+
+#### Dry Deposition/Air Surface Exchange
+* New aerosol deposition model available with the M3Dry option for dry deposition. ([M3DRY Release Notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-M3DRY#new-aerosol-deposition-model-aero_depv))
+* Structural and aerosol dry deposition updates to the STAGE dry deposition option. ([STAGE Release Notes](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-Surface-Tiled-Aerosol-and-Gaseous-Exchange-(STAGE)#land-use-and-deposition-species-mapping))
+
+#### Emissions
+
 * MEGAN online biogenic emission option ... 
 * The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) is a new chemical mechanism available for the first time in CMAQv5.4. More information about the motivation of CRACMM is available on an [EPA Fact Sheet](https://www.epa.gov/cmaq/cmaq-fact-sheets). CRACMM includes new parameterizations for both the gas and particle species.
 * Community partners from Tsinghua University have contributed a research-grade chemical mechanism that implements the Two-Dimensional Volatility Basis Set (2D-VBS) for SOA formation and aging. It is built upon the SAPRC07 gas-phase mechanism and is available from the Github repo via a dedicated branch ('2DVBS'). 
