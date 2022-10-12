@@ -2,7 +2,7 @@
 
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
-**Release Version/Date**: CMAQ Version 5.4
+**Release Version/Date**: CMAQ Version 5.4  
 **Description**: Both the create_ebi and inline_phot_prerproc have files in their source code directories that only differ in letter case in filenames such as _**UTIL/create_ebi/junit.F**_ and _**UTIL/create_ebi/junit.f**_. The property does not cause problems on Linux systems but can cause problems on Window and Macintosh systems. The problem is easily removed because either, only one file is needed or neither file is needed to build these chemistry utilities. The pull request removes the unneeded files causing the problems as well as removing two unneeded files under _**UTIL/inline_phot_preproc/src**_.   
 **Significance and Impact**:  None, but allows to more efficiently use the CMAQ repository on Windows and Macintosh operating systems.  
 **References**: N/A       
