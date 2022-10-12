@@ -53,7 +53,14 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 #### Diagnostic Options
 * Introduction of the Explicit and Lumped air quality Model Output module (ELMO) [ELMO Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Diagnostic-Options#introduction-of-the-explicit-and-lumped-air-quality-model-output-module-elmo)
 
-* Automatic chemical reaction mechanism source-code generation with Autochem
+#### Pre-processors and Utilities
+* A bug fix and script enhancement was made to the create_omi tool which supports the calculation of photolysis rates during the CMAQ simulation. [Create OMI Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Pre-processors-and-Utilities#create-omi)
+* A new Python tool, DMSCHLO, to supplement the 'Ocean' file with temporal dimethyl sulfide (DMS) and chlorophyll-a (CHLO) concentrations to support CMAQ chemical mechanisms that include DMS and halogen chemistry.  More information on the updated Ocean file is provided below. [DMSCHLO Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-PYTOOLS#dmschlo)
+
+#### Post-processors
+* Removal of appendwrf, bldoverlay and blockextract post-processing tools.
+* Clarification of W126 Daily Index Computation and Minor Code Corrections in the hr2day post-processing tool. [hr2day Release Note](https://github.com/kmfoley/CMAQ_Dev/wiki/CMAQv5.4-Release-Notes:-Post-processors#clarification-of-w126-daily-index-computation-and-minor-code-corrections)
+
 
 #### Further information on v5.4
 * CMAQv5.4 Fact Sheet 
