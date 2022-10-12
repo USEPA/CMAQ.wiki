@@ -2,7 +2,6 @@
 
 ## Table of Contents:
 * [Do I need to update from v5.3.3 to v5.4?](#why_update_v533_v54)
-  * [And important bugfix for WRF-CMAQ users.](#wrf-cmaq_bugfix)
 * [What do I need to do to update from v5.3.3 to v5.4?](#update_v533_v54)
   * [What differences should I expect in the required model input files?](#diff_v533_v54_input_files)
   * [What differences should I expect in my model output files?](#diff_v533_v54_ouput_files)
