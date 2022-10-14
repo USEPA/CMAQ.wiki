@@ -47,8 +47,6 @@ Finally, the logical flow has been made more thorough and robust to catch extrem
 
 Deprecated variables including AVISDIAG, ZERO_PCSOA and AOD are also removed since their functionality is no longer supported.
 
-A related and potentially more impactful issue looms with respect to how CMAQ is treating SOA. Currently semivolatile organic species are considered 'wet' and their impact is negated when transporting aerosol surface area. It is difficult to disentangle that option from the assumptions of the boundary conditions. With this Pull Request, we will have the option to ignore the aerosol surface area from the BCs (BC_AERO_M2USE = F), which will provide an incremental step toward allowing the SOA to be treated as 'dry'.
-
 **Significance and Impact**:
 Impact on surface concentrations and domain-wide budget were assessed for a July 2016 case. Average PM2.5 surface concentrations changed by less than 0.025 ug m-3. Average Accumulation and Aitken mode diameters changed by less than 2.5 nm.
 
