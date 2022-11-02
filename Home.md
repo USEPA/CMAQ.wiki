@@ -1,21 +1,12 @@
-## **Days Since Last Major Code Issue** ##
-29 [See Resolving Pull Request](/usepa/cmaq_dev/issues/223)
+Welcome to the CMAQ wiki!
 
-## **CMAQ Wiki**
+This page is intended to be a supplement to our [Documentation](https://github.com/USEPA/CMAQ/tree/main/DOCS). The last update to this Wiki was made for the version 5.4 release. 
 
-[[Integration Team - Responsibilities and Schedule | CMAQ Integration ]]  
-[[Integration Team - Log of integration tests | CMAQ Integration Log ]]  
-[[CMAQ v5.2 Release Notes Generation Guidance | CMAQ v5.2 Documentation]]  
-[[Setting up and Working with the CMAQ Repo | CMAQ Repo Setup in EPA]]  
-[[Pull Request Header Information | Pull Request Header]]  
-[[Problems and How They Were Solved| Problems and How They Were Solved]]  
+The Wiki provides the following pages: 
 
-## **Getting Help**
-[[Wiki Help | https://help.github.com/categories/wiki/]]  
-[[MediaWiki Format Help | https://help.github.com/articles/supported-mediawiki-formats/ ]]  
-[[Demo of Linking to GitHub Elements in Markdown | RefTips]]
+* [[CMAQ Bugfix Branch]]: Explains how our bugfix branch works
+* [[CMAQv5.4-Series-FAQ]]: Frequently asked questions for upgrading to the latest CMAQ version
+* [[CMAQ Release Notes]]: Release Notes corresponding to each CMAQ release
 
-[[Link to File in CMAQ wiki | https://intrawiki.epa.gov/amad/index.php/File:SmoothScatter_example.jpeg]]
 
-## **Old, Less Relevant Items** ##
-[[Code Review Guide| Code Review]]
+
