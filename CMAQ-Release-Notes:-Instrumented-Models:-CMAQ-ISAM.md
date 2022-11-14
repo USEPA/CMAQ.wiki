@@ -22,7 +22,7 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 **References**: 
 **Internal PRs** [PR#473](https://github.com/USEPA/CMAQ_Dev/pull/473), [PR#571](https://github.com/USEPA/CMAQ_Dev/pull/571), [PR#579](https://github.com/USEPA/CMAQ_Dev/pull/579), [PR#620](https://github.com/USEPA/CMAQ_Dev/pull/620), [PR#644](https://github.com/USEPA/CMAQ_Dev/pull/644), [PR#649](https://github.com/USEPA/CMAQ_Dev/pull/649), [PR#650](https://github.com/USEPA/CMAQ_Dev/pull/650), [PR#655](https://github.com/USEPA/CMAQ_Dev/pull/655), [PR#661](https://github.com/USEPA/CMAQ_Dev/pull/661), [PR#657](https://github.com/USEPA/CMAQ_Dev/pull/657), [PR#676](https://github.com/USEPA/CMAQ_Dev/pull/676), [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699), [PR#778](https://github.com/USEPA/CMAQ_Dev/pull/778), [PR#698](https://github.com/USEPA/CMAQ_Dev/pull/698), [PR#675](https://github.com/USEPA/CMAQ_Dev/pull/675) 
 
-## CMAQ-ISAM tagclasses for Hazardous Air Pollutants (HAPs)
+## CMAQ-ISAM tagclasses for Hazardous Air Pollutants (HAPs)  
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: New Feature  
 **Release Version/Date**: CMAQv5.4     
@@ -40,17 +40,15 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 **Significance and Impact**: Based on the chemical mechanism used, the new tagclasses allow simulating how the emissions source contribute to concentrations and deposition of HAPS in air toxic assessments.     
 **Internal PRs**: [PR#922](https://github.com/USEPA/CMAQ_Dev/pull/922), [PR#887](https://github.com/USEPA/CMAQ_Dev/pull/887), [PR#773](https://github.com/USEPA/CMAQ_Dev/pull/773), [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699)     
 
-## CMAQ-ISAM potential vorticity apportionment.
+## CMAQ-ISAM potential vorticity apportionment  
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: Science Update
-**Release Version/Date**: CMAQv5.4.1
+**Type of update**: Science Update  
+**Release Version/Date**: CMAQv5.4.1  
 **Description**: It is possible to apportion species in the OZONE TAGCLASS to ozone incursions at the top of the simulated volume if the base model is compiled with potential vorticity module enabled. For CMAQ-ISAM, this apportionment can be further subdivided by geographical region.
 **Significance and Impact**: Ozone introduced at the of the model can be tracked by specifying the keyword 'PVO3' in the 'EMIS STREAM(S)' section of the control file as follows:
 
-TAG NAME        |PVO  
-
-REGION(S)       |EVERYWHERE   
-
-EMIS STREAM(S)  |PVO3
+TAG NAME        |PVO    
+REGION(S)       |EVERYWHERE     
+EMIS STREAM(S)  |PVO3   
 
 **Internal PRs**: [PR#957](https://github.com/USEPA/CMAQ_Dev/pull/957)
