@@ -27,3 +27,16 @@ Changes have no impact of predicted concentrations and deposition of the base mo
 
 **Internal PRs**: [PR#935](https://github.com/USEPA/CMAQ_Dev/pull/935), [PR#630](https://github.com/USEPA/CMAQ_Dev/pull/630) 
 
+## CMAQ-DDM-3D potential vorticity sensitivity.  
+[Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Science Update  
+**Release Version/Date**: CMAQv5.4.1  
+**Description**: It is possible to compute sensitivity to ozone incursions at the top of the simulated volume if the base model is compiled with potential vorticity module enabled. For CMAQ-DDM-3D, the sensitivity is to the total domain-wide incursion.   
+**Significance and Impact**: The sensitivity parameter is defined in the control file as follows:
+
+EPV   
+ PVO3   
+ SPECIES   
+  O3     
+
+**Internal PRs**: [PR#957](https://github.com/USEPA/CMAQ_Dev/pull/957)
