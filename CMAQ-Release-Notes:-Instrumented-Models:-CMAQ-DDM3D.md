@@ -1,3 +1,17 @@
+## CMAQ-DDM-3D potential vorticity sensitivity.  
+[Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Science Update  
+**Release Version/Date**: CMAQv5.4.0.1  
+**Description**: It is possible to compute sensitivity to ozone incursions at the top of the simulated volume if the base model is compiled with potential vorticity module enabled. For CMAQ-DDM-3D, the sensitivity is to the total domain-wide incursion.   
+**Significance and Impact**: The sensitivity parameter is defined in the control file as follows:
+
+    EPV   
+    PVO3   
+    SPECIES   
+    O3     
+
+**Internal PRs**: [PR#957](https://github.com/USEPA/CMAQ_Dev/pull/957)
+
 ## CMAQ-DDM-3D Version 5.4
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update  
@@ -26,17 +40,3 @@ Changes reduced runtimes by modifying setting and calculating the gas chemistry 
 Changes have no impact of predicted concentrations and deposition of the base model species but they do altered sensitivity predictions from the DDM3D algorithm by a few percent or less. The exception is for sulfur dioxide and aerosol sulfate in the accumulation mode. Tests that turned off cloud chemistry removed this exception and may indicate that DDM3D has feedback between gas and cloud chemistry regarding predicted sensitivities for sulfate production. Overall the code change reduce DDM3D runtime and allow the CMAQ_DDM3D to used an EBI solver for the chemical mechanism, or a generalized  chemistry solver such Rosenbrock and SMVGear
 
 **Internal PRs**: [PR#935](https://github.com/USEPA/CMAQ_Dev/pull/935), [PR#630](https://github.com/USEPA/CMAQ_Dev/pull/630) 
-
-## CMAQ-DDM-3D potential vorticity sensitivity.  
-[Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: Science Update  
-**Release Version/Date**: CMAQv5.4.1  
-**Description**: It is possible to compute sensitivity to ozone incursions at the top of the simulated volume if the base model is compiled with potential vorticity module enabled. For CMAQ-DDM-3D, the sensitivity is to the total domain-wide incursion.   
-**Significance and Impact**: The sensitivity parameter is defined in the control file as follows:
-
-    EPV   
-     PVO3   
-     SPECIES   
-      O3     
-
-**Internal PRs**: [PR#957](https://github.com/USEPA/CMAQ_Dev/pull/957)
