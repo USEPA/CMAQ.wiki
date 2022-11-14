@@ -38,4 +38,17 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 1. The exact species available per Tagclass depends on the chemical mechanism and the name-lists used.
 
 **Significance and Impact**: Based on the chemical mechanism used, the new tagclasses allow simulating how the emissions source contribute to concentrations and deposition of HAPS in air toxic assessments.     
-**Internal PRs**: [PR#922](https://github.com/USEPA/CMAQ_Dev/pull/922), [PR#887](https://github.com/USEPA/CMAQ_Dev/pull/887), [PR#773](https://github.com/USEPA/CMAQ_Dev/pull/773), [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699)      
+**Internal PRs**: [PR#922](https://github.com/USEPA/CMAQ_Dev/pull/922), [PR#887](https://github.com/USEPA/CMAQ_Dev/pull/887), [PR#773](https://github.com/USEPA/CMAQ_Dev/pull/773), [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699)     
+
+## CMAQ-ISAM potential vorticity apportionment.
+[Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Science Update
+**Release Version/Date**: CMAQv5.4.1
+**Description**: It is possible to apportion species in the OZONE TAGCLASS to ozone incursions at the top of the simulated volume if the base model is compiled with potential vorticity module enabled. For CMAQ-ISAM, this apportionment can be further subdivided by geographical region.
+**Significance and Impact**: Ozone introduced at the of the model can be tracked by specifying the keyword 'PVO3' in the 'EMIS STREAM(S)' section of the control file as follows:
+
+TAG NAME        |PVO
+REGION(S)       |EVERYWHERE
+EMIS STREAM(S)  |PVO3
+
+**Internal PRs**: [PR#957](https://github.com/USEPA/CMAQ_Dev/pull/957)
