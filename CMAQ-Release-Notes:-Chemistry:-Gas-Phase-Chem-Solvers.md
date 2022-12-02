@@ -1,9 +1,33 @@
+### Tuning up the Gear Solver
+
+[Bill Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
+
+**Type of update**: Numerical Science Update  
+**Release Version/Date**: v5.4+  
+**Description**:  The CCTM version of the smvgear solver is based on an optimized Gear for vectorized computers (Jacobson and Turco, 1994). It does not employ updates in a latter version by Jacobson called smvgearII. Two updates are adapted from smvgearII to use in CMAQ's smvgear solver to improve its computational efficiency.
+
+The first update changes how to determine the absolute tolerance for testing convergence of a grid cell's concentrations. The method determines the absolute tolerance based on the fraction of chemistry species, f0, above a specific concentration (Jacobson, 1998). The concentration is determined from log10 intervals between a highest and lowest absolute tolerances allowed. Based on what the Jacobson (1998) used for tropospheric chemistry, the highest allowed tolerance is 100 times greater than the lowest allowed tolerance. For the CMAQ smvgear solver, the highest and lowest allowed tolerances are set to 10-7 and 10-9 ppm based on default absolute tolerance in the original smvgear solver, 10-9. Two environment variables, GEAR_MAX_ATOL and GEAR_MIN_ATOL, allow setting the highest and lowest allowed tolerances to difference values. Jacobson (1998) sets f0 to 0.4 times the number of chemistry species. Because this number had limited effects reducing runtime in the CMAQ model, this work sets f0 to 0.4 times the chemistry species above a minimum concentration that determine radical cycles and key species concentrations in the tropospheric chemistry, 10-12 ppm. The number also corresponds to the product of the default absolute and relative tolerances in the original smvgear solver. An environment variable, GEAR_CONC_FLOOR, allows setting the minimum concentration to a different value.
+
+The second update taken from smvgearII changes the solver's Newton Iteration where it jumps to a higher order approximation. In addition to considering the number of iterations taken, the original smvgear considers the rate of decrease in prediction errors. The update drops the rate test and sets the maximim number of allowed iterations to 3 based on timing tests in the CMAQ model. The smvgearII solver uses 1 iteration.
+
+**Significance and Impact**: 
+
+CCTM runtimes are reduced when the model uses the revised smvgear solver. For cb6r5_ae7_aq and cb6r5m_ae7_aq mechanisms, runtimes are reduced by factors greater than four. For the cracmm1_aq and saprc07tic_ae7i_aq mechanisms, the runtimes decrease around 25% against original smvgear solver. Tests show that the updated smvgear has runtimes averaging between 7% and 13% slower than the Rosenbrock (ros3) solver but this comparison against ros3 showed -6% to 28% range of relative differences in the sample of runtimes. The results imply that the revised solver is a more viable option for checking model predictions from ebi and ros3 solvers.
+
+Changes to the smvgear gas solver produce less than 0.1% normalized mean biases in prediction concentrations from the ros3 and the original smvgear solvers for most mechanism species. Exceptions occur for the cb6r5m_ae7_aq mechanism. Chlorine and iodine oxides show normalized mean biases up to several precent over the hemispheric domain during July 2018. I2O4 showed the greatest magnitude of difference with a Normalized mean biases had values around -7%.
+
+**References**:   
+Jacobson, M.Z. (1993). SMVGEAR (Version II) [Source Code], U.S. Copyright Office Registration No. txu 670-279  
+Jacobson, M.Z. and Turco, R.P (1994). SMVGEAR: A sparse-matrix, vectorized gear code for atmospheric models. Atmospheric Environment 28(2), 273-284 pp.  
+Jacobson, M.Z. (1998). Improvement of SMVGEAR II on vector and scalar machines through absolute error tolerance control. Atmospheric Environment 32(4), 791-796 pp.
+
+**Internal PRs**: [PR#954](https://github.com/USEPA/CMAQ_Dev/pull/954)
 ### EBI Solver Update
 
 [Golam Sarwar](mailto:sarwar.golam@epa.gov), U.S. Environmental Protection Agency  
 
-**Type of update**: Science Update
-
+**Type of update**: Science Update  
+**Release Version/Date**: v5.4  
 **Description**:  
 
 CMAQ provides three different gas-phase chemistry solvers: the Euler Backward Iterative (EBI), the Rosenbrock and the Gear solvers. The EBI method is not a generalized solver and needs to be developed for each chemical mechanism. However, it is generally faster than the Rosenbrock and the Gear solvers. CMAQ uses following procedure for determining convergence in the EBI solver:
