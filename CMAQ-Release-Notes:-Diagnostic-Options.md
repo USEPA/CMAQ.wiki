@@ -5,7 +5,7 @@
 **Description**: ELMO gives erroneous results when run using met inputs not aligned with hour time steps such as seen when running WRF-CMAQ. See Issue [179](https://github.com/USEPA/CMAQ/issues/179) in public repo.  
 **Significance and Impact**: This model bug fix should be adopted as soon as possible for any user running WRF-CMAQ or using met inputs with time steps not aligned with hourly structure. Simulations for offline CMAQ with hourly met inputs are unaffected.  
 **References**: N/A  
-**Internal PRs**: [962](https://github.com/USEPA/CMAQ_Dev/pull/962)
+**Internal PRs**: [PR#962](https://github.com/USEPA/CMAQ_Dev/pull/962)
 
 ## Introduction of the Explicit and Lumped air quality Model Output module (ELMO)
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
