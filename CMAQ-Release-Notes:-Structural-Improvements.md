@@ -1,3 +1,12 @@
+## Add precision to timing metrics in logfiles
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Improvement (Minor log formatting change)  
+**Release Version/Date**: v5.4+ Nov. 2022  
+**Description**: This PR adds three decimal places of precision to the process-level timing metrics in the ascii logfile.
+**Significance and Impact**: At high computational efficiency, the default precision provided for the timing metrics in the logfile was yielding 0.0. When aggregated, this underestimated the time taken by these processes.  
+**References**: N/A  
+**Internal PRs**: [961](https://github.com/USEPA/CMAQ_Dev/pull/961)
+
 ## Improvement of Logfile output and error reporting
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix and Log File Improvements  
