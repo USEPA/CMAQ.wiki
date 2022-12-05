@@ -4,8 +4,6 @@ New CMAQ versions are released on the 'main' branch.  After a CMAQ release an ad
 Below is the record of tagged bugfix versions for each CMAQ release. 
 
 ### Record of changes to CMAQv5.4+
-Note, each tagged version of CMAQv5.4+ contains all updates from previous versions.
-
 |      Tag        |   PR Number       |         PR Name          |   Merge Date     | Brief Description |
 | -------------- | ------------------ | ------------------------ | ---------------- | -----------------------|
 |  |[#182](https://github.com/USEPA/CMAQ/pull/182) | Add precision to logfile process timing| 2022-12-02 | At high computational efficiency, the default precision provided for the timing metrics in the logfile was yielding 0.0. This PR adds 3 decimal places of precision to the timing output.|
