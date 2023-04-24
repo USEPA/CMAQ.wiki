@@ -9,9 +9,9 @@ This page contains links to Wiki pages describing current and past changes to th
    * [Process Analysis](./CMAQ-Release-Notes:-Process-Analysis)
    * [Structural Improvements](./CMAQ-Release-Notes:-Structural-Improvements)
    * [Diagnostic Options](./CMAQ-Release-Notes:-Diagnostic-Options)
-   * [Pre-processors and Utilities](./CMAQ-Release-Notes:-Pre-processors-and-Utilities)
+   * [Pre-processors and Utilities](./CMAQ-Release-Notes:-Preprocessors-and-Utilities)
    * [PYTOOLS](./CMAQ-Release-Notes:-PYTOOLS)
-   * [Post-processors](./CMAQ-Release-Notes:-Post-processors)
+   * [Post-processors](./CMAQ-Release-Notes:-Postprocessors)
    * [Utilities](./CMAQ-Release-Notes:-Utilities)
 
 
