@@ -1,3 +1,13 @@
+## Remove Typos in CHEMMECH Outputs
+
+[William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Documentation  
+**Release Version/Date**: CMAQ Version 5.4+ / March 2, 2023  
+**Description**: Updates remove typographic errors in CHEMMECH output files documenting a chemical mechanism such as the markdown files found under the repository's _**CCTM/src/MECHS/mechanism_information**_ directory.  
+**Significance and Impact**:  Updates have no effect on CCTM predictions but supporting documenting a photochemical mechanism's reactions.
+**References**: N/A       
+**Internal PRs**: [PR#964](https://github.com/USEPA/CMAQ_Dev/pull/964) 
+
 ## Remove Conflicting Filenames on Window and Macintosh Operating Systems
 
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
