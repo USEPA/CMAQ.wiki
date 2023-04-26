@@ -1,7 +1,28 @@
+## CMAQ-ISAM Bug Fixes to CMAQ-ISAM released with v5.4 
+[Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug Fixes  
+**Release Version/Date**: CMAQv5.4+ / April 26, 2023  
+**Description**: This update includes several bugfixes: 
+
+1. CMAQ-ISAM crashes when compiled in debug mode and run for the TAGCLASS 'PM_TOT'. This error relates to aerosol indexing of water species.   
+2. The CMAQ-ISAM apportionment of the species 'AORGCJ' was not being calculated correctly, resulting in extremely high values (~E+20). 'AORGCJ' is tracked when the 'ALL' TAGCLASS is defined, but was not being properly tracked through aqueous chemistry. Additionally, 'MGLY' a precursor to 'AORGCJ' was missing from the CMAQ-ISAM gas species.  
+3. CMAQ-ISAM crashes when compiled in debug mode and run for the TAGCLASS 'ALL'. This error relates to CMAQ-ISAM tracking air density and incorrectly trying to do unit conversions on this species.  
+4. Ground level production and loss calculations in the deposition modules (M3DRY and STAGE) was incorrect. 
+
+
+**Significance and Impact**: No impact on CMAQ species concentrations found in the "CCTM_CONC* & CCTM_ACONC*" files.  
+1. The model no longer crashes in debug mode for the TAGCLASSES 'PM_TOT'.   
+2. The addition of 'MGLY' may impact O3 apportionment in some application. 'AORGCJ' apportionment no longer produces high values.   
+3. The model no longer crashes in debug mode for the TAGCLASSES 'ALL'.   
+4. The changes to ground level production and loss terms may impact a number of tracked CMAQ-ISAM species and TAGCLASSES depending on the case.  
+
+**References**: N/A  
+**Internal PRs**: [PR#973](https://github.com/USEPA/CMAQ_Dev/pull/973)
+
 ## CMAQ-ISAM potential vorticity apportionment  
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update  
-**Release Version/Date**: CMAQv5.4.0.1  
+**Release Version/Date**: CMAQv5.4+/ Nov 14, 2022
 **Description**: It is possible to apportion species in the OZONE TAGCLASS to ozone incursions at the top of the simulated volume if the base model is compiled with potential vorticity module enabled. For CMAQ-ISAM, this apportionment can be further subdivided by geographical region.   
 **Significance and Impact**: Ozone introduced at the of the model can be tracked by specifying the keyword 'PVO3' in the 'EMIS STREAM(S)' section of the control file as follows:
 
