@@ -1,3 +1,12 @@
+### CRACMM DESID Input File Updates 
+[Karl Seltzer](mailto:seltzer.karl@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Input File Update  
+**Release Version/Date**: CMAQv5.4+  
+**Description**: Added ROC*ALK series of "Emission Surrogates" to ensure emission input files with and without the "ALK" identifier are processed/emitted.  
+**Significance and Impact**: Impacts results, SOA in particular, if emissions are not properly propagated.  
+**References**: N/A
+**Internal PRs:** [PR#970](https://github.com/USEPA/CMAQ_Dev/pull/970) 
+
 ### The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) Version 1.0
 [Havala O. T. Pye](mailto:pye.havala@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update  
