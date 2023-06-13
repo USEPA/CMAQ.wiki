@@ -1,3 +1,24 @@
+### DESID: Minor Improvement to Chemical Family Support
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQv5.4+ / June 12, 2023  
+**Description**: Allows for aerosol bulk names to be used on emission input files (e.g. APOC or ASO4). These variable names do not include the mode suffixes. DESID should be able to map them to an internal CMAQ species using a rule like:
+```
+Region             Stream      Emission    CMAQ     Phase       Scale      Basis    Operator
+                               Variable    Species            Factor
+'EVERYWHERE', 'ALL'          ,'APOC',     'APOC'      ,'FINE',    1.0,        'UNIT',   'a',
+```
+but it currently cannot because it automatically stores all aerosol bulk names as families with members equivalent to the list of aerosol species matching that chemical (i.e. APOC contains APOCI and APOCJ). If an input file has APOC on it, and the user tries to map to it, DESID looks for APOCI and APOCJ, can't find them, and reports a problem (but moves on and runs). Previous CMAQ versions (5.3.3) had this capability and the introduction of aerosol bulk name families broke it.
+
+In the new approach, if the algorithm detects that a variable name is an aerosol bulk name, it looks for an emission variable matching that name, instead of breaking it apart into its members. On the other hand, if the name is used in the CMAQ species column (i.e. the second occurrence of APOC in the example above), then DESID will match the components and scale them each as desired.
+
+Other improvements in this update include a check when families are defined to make sure that if a user defines a family that has the same name as an active aerosol bulk name, then the user definition is preferred and the number of chemical families is reduced.
+
+**Significance and Impact**: No impact on model results. Restoration of features available in previous model versions and better error checking and handling.  
+**References**: N/A    
+**Internal PRs**: [PR#963](https://github.com/USEPA/CMAQ_Dev/pull/963)  
+
+
 ### Restructuring and Miscellaneous updates to the DESID Interface and Processing Features
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Interface Update  
