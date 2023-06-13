@@ -1,7 +1,7 @@
 ### CRACMM DESID Input File Updates 
 [Karl Seltzer](mailto:seltzer.karl@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Input File Update  
-**Release Version/Date**: CMAQv5.4+ / May 18, 2023 
+**Release Version/Date**: CMAQv5.4+ / May 18, 2023   
 **Description**: Added ROC*ALK series of "Emission Surrogates" to ensure emission input files with and without the "ALK" identifier are processed/emitted.  
 **Significance and Impact**: Impacts results, SOA in particular, if emissions are not properly propagated.  
 **References**: N/A
