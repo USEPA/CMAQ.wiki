@@ -1,7 +1,16 @@
-## CMAQ-DDM-3D potential vorticity sensitivity.  
+### CMAQ-HDDM-3D Second Order Sensitivity Fix  
+[Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQv5.4+ / May 18, 2023  
+**Description**: A bug made its way into the chemistry routines that calculated 2nd order sensitivities (HDDM-3D) resulting in erroneous output for these parameters. Additionally, there are some runtime errors in the log files associated with writing out deposition sensitivity output. Finally, dry deposition sensitivities were not written out correctly.  
+**Significance and Impact**: Second order sensitivities will now provide correct output and the log files will no longer display error messages about deposition sensitivities. Sensitivity of dry depositions will now output correctly past the 1st parameter.  
+**References**: N/A  
+**Internal PRs**: [PR#971](https://github.com/USEPA/CMAQ_Dev/pull/971) 
+
+### CMAQ-DDM-3D potential vorticity sensitivity  
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update  
-**Release Version/Date**: CMAQv5.4.0.1  
+**Release Version/Date**: CMAQv5.4+  
 **Description**: It is possible to compute sensitivity to ozone incursions at the top of the simulated volume if the base model is compiled with potential vorticity module enabled. For CMAQ-DDM-3D, the sensitivity is to the total domain-wide incursion.   
 **Significance and Impact**: The sensitivity parameter is defined in the control file as follows:
 
@@ -12,7 +21,7 @@
 
 **Internal PRs**: [PR#957](https://github.com/USEPA/CMAQ_Dev/pull/957)
 
-## CMAQ-DDM-3D Version 5.4
+### CMAQ-DDM-3D Version 5.4
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update  
 **Release Version/Date**: CMAQv5.4  
@@ -26,7 +35,7 @@ Additionally, some code structure changes were made to the DDM-3D mainly in the 
 
 **Internal PRs**: [PR#609](https://github.com/USEPA/CMAQ_Dev/pull/609), [PR#630](https://github.com/USEPA/CMAQ_Dev/pull/630), [PR#922](https://github.com/USEPA/CMAQ_Dev/pull/922), [PR#929](https://github.com/USEPA/CMAQ_Dev/pull/929), [PR#930](https://github.com/USEPA/CMAQ_Dev/pull/930), [PR#935](https://github.com/USEPA/CMAQ_Dev/pull/935), [PR#946](https://github.com/USEPA/CMAQ_Dev/pull/946)
 
-## Speed up DDM3 solution of Gas Chemistry Sensitivities
+### Speed up DDM3 solution of Gas Chemistry Sensitivities
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science/Numerical Update  
 **Release Version/Date**:  CMAQ version 5.4
