@@ -1,14 +1,11 @@
-## Introduction of Budget Reporting Tool
+## Use Budget Filename set in Runscript
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
-**Type of Update**: New Feature  
-**Release Version/Date**: CMAQv5.4  
-**Description**: 
-The existing Process Analysis module outputs process rates for variables or families of variables on a gridded domain. The Budget Reporting Tool added here outputs as a text file (CCTM_BUDGET_xxx.txt), the domain-wide process rates and total abundance change for every variable or family requested by the user in the CMAQ_Control_Misc.nml file.
-
-The output produced by the Budget Tool is quite powerful when applying or developing CMAQ. It can be used to better understand the large-scale source and loss pathways of individual trace species or families of species. For example, the fraction of a species that is transported out of the domain versus lost by dry or wet deposition is immediately accessible as a function of output time step. Additionally, one can use this output to diagnose potential errors if, for example, the Budget Tool reports emissions or chemical production of a species and the developer knows it should not be possible.
-
-Output is produced for every output time step (generally hourly). Units for both gases and particles are in kilograms per output time step.
-:warning:
+**Type of Update**: Minor Feature Improvement  
+**Release Version/Date**: CMAQv5.4+  
+**Description**: The budget file initialization algorithm creates the output filename manually using the simulation scenario character string and the output directory defined in the runscript. However, the standard runscript already defines the budget output filename in CTM_BUDGET and this variable isn't being used. This PR updates the algorithm to first check for this variable and if it is not present, then builds the filename manually as it currently does.  
+**Significance and Impact**: Code change only impacts filenames and prevents error crashing. No impact on data values.    
+**References**: N/A  
+**Internal PRs**: [PR#967](https://github.com/USEPA/CMAQ_Dev/pull/967)
 
 ## Introduction of Budget Reporting Tool
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
