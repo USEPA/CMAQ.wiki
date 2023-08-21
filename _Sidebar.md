@@ -12,7 +12,7 @@
    * [Transport Processes](./CMAQ-Release-Notes:-Transport-Processes)
    * [Dry Deposition/Air-Surface Exchange](./CMAQ-Release-Notes:-Dry-Deposition-Air-Surface-Exchange)
    * [Emissions Updates](./CMAQ-Release-Notes:-Emissions-Updates)
-   * [Process Analysis](./CMAQ-Release-Notes:-Process-Analysis)
+   * [Process Analysis and Sulfur Tracking Model (STM)](./CMAQ-Release-Notes:-Process-Analysis-&-Sulfur-Tracking-Model-(STM))
    * [Structural Improvements](./CMAQ-Release-Notes:-Structural-Improvements)
    * [Diagnostic Options](./CMAQ-Release-Notes:-Diagnostic-Options)
    * [Preprocessors](./CMAQ-Release-Notes:-Preprocessors)
