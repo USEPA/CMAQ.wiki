@@ -2,7 +2,7 @@
 [William T. Hutzell](mailto:Hutzell.Bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of Update**: Bug Fix   
 **Release Version/Date**: CMAQv5.4+ / July 07, 2023  
-**Description**: The Sulfur Tracking Model (STM) does not accurately give concentrations of ASO4J from gas chemistry. Code changes were made to remove the problem by implementing the below fixes.
+**Description**: The Sulfur Tracking Model (STM) does not accurately attribute concentrations of ASO4J from gas chemistry. Code changes were made to remove the problem by implementing the below fixes.
 
 1. CGRID_SPCS.F and AERO_DATA.F are updated for new chemical mechanisms that have Organosulfate reactions in CGRID_SPCS.F and AERO_DATA.F, i.e., the cb6r5_ae7 and cracmm1 based mechanisms. Note that the current files already account for the cb6r5m_ae7 mechanism.  
 
@@ -11,8 +11,6 @@
 **Significance and Impact**: The code fix allows to accurately predict the inorganic and organic components of aerosol sulfate with CMAQv54.   
 **References**: N/A  
 **Internal PRs**: [PR#968](https://github.com/USEPA/CMAQ_Dev/pull/968)
-
-
 
 ## Use Budget Filename set in Runscript
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
