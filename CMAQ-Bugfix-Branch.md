@@ -4,6 +4,7 @@ New CMAQ versions are released on the 'main' branch.  After a CMAQ release an ad
 Below is the record of tagged bugfix versions for each CMAQ release. 
 
 ### Record of changes to CMAQv5.4+
+Note, each tagged version of CMAQv5.4+ contains all updates from previous versions.
 |      Tag        |   PR Number       |         PR Name          |   Merge Date     | Brief Description |
 | -------------- | ------------------ | ------------------------ | ---------------- | -----------------------|
 | [CMAQv5.4.0.4_9April2024](https://github.com/USEPA/CMAQ/releases/tag/CMAQv5.4.0.4_9April2024)|[#215](https://github.com/USEPA/CMAQ/pull/215)|fix bug in calculation of PMF_OC | 2024-04-09 | This fixes a bug in the calculation of the ELMO parameter PMF_OC, which inadvertently subtracts off non-carbonaceous mass that should instead be skipped. Addresses issue [#212](https://github.com/USEPA/CMAQ/issues/212).|
