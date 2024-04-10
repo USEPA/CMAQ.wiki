@@ -1,3 +1,15 @@
+### Correction in an Underflow STAGE Emerson Aerosol Dry Deposition Option
+[Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQ 5.5  
+**Description**:  This pull request resolves an underflow issue in calculating the bounce correction term (R1) in the [Emerson et al. 2020](https://www.pnas.org/doi/10.1073/pnas.2014761117) (equation 2) aerosol dry deposition option in STAGE.   
+
+**Significance and Impact**: This allows for CMAQ simulations using the STAGE Emersion aerosol dry deposition option when compiled with debug flags. This correction makes relatively small changes in the aerosol dry deposition velocity when the gravitation settling velocity is large. This can result in small changes in the aerosol deposition velocity but has no impact on model evaluations to the precision that is reported in the AMET tool.  
+
+**References**:  NA
+**Internal PRs**: [PR#1102](https://github.com/USEPA/CMAQ_Dev/pull/1102) 
+
+
 ### STAGE Minor Bugfix
 [Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
