@@ -24,7 +24,7 @@ O3_ERROR5 , ppmV, O3[1]y1000.
 O3_ERROR5 , ppmV, O3[1]O3[1]    
 ````     
 
-**Significance and Impact**: Prevents errors in results from postprocessing by COMBINE.  
+**Significance and Impact**: Prevents Errors in Results from Postprocessing by COMBINE  
    
 **References**: N/A  
 **Internal PRs**: [PR#1091](https://github.com/USEPA/CMAQ_Dev/pull/1091) 
