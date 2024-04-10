@@ -1,7 +1,51 @@
+## Fix bug in ELMO calculation of PMF_OC, PMF_NCOM 
+[Chris Nolte](mailto:nolte.chris@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQv5.5  
+**Description**: This fixes a bug in the calculation of the ELMO parameter PMF_OC, which inadvertently subtracts off non-carbonaceous mass that should instead be skipped. Because PMF_NCOM is calculated using the value of PMF_OC, this bug affects PMF_NCOM as well.
+**Significance and Impact**: This change affects only PMF_OC and PMF_NCOM in the ELMO/AELMO outputs. There is no change in CONC/ACONC, CGRID, or deposition outputs. If using the default treatment of semivolatile organics, in which POC and PNCOM are mapped to VSVPO1, VSVPO2, VSVPO3, and VIVPO1 (see CMAQ_Control_DESID_<MECH>.nml), then the impact is minimal. However, if using the older method of treating POA as nonvolatile, with POC mapped to APOC and PNCOM mapped to APNCOM, then this bug has a significant impact on PMF_OC and PMF_NCOM. 
+**References**: N/A  
+**Internal PRs**: [PR#1008](https://github.com/USEPA/CMAQ_Dev/pull/1008)
+
+
+## Fixes bug in ELMO definition of PM1, PM25, and PM25to10 for NA, K, CA, MG, MN, and FE
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQv5.5  
+**Description**: The summations within ELMO for nonexplicit coarse-mode cations (NA, K, CA, and MG) into output aerosol variables with hard size cutoffs (PM1, PM25, and PM25to10) are incomplete.  This issue was identified on the CMAS User Forum [https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615](https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615)
+**Significance and Impact**: This change is important for a complete representation of PM25 cations. Significant impacts on PM25_NA (~33%), PM25_CA (~16%), PM25_MG (~27%), and PM25_K (9%) in tests on the southeast US benchmark domain.
+
+**Sodium**
+![Fig_PM25_NA_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/b9b90222-11ee-4830-9cf9-d1462c9dddce)
+
+**Calcium**
+![Fig_PM25_CA_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/4d36428b-c422-4369-bec7-1d75472aa6b2)
+
+**Magnesium**
+![Fig_PM25_MG_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/ec75e1d8-fecc-4098-ba3b-e9b2810cc182)
+
+**Potassium**
+![Fig_PM25_K_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/faee2e58-8d21-4cd7-a6a4-c03b0870284b)
+
+**Sodium**
+![Fig_PM25TO10_NA_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/74a4acd1-54ce-4462-898e-1aa420bfb5bd)
+**References**: N/A  
+**Internal PRs**: [PR#1078](https://github.com/USEPA/CMAQ_Dev/pull/1078)
+
+## Resolve ELMO issue outputting gas-phase species in mass units
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQv5.5  
+**Description**: ELMO had an error outputting gas-phase variables from the GC or NR lists in mass units. This PR resolves the issue and adds the ability to output NH3 and HNO3 in mass units via ELMO.
+**Significance and Impact**: Gas-phase Benzo-a-pyrene was yielding garbage output from ELMO. 
+**References**: N/A  
+**Internal PRs**: [PR#1008](https://github.com/USEPA/CMAQ_Dev/pull/1008)
+
+
 ## Resolve ELMO timestepping issue when running with temporally finer MET inputs 
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
-**Release Version/Date**: CMAQv5.4+  
+**Release Version/Date**: CMAQv5.5  
 **Description**: ELMO gives erroneous results when run using met inputs not aligned with hour time steps such as seen when running WRF-CMAQ. See Issue [179](https://github.com/USEPA/CMAQ/issues/179) in public repo.  
 **Significance and Impact**: This model bug fix should be adopted as soon as possible for any user running WRF-CMAQ or using met inputs with time steps not aligned with hourly structure. Simulations for offline CMAQ with hourly met inputs are unaffected.  
 **References**: N/A  
