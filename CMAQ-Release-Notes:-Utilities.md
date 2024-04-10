@@ -1,8 +1,24 @@
+## Update Chemistry Utilities for More Recent Versions of pgi Compilers
+
+[William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug Fix, New Feature  
+**Release Version/Date**: CMAQ Version 5.5  
+
+**Description**:  Two sets of changes were made to the chemistry utilities. One set of changes changes makefile pgi compiler and link flags for _chemmech_, _inline_phot_preproc_, and _create_ebi_ so building executables do not fail when using version of pgi greater than 17.4 (_nvhpc compilers_). For the second set of changes, the _chemmech_ utility will stop and writes error messages to the screen or re-directed file when the mechanism definitions file has duplicated reaction labels. To prevent the error for the cracmm-based mechanisms, their second occurrence of R132 has been changed to R133.  
+
+The pull request also changes chemmech's build script so the makefile copied to the build directory uses the requested compiler by default. The change supports rebuilding chemmech with the requested compiler without re-using the build script.   
+
+**Significance and Impact**:  Code change do not change model predictions but accomplish two goals. First, they allow building a mechanism (i.e., create its _RXNS\_DATA\_MODULE.F90_, _RXNS\_FUNC\_MODULE.F90_, _CSQY\_DATA_ and _ebi solver_ files) with nvfortran or recent version of pgf90 so a developer can perform the task using the two compilers. Second, chemmech give error messages to a developer when a mechanism definitions file uses reaction label more than one time. The problem impedes using IRR analysis because IRR control files reference reactions by their label and because a mechanism definition files can set reaction rate constants by referencing labels for other reactions.  
+
+**References**: N/A       
+**Internal PRs**: [PR#1069](https://github.com/USEPA/CMAQ_Dev/pull/1069) 
+
+
 ## Remove Typos in CHEMMECH Outputs
 
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Documentation  
-**Release Version/Date**: CMAQ Version 5.4+ / March 2, 2023  
+**Release Version/Date**: CMAQ Version 5.5
 **Description**: Updates remove typographic errors in CHEMMECH output files documenting a chemical mechanism such as the markdown files found under the repository's _**CCTM/src/MECHS/mechanism_information**_ directory.  
 **Significance and Impact**:  Updates have no effect on CCTM predictions but supporting documenting a photochemical mechanism's reactions.
 **References**: N/A       
@@ -36,7 +52,7 @@ set clobber_mech
 
 **Internal PRs**: [PR#643](https://github.com/USEPA/CMAQ_Dev/pull/643), [PR#770](https://github.com/USEPA/CMAQ_Dev/pull/770)  
 
-## New Output files and Runtime Options for CHEMMECH
+## New Output Files and Runtime Options for CHEMMECH
 
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Code and Documentation Enhancements  
