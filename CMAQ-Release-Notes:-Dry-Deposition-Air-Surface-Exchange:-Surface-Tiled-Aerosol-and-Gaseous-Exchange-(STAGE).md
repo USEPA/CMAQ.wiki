@@ -1,3 +1,19 @@
+### STAGE Minor Bugfix
+[Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQ 5.5  
+**Description**:  
+ This pull request address three issues in the STAGE deposition option.   
+1. The units for Molar Vol in CMAQ_Control_STAGE.nml are incorrect and should be cm**3 mol-1
+2. The diffusive volume in STAGE_MOD.F should be 20.1 cm**3 mol-1 rather than 22.4 following Fuller et al. 1966 and the [EPA Onsite toolbox](https://www3.epa.gov/ceampubl/learn2model/part-two/onsite/ed-background.html).
+3. Added the attenuation of u<sub>*</sub> due to canopy elements to the deposition of aerosols to vegetated covered smooth surfaces.  
+
+**Significance and Impact**: This pull request corrects a units typo in the  CMAQ_Control_STAGE.nml and the FSG diffusive volume for air in the diffusivity calculation. This results in a minor reduction in model estimated O<sub>3</sub> concentrations with the largest reductions (less than 1 ppb) occurring during the summer over forested land cover where the model typically overestimates AQS observed O<sub>3</sub>. The model differences are not likely to impact the general model evaluation.   
+
+**References**:  [EPA Onsite toolbox](https://www3.epa.gov/ceampubl/learn2model/part-two/onsite/ed-background.html)  
+**Internal PRs**: [PR#1070](https://github.com/USEPA/CMAQ_Dev/pull/1070) 
+
+
 ### Land Use and Deposition Species Mapping
 [Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix, New Feature  
