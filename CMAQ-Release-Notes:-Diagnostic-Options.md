@@ -12,8 +12,8 @@
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
-**Description**: The summations within ELMO for nonexplicit coarse-mode cations (NA, K, CA, and MG) into output aerosol variables with hard size cutoffs (PM1, PM25, and PM25to10) are incomplete.  This issue was identified on the CMAS User Forum [https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615](https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615)
-**Significance and Impact**: This change is important for a complete representation of PM25 cations. Significant impacts on PM25_NA (~33%), PM25_CA (~16%), PM25_MG (~27%), and PM25_K (9%) in tests on the southeast US benchmark domain.
+**Description**: The summations within ELMO for nonexplicit coarse-mode cations (NA, K, CA, and MG) into output aerosol variables with hard size cutoffs (PM1, PM25, and PM25to10) are incomplete.  This issue was identified on the CMAS User Forum [https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615](https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615)  
+**Significance and Impact**: This change is important for a complete representation of PM25 cations. Significant impacts on PM25_NA (~33%), PM25_CA (~16%), PM25_MG (~27%), and PM25_K (9%) in tests on the southeast US benchmark domain.  
 
 **Sodium**
 ![Fig_PM25_NA_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/b9b90222-11ee-4830-9cf9-d1462c9dddce)
@@ -36,8 +36,8 @@
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
-**Description**: ELMO had an error outputting gas-phase variables from the GC or NR lists in mass units. This PR resolves the issue and adds the ability to output NH3 and HNO3 in mass units via ELMO.
-**Significance and Impact**: Gas-phase Benzo-a-pyrene was yielding garbage output from ELMO. 
+**Description**: ELMO had an error outputting gas-phase variables from the GC or NR lists in mass units. This PR resolves the issue and adds the ability to output NH3 and HNO3 in mass units via ELMO.  
+**Significance and Impact**: Gas-phase Benzo-a-pyrene was yielding garbage output from ELMO.  
 **References**: N/A  
 **Internal PRs**: [PR#1008](https://github.com/USEPA/CMAQ_Dev/pull/1008)
 
