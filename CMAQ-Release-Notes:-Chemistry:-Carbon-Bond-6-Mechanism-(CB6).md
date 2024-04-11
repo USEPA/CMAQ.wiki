@@ -1,4 +1,4 @@
-### Correction to Species Tables for cb6r3_ae7_aq, cb6r5_ae7_aq, cb6r5hap_ae7_aq, cb6r5m_ae7_aq 
+### Correction to molecular weight of HGIIGAS in species tables
 
 [Kristen Foley](mailto:foley.kristen@epa.gov), U.S. Environmental Protection Agency  
 **Type of update:** Documentation Update   
