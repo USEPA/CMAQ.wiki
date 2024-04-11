@@ -1,5 +1,16 @@
+## Remove gcc bug for CORE_SHELL_OPTICS option
+[Bill Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQv5.5  
+**Description**: When the runtime option CORE_SHELL_OPTICS is set to True and CCTM is compiled with the gcc 6.1 compiler, the model crashes. The cause is a write to the mystr character variable in the BHCOAT subroutine because the value has an insufficient length.  
+
+**Significance and Impact:**  The change allows running CCTM with gcc 6.1 compiler where CORE_SHELL_OPTICS is set to True. Using the intel 18.0, tests showed the change does not alter model predictions over the 2018 12NE3 and 2015 HEMI domains.  
+ 
+**References**: N/A  
+**Internal PRs**: [PR#1021](https://github.com/USEPA/CMAQ_Dev/pull/1021)    
+
 ## New WRF-CMAQ model using WRFv4.4 and CMAQv5.4
-[David Wong](mailto:wong.david-c@epa.gov@epa.gov), U.S. Environmental Protection Agency  
+[David Wong](mailto:wong.david-c@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: New Feature  
 **Release Version/Date**: CMAQv5.4  
 **Description**: The new WRF-CMAQ model is based on WRFv4.4 and CMAQv5.4. It supports only RRTMG radiation scheme for short wave aerosol direct effect. It uses core-shell model to perform aerosol optics calculations rather than volume mixing technique as in the previous version of the WRF-CMAQ model.
