@@ -1,3 +1,21 @@
+## Remove Uninitialized Variable in Column Model
+[Bill Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQv5.5  
+**Description**: When the GRID_NAME sets the model domain to a column model, _i.e., NCOLS and NROWS equal one_. The model unpredictably crashes with the below error message.
+
+     NCVGT: : NetCDF: Index exceeds dimension bound
+        *** ERROR ABORT in subroutine retrieve_time_de on PE 000
+        Could not extract MET_CRO_3D       file
+     Abort(0) on node 0 (rank 0 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 0) - process 0
+
+The error occurs because SDATE and STIME are uninitialized in the sciproc.F and later used to interpolated the model grid's jacobian. Uninitialized SDATE and STIME may have values outside the period covered by the METCRO3D file so the time interpolation fails. The code fix moves setting SDATE and STIME above .NOT. COLUMN IF block in sciproc.F.  
+
+**Significance and Impact**: Allows running CCTM for a column domain without unpredictable crashes. Using a column model can speed-up developing code or debugging species name-lists and emissions control files.  
+
+**References**: N/A  
+**Internal PRs**: [PR#1072](https://github.com/USEPA/CMAQ_Dev/pull/1072)  
+
 ## Fix bug in ELMO calculation of PMF_OC, PMF_NCOM 
 [Chris Nolte](mailto:nolte.chris@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
