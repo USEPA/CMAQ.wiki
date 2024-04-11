@@ -1,7 +1,20 @@
+## ISAM Cloud Processing Update
+[Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQv5.5  
+**Description**: In rare instances, the slight difference in mass between the sum of tags and the corresponding bulk quantity leads to instability in ISAM results. This PR also addresses the zero arrays for the first hour of the ISAM output files.  
+
+**Significance and Impact**: Some instabilities in the ISAM results can manifest as a results of how mass is distributed between tags immediately after cloud chemistry processing. ISAM output files will also have not-zero values during the first output timestep.  
+
+**References**: N/A  
+**Internal PRs**: [PR#1057](https://github.com/USEPA/CMAQ_Dev/pull/1057)
+
+
+
 ## CMAQ-ISAM Bug Fixes to CMAQ-ISAM released with v5.4 
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: Bug Fixes  
-**Release Version/Date**: CMAQv5.4+ / April 26, 2023  
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQv5.5  
 **Description**: This update includes several bugfixes: 
 
 1. CMAQ-ISAM crashes when compiled in debug mode and run for the TAGCLASS 'PM_TOT'. This error relates to aerosol indexing of water species.   
@@ -22,7 +35,7 @@
 ## CMAQ-ISAM potential vorticity apportionment  
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update  
-**Release Version/Date**: CMAQv5.4+/ Nov 14, 2022    
+**Release Version/Date**: CMAQv5.5    
 **Description**: It is possible to apportion species in the OZONE TAGCLASS to ozone incursions at the top of the simulated volume if the base model is compiled with potential vorticity module enabled. For CMAQ-ISAM, this apportionment can be further subdivided by geographical region.   
 **Significance and Impact**: Ozone introduced at the of the model can be tracked by specifying the keyword 'PVO3' in the 'EMIS STREAM(S)' section of the control file as follows:
 
