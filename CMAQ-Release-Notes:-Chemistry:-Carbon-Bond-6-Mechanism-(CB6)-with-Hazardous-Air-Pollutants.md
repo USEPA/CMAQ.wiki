@@ -1,3 +1,9 @@
+### Correction to Species Tables for cb6r5hap_ae7_aq
+**Type of update**: Documentation update  
+**Release Version/Date**: CMAQ version 5.5   
+**Description** [See release note under Carbon Bond 6 Mechanism](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Chemistry:-Carbon-Bond-6-Mechanism-(CB6)#correction-to-species-tables-for-cb6r3_ae7_aq-cb6r5_ae7_aq-cb6r5hap_ae7_aq-cb6r5m_ae7_aq)   
+
+
 ### Multi-Pollutant version of the cb6r5hap_ae7_aq mechanism
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 
