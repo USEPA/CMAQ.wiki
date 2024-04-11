@@ -1,3 +1,6 @@
+### Correction to Species Tables for cb6r5m_ae7_aq
+[See release note under Carbon Bond 6 Mechanism](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Chemistry:-Carbon-Bond-6-Mechanism-(CB6)#correction-to-species-tables-for-cb6r3_ae7_aq-cb6r5_ae7_aq-cb6r5hap_ae7_aq-cb6r5m_ae7_aq)  
+
 ### Detailed Halogen Chemistry Update
 
 [Golam Sarwar](sarwar.golam.email@epa.gov), U.S. Environmental Protection Agency  
