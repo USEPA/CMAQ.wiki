@@ -14,7 +14,7 @@ The pull request also changes chemmech's build script so the makefile copied to 
 **Internal PRs**: [PR#1069](https://github.com/USEPA/CMAQ_Dev/pull/1069) 
 
 
-## Remove Typos in CHEMMECH Outputs
+## Remove Typographic Errors in CHEMMECH Output Files
 
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Documentation  
