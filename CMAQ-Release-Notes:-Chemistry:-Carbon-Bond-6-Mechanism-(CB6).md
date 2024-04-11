@@ -1,3 +1,19 @@
+### Correction to Species Tables for cb6r3_ae7_aq, cb6r5_ae7_aq, cb6r5hap_ae7_aq, cb6r5m_ae7_aq 
+
+[Kristen Foley](mailto:foley.kristen@epa.gov), U.S. Environmental Protection Agency  
+**Type of update:** Documentation Update   
+**Release Version/Date:** CMAQv5.5  
+**Description:** The molecular weight for HGIIGAS was incorrectly listed as 200.6 in the species tables for cb6r3_ae7_aq, cb6r5_ae7_aq, cb6r5hap_ae7_aq, cb6r5m_ae7_aq. This documentation can be found under CCTM/src/MECHS/README.md.  The molecular weight used in GC namelist files for these mechanisms is 271.5. The documentation in the species tables has been updated to be consistent with the namelist files (based on Donohoue et al.m 2005).  
+
+This issue was first identified on the CMAS User forum by Shengpo (https://forum.cmascenter.org/t/error-of-the-molecular-weight-for-hgiigas/4673).  
+
+**Significance and Impact**: Documentation updates only. No changes to model results.  
+
+**References**:  
+Deanna L. Donohoue, Dieter Bauer, and Anthony J. Hynes. The Journal of Physical Chemistry A 2005 109 (34), 7732-7741. DOI: 10.1021/jp051354l  
+**Internal PRs:** [PR#1081](https://github.com/USEPA/CMAQ_Dev/pull/1081)  
+
+
 ### Carbon Bond Chemical Mechanism Version 6 Release 5  (CB6r5)
 
 [Golam Sarwar](mailto:sarwar.golam@epa.gov), U.S. Environmental Protection Agency  
@@ -32,7 +48,7 @@ Figure 1: Impact of CB6r5 on monthly mean ozone
 
 Figure 2: Impact of CB6r5 on monthly mean Model Bias at AQS and CASTNET sites
 
-References:
+**References**:
 1. Yarwood, G.; Shi, Y.; Beardsley, R., 2020. Impact of CB6r5 mechanism changes on air pollutant modeling in Texas. Final Report for the Texas Commission on Environmental Quality, Work Order No. 582-20-11221-014.
 2. Amedro, D., Berasategui, M., Bunkan, A. J. C., Pozzer, A., Lelieveld, J., and Crowley, J. N.: Kinetics of the OH + NO2 reaction: effect of water vapour and new parameterization for global modelling, Atmos. Chem. Phys., 20, 3091–3105, https://doi.org/10.5194/acp-20-3091-2020, 2020.
 
