@@ -1,3 +1,13 @@
+### BDSNP Dry Hours Calculation
+[Jeff Willison](mailto:willison.jeff@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug fix  
+**Release Version/Date**: CMAQv5.5  
+**Description**: A bug in the pulsing subroutine of BDSNP was allowing for 24 additional time steps to be added to the dry hours total per day. On coarse grids with large time steps this bug was especially noticeable. For example, a 15 minute time step would would allow for accumulation of 30 dry hours per day.  
+
+**Significance and Impact**: The effect of the bug fix on soil NO is small, with a resultant decrease of 0.3% in total 2018 soil NO emissions over the Northern Hemisphere at 108 km grid spacing.  
+
+**Internal PRs**: [PR #1100](https://github.com/USEPA/CMAQ_Dev/pull/1100)
+
 ### Improved NaN traps for EPIC and MEGAN input files
 [Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug fix  
