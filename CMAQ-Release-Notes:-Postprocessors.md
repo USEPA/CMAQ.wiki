@@ -29,7 +29,7 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 **References**: N/A  
 **Internal PRs**: [PR#1091](https://github.com/USEPA/CMAQ_Dev/pull/1091) 
 
-### Corrected Species Definition Deposition Files for PNA, NO3, and Organic Nitrates.
+### Corrected Deposition Species Definition (SpecDef_Dep) files for missing nitrogen species
 [Jesse Bash](mailto:Bash.Jesse@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
