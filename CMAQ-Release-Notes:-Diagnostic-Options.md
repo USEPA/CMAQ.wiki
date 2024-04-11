@@ -8,7 +8,7 @@
 **Internal PRs**: [PR#1104](https://github.com/USEPA/CMAQ_Dev/pull/1104)
 
 
-## Fixes bug in ELMO definition of PM1, PM25, and PM25to10 for NA, K, CA, MG, MN, and FE
+## Restore inclusion of PM1, PM25, and PM25to10 for NA, K, CA, and MG in ELMO
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
