@@ -1,18 +1,24 @@
+### Improved NaN traps for EPIC and MEGAN input files
+[Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Bug fix  
+**Release Version/Date**: CMAQv5.5   
+**Description**: CCTM crashes when debug flags are turned on if NaNs are present in EPIC input files and the current NaN traps do no work when running CCTM with debug compilation flags. The FORTRAN 2003 IEEE arithmetic function ieee_is_nan was implemented to correctly trap NaN in these inputs when running in debug mode. It is unclear why EPIC output contains sporadic NaNs, these are not visible Verdi or R and may have to do with a periodic error in specifying BADVAL3.
+
+**Significance and Impact**: Allows the user to run CCTM with bidirectional NH3 exchange with debug flags when EPIC data contains NaNs. Model runtime and results are unchanged. The FORTRAN 2003 IEEE arithmetic intrinsic functions are included in Intel 16+, PGI 16+ and GCC 5+ compiler versions.
+
+**Internal PRs**: [PR #1036](https://github.com/USEPA/CMAQ_Dev/pull/1036)
+
 ### BDSNP nitrogen deposition reservoir bug fix
 [Jeff Willison](mailto:willison.jeff@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug fix
 
-**Release Version/Date**: CMAQv5.4+  
+**Release Version/Date**: CMAQv5.5  
 
 **Description**: 
 The soil nitrogen deposition reservoir (NDEPRES) was incorrectly calculated using online N deposition rates when the BDSNP soil NO option was enabled. This feature is not mature and contributes to unreasonably large NDEPRES values as the simulation progresses. This bug fix allows the MEGAN BDSNP module to use climatological N deposition rates from input files. The input files can be created using the MEGAN preprocessor along with the other necessary inputs for MEGAN and BDSNP.
 
 
 **Internal PRs**: [PR #956](https://github.com/USEPA/CMAQ_Dev/pull/956)
-
-
-
-
 
 ### New Biogenic Emissions Option, The Model of Emissions of Gases and Aerosols from Nature (MEGAN)
 [Jeff Willison](mailto:willison.jeff@epa.gov), U.S. Environmental Protection Agency  
