@@ -1,10 +1,30 @@
+### Updated mechanism CRACMM2
+[Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
+**Type of update**: Science Update  
+**Release Version/Date**: CMAQv5.5  
+
+**Description**: 
+CRACMM2 includes several updates to CRACMM1. Many updates are intended to improve the representation of secondary formaldehyde in CRACMM. These include the incorporation of the AMORE isoprene condensation into the primary CRACMM mechanism, updates to HCHO yields from monoterpenes, and the addition of styrene as a new explicit species. Some other opportunistic updates (mostly unrelated to formaldehyde) are changes to monoterpene nitrates that affect SOA formation and NOx recycling, the inclusion of emitted methane (ECH4), heterogeneous uptake of HO2 and NO3 radicals, and changes in how emissions of certain aromatic species are mapped to CRACMM species.  
+
+The following fixes have also been implemented for CRACMM1:
+* Fix emission mapping of CO when using MEGAN biogenic emissions. In CMAQv5.4 CO emissions were mapped to species SLOWROC for CRACMM1. Note: other CMAQ mechanisms were not affected by this CO mapping issue.  
+* Add mapping of semivolatile ROC species included in MEGAN biogenic emissions to CRACMM1 DESID file. In CMAQv5.4 emissions of these species would not be added because there was not an existing rule in the DESID file to map them to a model species.  
+
+**Significance and Impact**:  
+Formaldehyde is a HAP and is a major element of health risks from air toxics; however, it is biased low in CRACMM2 by about a factor of two. Formaldehyde performance should be improved to provide a more accurate estimate of risk from ambient exposure. Formaldehyde can also be sensed remotely from satellites and is often used (as a proxy for VOC abundance) along with satellite-based estimates of NO2 to diagnose ozone production regimes. Improvements to HCHO in CRACMM may allow for more meaningful comparisons between observed and modeled chemical regime.  
+
+**References**: 
+**Internal PRs**: [PR#1095](https://github.com/USEPA/CMAQ_Dev/pull/1095)  
+
+
+
 ### CRACMM DESID Input File Updates 
 [Karl Seltzer](mailto:seltzer.karl@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Input File Update  
-**Release Version/Date**: CMAQv5.4+ / May 18, 2023   
+**Release Version/Date**: CMAQv5.5  
 **Description**: Added ROC*ALK series of "Emission Surrogates" to ensure emission input files with and without the "ALK" identifier are processed/emitted.  
 **Significance and Impact**: Impacts results, SOA in particular, if emissions are not properly propagated.  
-**References**: N/A
+**References**: N/A  
 **Internal PRs:** [PR#970](https://github.com/USEPA/CMAQ_Dev/pull/970) 
 
 ### The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) Version 1.0
