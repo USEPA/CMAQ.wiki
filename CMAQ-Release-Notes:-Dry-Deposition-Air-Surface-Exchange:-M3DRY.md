@@ -1,3 +1,23 @@
+### Revised dry dep flux for NH3
+[Jon Pleim](mailto:pleim.jon@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Science Update  
+**Release Version/Date**: CMAQv5.5    
+**Description**:  
+Changed the calculation of NH3 dry dep flux and NH3 emission flux
+Now the NH3 dry dep flux is calculated in ABFLUX by settin the ground and stomatal NH3 concentrations to zero. Emission flux is then the Net Flux - Dry Dep flux.  
+
+Also, changed the ground resistance calculation in ABFLUX for non-vegetated fraction to include effects of snow.
+ 
+**Significance and Impact**:
+First part only changes NH3 and NH3_Emis output in CCTM_DRYDEP flies.
+Second part changes NH3 deposition to non-vegetated snow cover.
+Gives more accurate NH3 dry dep flux estimate.
+
+**References**: N/A  
+**Internal PRs**: [PR#1073](https://github.com/USEPA/CMAQ_Dev/pull/1073) 
+
+
+
 ### New Aerosol Deposition Model (aero_depv)  
 [Jon Pleim](mailto:pleim.jon@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update  
