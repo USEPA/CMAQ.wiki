@@ -5,7 +5,7 @@
 * [What do I need to do to update from v5.4 to v5.5?](#update_v54_v55)
   * [What differences should I expect in the required model input files?](#diff_v54_v55_input_files)
   * [What differences should I expect in my model output files?](#diff_v54_v55_ouput_files)
-* [What differences should I expect in my model results with v5.5 compared to v5.4?](#diff_v533_v54_model_results)
+* [What differences should I expect in my model results with v5.5 compared to v5.4?](#diff_v54_v55_model_results)
 * [Additional FAQ](#additional_faq)
 * [Technical support for CMAQ](#tech_support)
 
