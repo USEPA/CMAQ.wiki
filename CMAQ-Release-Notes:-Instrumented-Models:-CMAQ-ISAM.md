@@ -1,5 +1,5 @@
 ##  Correct ISAM for aerosol sedimentation
-[William T. Hutzell](mailto:hutzell.bill@epa.gov], U.S. Environmental Protection Agency      
+[William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency      
 **Type of update**: Science Update    
 **Release Version/Date**: CMAQv5.5  
 
