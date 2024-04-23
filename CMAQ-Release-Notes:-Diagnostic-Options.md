@@ -9,9 +9,9 @@
         Could not extract MET_CRO_3D       file
      Abort(0) on node 0 (rank 0 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 0) - process 0
 
-The error occurs because SDATE and STIME are uninitialized in the sciproc.F and later used to interpolated the model grid's jacobian. Uninitialized SDATE and STIME may have values outside the period covered by the METCRO3D file so the time interpolation fails. The code fix moves setting SDATE and STIME above .NOT. COLUMN IF block in sciproc.F.  
+The error occurs because SDATE and STIME are uninitialized in sciproc.F and later used to interpolate the model grid's Jacobian. Uninitialized SDATE and STIME may have values outside the period covered by the METCRO3D file so the time interpolation fails. The code fix moves setting SDATE and STIME above the IF ( .NOT. COLUMN_MODEL ) block in sciproc.F.  
 
-**Significance and Impact**: Allows running CCTM for a column domain without unpredictable crashes. Using a column model can speed-up developing code or debugging species name-lists and emissions control files.  
+**Significance and Impact**: Allows running CCTM for a column domain without unpredictable crashes. Using a column model can speed up developing code or debugging species name-lists and emissions control files.  
 
 **References**: N/A  
 **Internal PRs**: [PR#1072](https://github.com/USEPA/CMAQ_Dev/pull/1072)  
