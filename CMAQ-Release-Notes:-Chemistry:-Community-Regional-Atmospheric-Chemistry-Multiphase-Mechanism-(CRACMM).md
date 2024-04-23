@@ -13,7 +13,8 @@ The following fixes have also been implemented for CRACMM1:
 **Significance and Impact**:  
 Formaldehyde is a HAP and is a major element of health risks from air toxics; however, it is biased low in CRACMM2 by about a factor of two. Formaldehyde performance should be improved to provide a more accurate estimate of risk from ambient exposure. Formaldehyde can also be sensed remotely from satellites and is often used (as a proxy for VOC abundance) along with satellite-based estimates of NO2 to diagnose ozone production regimes. Improvements to HCHO in CRACMM may allow for more meaningful comparisons between observed and modeled chemical regime.  
 
-**References**: 
+**References**: Skipper et al. 2024 in prep
+
 **Internal PRs**: [PR#1095](https://github.com/USEPA/CMAQ_Dev/pull/1095)  
 
 
