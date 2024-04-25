@@ -15,7 +15,7 @@ Formaldehyde is a HAP and is a major element of health risks from air toxics; ho
 
 ### Bug fixes for CRACMM1 biogenic emissions using MEGAN
 [Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
-**Type of update**: Bug Fix
+**Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
 
 **Description**: 
