@@ -26,7 +26,7 @@ The error occurs because SDATE and STIME are uninitialized in sciproc.F and late
 **Internal PRs**: [PR#1104](https://github.com/USEPA/CMAQ_Dev/pull/1104)
 
 
-## Restore inclusion of PM1, PM25, and PM25to10 for NA, K, CA, and MG in ELMO
+## Restore inclusion of NA, K, CA, and MG in PM1, PM25, and PM25to10 in ELMO
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
