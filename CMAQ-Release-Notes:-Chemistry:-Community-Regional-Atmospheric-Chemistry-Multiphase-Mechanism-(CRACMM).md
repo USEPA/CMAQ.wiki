@@ -13,13 +13,13 @@ Formaldehyde is a HAP and is a major element of health risks from air toxics; ho
 
 **Internal PRs**: [PR#1095](https://github.com/USEPA/CMAQ_Dev/pull/1095)  
 
-### Bug fixes for CRACMM1
+### Bug fixes for CRACMM1 biogenic emissions using MEGAN
 [Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
 **Type of update**: Bug Fix
 **Release Version/Date**: CMAQv5.5  
 
 **Description**: 
-The following fixes have also been implemented for CRACMM1:
+The following fixes have also been implemented for CRACMM1 biogenic emissions using MEGAN:
 * Fix emission mapping of CO when using MEGAN biogenic emissions. In CMAQv5.4 CO emissions were mapped to species SLOWROC for CRACMM1. Note: other CMAQ mechanisms were not affected by this CO mapping issue.
 * Add mapping of semivolatile ROC species included in MEGAN biogenic emissions to CRACMM1 DESID file. In CMAQv5.4 emissions of these species would not be added because there was not an existing rule in the DESID file to map them to a model species.
 
