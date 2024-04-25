@@ -33,19 +33,19 @@ The error occurs because SDATE and STIME are uninitialized in sciproc.F and late
 **Description**: The summations within ELMO for nonexplicit coarse-mode cations (NA, K, CA, and MG) into output aerosol variables with hard size cutoffs (PM1, PM25, and PM25to10) are incomplete.  This issue was identified on the CMAS User Forum [https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615](https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615)  
 **Significance and Impact**: This change is important for a complete representation of PM25 cations. Significant impacts on PM25_NA (~33%), PM25_CA (~16%), PM25_MG (~27%), and PM25_K (9%) in tests on the southeast US benchmark domain.  
 
-**Sodium**
+**PM2.5 Sodium**
 ![Fig_PM25_NA_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/b9b90222-11ee-4830-9cf9-d1462c9dddce)
 
-**Calcium**
+**PM2.5 Calcium**
 ![Fig_PM25_CA_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/4d36428b-c422-4369-bec7-1d75472aa6b2)
 
-**Magnesium**
+**PM2.5 Magnesium**
 ![Fig_PM25_MG_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/ec75e1d8-fecc-4098-ba3b-e9b2810cc182)
 
-**Potassium**
+**PM2.5 Potassium**
 ![Fig_PM25_K_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/faee2e58-8d21-4cd7-a6a4-c03b0870284b)
 
-**Sodium**
+**PM2.5-10 Sodium**
 ![Fig_PM25TO10_NA_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/74a4acd1-54ce-4462-898e-1aa420bfb5bd)
 **References**: N/A  
 **Internal PRs**: [PR#1078](https://github.com/USEPA/CMAQ_Dev/pull/1078)
