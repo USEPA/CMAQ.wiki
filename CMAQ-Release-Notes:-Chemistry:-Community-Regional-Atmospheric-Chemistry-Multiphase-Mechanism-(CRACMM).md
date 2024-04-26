@@ -7,7 +7,7 @@
 CRACMM2 includes several updates to CRACMM1. Many updates are intended to improve the representation of secondary formaldehyde in CRACMM. These include the incorporation of the AMORE isoprene condensation into the primary CRACMM mechanism, updates to HCHO yields from monoterpenes, and the addition of styrene as a new explicit species. Some other opportunistic updates (mostly unrelated to formaldehyde) are changes to monoterpene nitrates that affect SOA formation and NOx recycling, the inclusion of emitted methane (ECH4), heterogeneous uptake of HO2 and NO3 radicals, and changes in how emissions of certain aromatic species are mapped to CRACMM species.  
 
 **Significance and Impact**:  
-Formaldehyde is a HAP and is a major element of health risks from air toxics; however, it is biased low in CRACMM2 by about a factor of two. Formaldehyde performance should be improved to provide a more accurate estimate of risk from ambient exposure. Formaldehyde can also be sensed remotely from satellites and is often used (as a proxy for VOC abundance) along with satellite-based estimates of NO2 to diagnose ozone production regimes. Improvements to HCHO in CRACMM may allow for more meaningful comparisons between observed and modeled chemical regime.  
+Formaldehyde is a HAP and is a major element of health risks from air toxics; however, it is biased low in CRACMM2 by about a factor of two. Formaldehyde performance should be improved to provide a more accurate estimate of risk from ambient exposure. Formaldehyde can also be sensed remotely from satellites and is often used (as a proxy for VOC abundance) along with satellite-based estimates of NO2 to diagnose ozone production regimes. Improvements to HCHO in CRACMM may allow for more meaningful comparisons between observed and modeled chemical regime. The updates in CRACMM2 also tend to increase ozone and decrease organic aerosol, particularly in the summer and particularly in the southeastern US.  
 
 **References**: Skipper et al. 2024 in prep
 
@@ -30,6 +30,20 @@ These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chem
 
 **Internal PRs**: [PR#1095](https://github.com/USEPA/CMAQ_Dev/pull/1095)  
 
+### Bug fixes for CRACMM1 IEPOX uptake rate
+[Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQv5.5  
+
+**Description**: 
+A typo in the rate of sulfate catalyzed IEPOX where the nucleophile was HSO4 has been corrected. The incorrect rate resulted in excessive uptake of IEPOX through this pathway. This fix is also incorporated into CRACMM2.
+
+**Significance and Impact**:  
+These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chemical mechanisms. The impact of this fix is to increase sulfate (as less sulfate is taken up as organosulfate) and to decrease organic aerosol.
+
+**References**: N/A
+
+**Internal PRs**: [PR#976](https://github.com/USEPA/CMAQ_Dev/pull/976)  
 
 ### CRACMM DESID Input File Updates 
 [Karl Seltzer](mailto:seltzer.karl@epa.gov), U.S. Environmental Protection Agency  
