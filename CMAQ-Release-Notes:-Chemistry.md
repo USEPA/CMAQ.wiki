@@ -7,6 +7,7 @@ This page contains links to Wiki pages describing current and past changes to th
    * [Carbon Bond 6 Mechanism (CB6) with Hazardous Air Pollutants](./CMAQ-Release-Notes:-Chemistry:-Carbon-Bond-6-Mechanism-(CB6)-with-Hazardous-Air-Pollutants)
    * [State Air Pollution Research Center (SAPRC)](./CMAQ-Release-Notes:-Chemistry:-State-Air-Pollution-Research-Center-(SAPRC))
    * [Regional Atmospheric Chemistry Mechanism (RACM)](./CMAQ-Release-Notes:-Chemistry:-Regional-Atmospheric-Chemistry-Mechanism-(RACM))
+### [Photolysis](./CMAQ-Release-Notes:-Chemistry:-Photolysis)
 ### [Aerosol Dynamics](./CMAQ-Release-Notes:-Chemistry:-Aerosol-Dynamics)
 ### [Aqueous Chemistry Scavenging and Wet Deposition](./CMAQ-Release-Notes:-Chemistry:-Aqueous-Chemistry-Scavenging-and-Wet-Deposition)
 ### [Gas Phase Chemistry Solvers](./CMAQ-Release-Notes:-Chemistry:-Gas-Phase-Chem-Solvers)
