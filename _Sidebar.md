@@ -19,4 +19,5 @@
    * [PYTOOLS](./CMAQ-Release-Notes:-PYTOOLS)
    * [Postprocessors](./CMAQ-Release-Notes:-Postprocessors)
    * [Utilities](./CMAQ-Release-Notes:-Utilities)
+   * [Stratospheric-Tropospheric Exchange (STE)](./CMAQ-Release-Notes:-Stratospheric‐Tropospheric-Exchange-(STE))
 
