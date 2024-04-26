@@ -1,8 +1,8 @@
-## [DMSCHLO](https://github.com/USEPA/CMAQ/tree/research/PYTOOLS/dmschlo)
-[Barron Henderson](mailto:henderson.barron@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: New Pre-Processing Tool  
-**Release Version/Date**: CMAQv5.4  
-**Description**: Depending on the chemical mechanism selected, the traditional "Ocean" file maybe required to contain temporal "DMS" and chlorophyll-a (CHLO) concentrations for dimethyl sulfide (DMS) and halogen chemistry, respectively. To create these fields for input, a new Python tool called "DMSCHLO" is released to augment standard CMAQ "Ocean" files with this data.  
-**Significance and Impact**: No impact on core model results. The significance of this tool is to provide an easy to use tool in which to augment the standard "Ocean" file for use with CCTM.   
+## Potential Vorticity Scaling of Ozone (PVO3) a Runtime Option
+[Bill Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Infrastructure Update 
+**Release Version/Date**: CMAQv5.5  
+**Description**: The update changes the build option for scaling ozone with potential vorticity in the upper troposphere to represent Stratosphere-Troposphere exchange (STE) to a runtime option. The change seeks to simplify building and running CCTM with the same chemical mechanism over different domains where using the process depends on the meteorological inputs or domain's size and location. Also, changes may ease reading model code by reducing the number of embedded CPP directives.  
+**Significance and Impact**: Update makes easier application of the same CCTM executable over difference models where ozone scaling by potential vorticity is not always wanted.  
 **References**: N/A  
-**Internal PRs**: [PR#903](https://github.com/USEPA/CMAQ_Dev/pull/903) 
+**Internal PRs**: [PR#1089](https://github.com/USEPA/CMAQ_Dev/pull/1089) 
