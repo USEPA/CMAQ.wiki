@@ -13,6 +13,7 @@ This page contains links to Wiki pages describing current and past changes to th
    * [PYTOOLS](./CMAQ-Release-Notes:-PYTOOLS)
    * [Post-processors](./CMAQ-Release-Notes:-Postprocessors)
    * [Utilities](./CMAQ-Release-Notes:-Utilities)
+   * [Stratospheric-Tropospheric Exchange (STE)](./CMAQ-Release-Notes:-Stratospheric‐Tropospheric-Exchange-(STE))
 
 
 For a high level summary and comparison to previous versions please see the [CMAQv5.4 Series FAQ](https://github.com/USEPA/CMAQ/wiki/CMAQv5.4-Series-FAQ).
