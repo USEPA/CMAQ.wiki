@@ -1,7 +1,7 @@
 # Frequently Asked Questions for Upgrading to the Latest CMAQ Version
 
 ## Table of Contents:
-* [Do I need to update from v5.4 to v5.4?](#why_update_v54_v55)
+* [Do I need to update from v5.4 to v5.5?](#why_update_v54_v55)
 * [What do I need to do to update from v5.4 to v5.5?](#update_v54_v55)
   * [What differences should I expect in the required model input files?](#diff_v54_v55_input_files)
   * [What differences should I expect in my model output files?](#diff_v54_v55_ouput_files)
