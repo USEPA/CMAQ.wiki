@@ -1,4 +1,4 @@
-## [DMSCHLO](https://github.com/USEPA/CMAQ/tree/research/PYTOOLS/dmschlo)
+## [DMSCHLO](https://github.com/USEPA/CMAQ/blob/main/PYTOOLS/dmschlo/README.md)
 [Barron Henderson](mailto:henderson.barron@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: New Pre-Processing Tool  
 **Release Version/Date**: CMAQv5.4  
