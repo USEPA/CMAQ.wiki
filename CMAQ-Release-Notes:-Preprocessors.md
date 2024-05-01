@@ -1,5 +1,21 @@
 ## [MCIP](https://github.com/USEPA/CMAQ/tree/main/PREP/mcip)
- The MCIP release notes can be found under the [DOCS/MCIP](https://github.com/USEPA/CMAQ/tree/main/PREP/mcip/docs) folder. 
+### Updated MCIP Metadata for WRF Physics Beyond WRFv4.1
+[Tanya Spero](mailto:spero.tanya@epa.gov), U.S. Environmental Protection Agency   
+ 
+**Type of update**: Metadata Update   
+
+**Release Version/Date**: CMAQv5.5
+
+**Description**: The global header information (i.e., metadata) in the MCIP output files lists the high-level WRF physics options that were used in the simulation processed by MCIP. The text interpretation of the WRF token values (collected from the WRF metadata in its output header) is based on a translation in MCIP that is performed in the subroutine wrfemopts.f90. That subroutine had not been updated since WRFv4.1 was released, and additional WRF physics options have been implemented between then and the release of WRFv4.5.2. This set of changes to MCIP updates the cross-reference listing to provide accurate metadata for newer WRF physics options.
+
+**Significance and Impact**: This change to MCIP does not affect the numerical calculations. However, it improves the accuracy of the metadata in the MCIP header when newer WRF physics options (implemented after WRFv4.1) are exercised and subsequently processed through MCIP.
+
+**References**: [WRF Users Guide for WRFv4.5](https://www2.mmm.ucar.edu/wrf/users/wrf_users_guide/build/html/physics.html)
+
+**Internal PRs**: [PR#1098](https://github.com/USEPA/CMAQ_Dev/pull/1098)   
+
+### Additional MCIP release notes can be found under the [DOCS/MCIP](https://github.com/USEPA/CMAQ/tree/main/PREP/mcip/docs) folder. 
+
 ## [ICON](https://github.com/USEPA/CMAQ/tree/main/PREP/icon)
  No changes were made to ICON in CMAQv5.4.
 ## [BCON](https://github.com/USEPA/CMAQ/tree/main/PREP/bcon)
