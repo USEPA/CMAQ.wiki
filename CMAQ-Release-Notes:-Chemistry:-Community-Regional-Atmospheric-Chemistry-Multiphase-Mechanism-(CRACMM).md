@@ -31,7 +31,7 @@ These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chem
 **Internal PRs**: [PR#1095](https://github.com/USEPA/CMAQ_Dev/pull/1095)  
 
 ### Bug fixes for CRACMM1 IEPOX uptake rate
-[Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
+[Kathleen Fahey](mailto:fahey.kathleen@epa.gov) and [Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
 
@@ -49,8 +49,8 @@ These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chem
 [Karl Seltzer](mailto:seltzer.karl@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Input File Update  
 **Release Version/Date**: CMAQv5.5  
-**Description**: Added ROC*ALK series of "Emission Surrogates" to ensure emission input files with and without the "ALK" identifier are processed/emitted.  
-**Significance and Impact**: Impacts results (SOA and PM2.5 predictions) if emissions were prepared using ROC*ALK species names. This fix is needed to propagate ROC*ALK emissions to the proper model species. Users should check at least one processor log to ensure emissions were properly mapped. Depending on the emission preparation method, ROC*ALK may or may not be populated. ROC*ALK are populated if emissions were prepared with gspro* files created by [S2S-Tool](https://github.com/USEPA/S2S-Tool).  
+**Description**: Added ROC-ALK series of "Emission Surrogates" to ensure emission input files with and without the "ALK" identifier are processed/emitted.  
+**Significance and Impact**: Impacts results (SOA and PM2.5 predictions) if emissions were prepared using ROC-ALK species names. This fix is needed to propagate ROC-ALK emissions to the proper model species. Users should check at least one processor log to ensure emissions were properly mapped. Depending on the emission preparation method, ROC-ALK may or may not be populated. Newer versions of emissions prepared with gspro files created by [S2S-Tool](https://github.com/USEPA/S2S-Tool) are more likely to use consistent names.  
 **References**: N/A  
 **Internal PRs:** [PR#970](https://github.com/USEPA/CMAQ_Dev/pull/970) 
 
