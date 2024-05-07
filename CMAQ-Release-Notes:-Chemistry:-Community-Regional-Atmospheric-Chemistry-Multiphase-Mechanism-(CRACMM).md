@@ -50,7 +50,7 @@ These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chem
 **Type of update**: Input File Update  
 **Release Version/Date**: CMAQv5.5  
 **Description**: Added ROC*ALK series of "Emission Surrogates" to ensure emission input files with and without the "ALK" identifier are processed/emitted.  
-**Significance and Impact**: Impacts results, SOA in particular, if emissions are not properly propagated.  
+**Significance and Impact**: Impacts results (SOA and PM2.5 predictions) if emissions were prepared using ROC*ALK species names. This fix is needed to propagate ROC*ALK emissions to the proper model species. Users should check at least one processor log to ensure emissions were properly mapped. Depending on the emission preparation method, ROC*ALK may or may not be populated. ROC*ALK are populated if emissions were prepared with gspro* files created by [S2S-Tool](https://github.com/USEPA/S2S-Tool).  
 **References**: N/A  
 **Internal PRs:** [PR#970](https://github.com/USEPA/CMAQ_Dev/pull/970) 
 
