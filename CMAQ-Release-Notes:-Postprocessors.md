@@ -48,6 +48,26 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 **Internal PRs**: [PR#966](https://github.com/USEPA/CMAQ_Dev/pull/966) 
 
 ## [hr2day](https://github.com/USEPA/CMAQ/tree/main/POST/hr2day)
+### Updating tz.csv to Natural Earth  
+**Primary Contact**: [Barron Henderson](mailto:henderson.barron@epa.gov), U.S. Environmental Protection Agency  
+**Type of update**: Change in input file  
+**Release Version/Date**: CMAQv5.5  
+
+**Description**: The tz.csv file is used to assign a time zone offset to each CMAQ grid cell.  This is then used by hr2day to calculate daily metrics in Local Standard Time (LST).  The previous tz.csv seems to have unrealistic boundaries and what must be typos in other places. In addition, the tz.csv file has origins that are lost to history. We do not know on what database it was founded on or how it was converted.
+
+The previous tz.csv file was compared to two other time zone databases: tz_world.geojson [1] and Natural Earth [2]. The other databases were found to be more consistent in terms of the time zone boundaries. In addition, there were several locations of in the western US in the previous tz.csv file with an offset of -5 UTC in otherwise Mountain time zones, which were likely typos.  
+
+A new tz.csv file was created from the Natural Earth 10m time zone shapefile (v4.1.0)[2]. The new tz.csv file is 2.5 MB, compared to the 4 MB original. The new file is smaller because it does not attempt to hug coastal boundaries, but instead allows for time zones that extend into the water to do so.  
+
+**Significance and Impact**: This will not affect model concentrations, but it will impact h2day calculations because small areas have updated time zones. This tends to matter most along the edges of time zones.  The original, new, and difference in "TZ hours behind UTC" are shown below.  
+
+<img width="523" alt="image" src="https://github.com/USEPA/CMAQ_Dev/assets/1191149/0143d1cf-aaa4-476b-ae9b-9551b743185a">
+
+**References**:  
+[1] http://efele.net/maps/tz/world/  
+[2] https://www.naturalearthdata.com/downloads/10m-cultural-vectors/timezones/  
+**Internal PRs**: [PR#1017](https://github.com/USEPA/CMAQ_Dev/pull/1017) 
+
 ### Clarification of W126 Daily Index Computation and Minor Code Corrections
 [Christian Hogrefe](mailto:hogrefe.christian@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: documentation, minor bug fix  
@@ -56,6 +76,7 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 **Significance and Impact**: No impact on results for the cases tested.  
 **References**: N/A  
 **Internal PRs**: [PR#859](https://github.com/USEPA/CMAQ_Dev/pull/859) 
+
 ## [sitecmp](https://github.com/USEPA/CMAQ/tree/main/POST/sitecmp)
  No changes were made to this tool in CMAQv5.4.
 
