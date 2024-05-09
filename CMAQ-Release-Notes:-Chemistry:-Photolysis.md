@@ -1,3 +1,14 @@
+### Remove compiler error using table option of phot module 
+[William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency    
+**Type of update**: Bug Fix  
+**Release Version/Date**: 5.5  
+
+**Description**: The pull request removes the compiler errors encountered when building CMAQ or WRF-CMAQ with the table option for calculating photolysis frequencies. The compiler error occurs because Megan biogenic emissions uses a FORTRAN module, `PHOT_MET_DATA`, only available in the inline option for phot.  The code replaces the `PHOT_MET_DATA` with `PHOT_MOD` . Both table and inline option have a PHOT_MOD FORTRAN module. The code fix made minor changes to both versions of PHOT_MOD.F so Megan has access to the needed data.
+
+**Significance and Impact**: The pull request restores a supported option for building CCTM in the CMAQ version 5.5.
+
+**Internal PRs**: [PR#1054](https://github.com/USEPA/CMAQ_Dev/pull/1054)  
+
 ### Calculating of Photolysis Frequencies: New Method for Aerosol Optical Properties  
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency    
 **Type of update**: Science Update, Documentation, New Feature  
