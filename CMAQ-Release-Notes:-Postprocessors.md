@@ -1,9 +1,3 @@
-## Removal of appendwrf, bldoverlay and blockextract  
-**Type of update**: Model Clean-up  
-**Release Version/Date**: CMAQv5.4    
-**Description**: 
-The POST tools appendwrf, bldoverlay, and blockextract are no longer maintained and have been removed from the CMAQ code repository beginning with version 5.4. These tools can still be accessed through previous CMAQ versions.
-
 ## [calc_tmetric](https://github.com/USEPA/CMAQ/tree/main/POST/calc_tmetric) 
  No changes were made to this tool in CMAQv5.4.
 
@@ -64,13 +58,20 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 **Internal PRs**: [PR#859](https://github.com/USEPA/CMAQ_Dev/pull/859) 
 ## [sitecmp](https://github.com/USEPA/CMAQ/tree/main/POST/sitecmp)
  No changes were made to this tool in CMAQv5.4.
+
 ## [sitecmp_dailyo3](https://github.com/USEPA/CMAQ/tree/main/POST/sitecmp_dailyo3)
-### Increase of station ID character limit
+### Increase of station ID character limit  
 [Christian Hogrefe](mailto:hogrefe.christian@epa.gov), U.S. Environmental Protection Agency  
-**Type of update**: expand code functionality  
-**Release Version/Date**: CMAQv5.5 
+**Type of update**: expand code functionality    
+**Release Version/Date**: CMAQv5.5  
 **Description**: The previous version of sitecmp_dailyo3 code imposed a maximum station ID character limit of 9. While sufficient for all observational networks previously processed through sitecmp_dailyo3, this constraint caused problems when processing emerging networks with hourly data which had station IDs exceeding that limit. The increase of the maximum station ID length to 20 remedies this problem and makes the limit consistent with the one being used in sitecmp.    
 **Significance and Impact**:
 There is no impact on results for stations with IDs not exceeding 9 characters. When the previous code encountered a station ID with more than 9 characters, each such site was processed and written out 24 times per day (rather than just once), and the observed daily metrics were missing for each of these 24 output records per day. The modeled daily metrics were correct and repeated for each of the 24 output records written for each day. Due to this 24-fold repetition of matched records for each day in such cases, the output files created with the previous code were substantially larger than they should have been, and they also contained no valid observed metrics at such stations. The updated code corrects this behavior.  
 **References**: N/A  
-**Internal PRs**: [PR#967](https://github.com/USEPA/CMAQ_Dev/pull/987)
+**Internal PRs**: [PR#967](https://github.com/USEPA/CMAQ_Dev/pull/987)  
+
+## Removal of appendwrf, bldoverlay and blockextract  
+**Type of update**: Model Clean-up  
+**Release Version/Date**: CMAQv5.4    
+**Description**: 
+The POST tools appendwrf, bldoverlay, and blockextract are no longer maintained and have been removed from the CMAQ code repository beginning with version 5.4. These tools can still be accessed through previous CMAQ versions.
