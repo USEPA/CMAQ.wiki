@@ -41,7 +41,7 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 ### CRACMM SpecDef Deposition Updates for HNO4 and CLNO2
 [Havala Pye](mailto:Pye.Havala@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
-**Release Version/Date**: CMAQv5.5 
+**Release Version/Date**: CMAQv5.5  
 **Description**: Removes any formulas that include "CLNO2", CRACMM does not have "CLNO2". Fixes any formulas that contain "PNA", which is named "HNO4" in CRACMM.   
 **Significance and Impact**: Enables automated post processing of deposition via combine. Does not affect model results.    
 **References**: N/A  
