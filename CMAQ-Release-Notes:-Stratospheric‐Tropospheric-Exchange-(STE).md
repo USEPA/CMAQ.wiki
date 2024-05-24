@@ -1,6 +1,6 @@
 ## Potential Vorticity Scaling of Ozone (PVO3) a Runtime Option
 
-[Bill Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
+[William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 
 **Type of update**: Infrastructure Update 
 
