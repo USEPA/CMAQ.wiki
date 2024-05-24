@@ -8,7 +8,7 @@
 **Example of a gridded mask file for state boundaries in the contiguous US.**
 <img width="75%" src=https://github.com/USEPA/CMAQ_Dev/assets/1191149/f2e03af7-a981-46fb-981e-d08115802b18>
 
-**Significance and Impact**: No impact on core model results. The significance of this tool is to provide a simple shapefile processor to use DESID masking feature. Spatial mask files can also be used for ISAM simulations or as part of post-processes model output. 
+**Significance and Impact**: No impact on core model results. The significance of this tool is to provide a simple shapefile processor to use the DESID masking feature. Spatial mask files can also be used for ISAM simulations or as part of post-processing model output. 
 
 **References**:  
 [DESID Tutorial](https://github.com/USEPA/CMAQ_Dev/blob/research/DOCS/Users_Guide/Tutorials/CMAQ_UG_tutorial_emissions.md)  
