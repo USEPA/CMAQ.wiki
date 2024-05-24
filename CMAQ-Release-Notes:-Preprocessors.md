@@ -1,5 +1,23 @@
 ## [MCIP](https://github.com/USEPA/CMAQ/tree/main/PREP/mcip)
 
+### Updates to Calculation of XORIG/YORIG for Lambert (MCIP, aqprep, and combine)
+[Tanya Spero](mailto:spero.tanya@epa.gov), U.S. Environmental Protection Agency    
+
+**Type of update**: Bug Fix  
+
+**Release Version/Date**: CMAQv5.5
+
+**Description**:  The calculations of XORIG and YORIG in MCIP, _aqprep_, and _combine_ had constraints that were introduced to facilitate matching the MM5 and WRF domains in Lambert conformal projection. Those constraints were only used if Lambert conformal projection was used with WRF **and** the user specified a reference latitude via the namelist. The algorithm that was used to align the XORIG and YORIG adjusted for real-number disagreements. The prior version of the algorithm constrained the XORIG and YORIG to increments of 500 meters. However, that algorithm did not work well for very small horizontal grid spacing (such as 0.444-km). The algorithm in MCIP and _aqprep_ was updated to constrain to increments of 5 meters, which creates "neater" XORIG and YORIG values across compilers.
+
+The original algorithm was removed from _combine_, and it was replaced with other logic that allowed for concurrent processing of WRF and CMAQ output. The expected use case in _combine_ for WRF and CMAQ is to include meteorological output from WRF when MCIP is not available, i.e., from the two-way WRF-CMAQ runs. Thus, the updates in _combine_ restrict the expected usage of that code for WRF and CMAQ to cases when those models have concentric domains with a symmetric perimeter removed from WRF to form the CMAQ domain. In addition, an error condition was introduced into _combine_ to stop the code if domains are pushed through with a grid spacing that is <400 meters because we have not tested the rigor of the algorithm at that scale. Realistically, it is not expected that the user community will try to send finer domains through _combine_, but the code now guards against it.
+
+**Significance and Impact**: The algorithm in MCIP and _aqprep_ that is used to align the XORIG and YORIG at factors of 500 meters is not appropriate for very small grid spacing (on the order of 1 km or less). The constraint is reduced to 5 meters in those codes. That constraint was not appropriate for _combine_, and the logic was changed. A different constraint was introduced into _combine_ to only allow WRF and CMAQ data to be processed together when the domains are concentric, such as from the two-way WRF-CMAQ model.  
+
+**References**: None.
+
+**Internal PRs**: [PR#1090](https://github.com/USEPA/CMAQ_Dev/pull/1090)  
+
+
 ### Removed Superfluous Open/Close Couplet to Read WRF Files in MCIP
 
 [Tanya Spero](mailto:spero.tanya@epa.gov), U.S. Environmental Protection Agency    
