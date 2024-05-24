@@ -1,5 +1,5 @@
 ## Remove Uninitialized Variable in Column Model
-[Bill Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
+[William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
 **Description**: When the GRID_NAME sets the model domain to a column model, _i.e., NCOLS and NROWS equal one_. The model unpredictably crashes with the below error message.
