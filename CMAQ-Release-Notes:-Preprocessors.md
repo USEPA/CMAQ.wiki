@@ -45,13 +45,13 @@
  
 **Release Version/Date**: CMAQv5.5
 
-**Description**: The species definition file mapping carbon bond-based mechanism species to CRACMM species located at PREP/bcon/map2mech/SpecDef_*.txt was updated to improve consistency across mechanisms and reduce unnecessary mapping. Mapping of tracers/species that do not contribute meaningfully to mass (TOLRO2, XYLRO2, AH3OP, IEPOXP) were removed. Mapping across monoterpene and isoprene systems was updated.
+**Description**: The species definition file mapping carbon bond-based mechanism species to CRACMM species located at PREP/bcon/map2mech/SpecDef_*.txt was updated to improve consistency across mechanisms and reduce unnecessary mapping. Mapping of tracers/species that do not contribute meaningfully to mass (TOLRO2, XYLRO2, AH3OP, IEPOXP) were removed. Mapping across monoterpene and isoprene systems was updated. These updates were implemented for CRACMM1 and were carried forward to CRACMM2 as part of CRACMM2 development.
 
 **Significance and Impact**: Improves consistency in how species map across mechanisms. Minor changes to model predictions are expected. This file is not recommended for mapping emissions between mechanisms as the representation of fresh emissions is more variable between mechanisms than the representation of processed emissions.
 
 **References**: N/A 
 
-**Internal PRs**: [PR#958](https://github.com/USEPA/CMAQ_Dev/pull/958)  
+**Internal PRs**: [PR#958](https://github.com/USEPA/CMAQ_Dev/pull/958); [PR#1133](https://github.com/USEPA/CMAQ_Dev/pull/1133)  
 
 ## [Create OMI](https://github.com/USEPA/CMAQ/tree/main/PREP/create_omi) 
 
