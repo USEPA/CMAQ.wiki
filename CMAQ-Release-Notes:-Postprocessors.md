@@ -5,7 +5,7 @@
 ## [combine](https://github.com/USEPA/CMAQ/tree/main/POST/combine)
 
 ### Improve Checks on Formulas Used by COMBINE
-[Bill Hutzell](mailto:Hutzell.Bill@epa.gov), U.S. Environmental Protection Agency  
+[William T. Hutzell](mailto:Hutzell.Bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
 **Description**: The update to COMBINE detects and reports syntax errors in a species definitions files listed below. Error messages list the syntax error so the user can more easily correct the definitions file. Note that COMBINE stops at the first detected error so correcting a species definitions file is an iterative process if the file contains several errors.   
