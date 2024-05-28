@@ -1,4 +1,4 @@
-##  Cleanup of unit conversions and wetdep output mapping  
+###  Cleanup of unit conversions and wetdep output mapping  
 [Ben Murphy](mailto:murphy.benjamin@epa.gov), U.S. Environmental Protection Agency      
 **Type of update**: Science Update    
 **Release Version/Date**: CMAQv5.5  
@@ -13,3 +13,20 @@ This code update simplifies the unit conversions in cldproc and the mapping of w
 **Significance and Impact**: This code update is designed to improve the transparency and flexibility of mapping, speciation, and instrumentation within the cloud chemistry/removal processor.  
 
 **Internal PRs**: [PR#651](https://github.com/USEPA/CMAQ_Dev/pull/651)  
+
+### Bug fix for AE2AQ surrogates and redistribution of aerosol species after cloud processing 
+[Kathleen Fahey](mailto:fahey.kathleen@epa.gov), U.S. Environmental Protection Agency    
+**Type of update**: Bug Fix  
+**Release Version/Date**: CMAQv5.5  
+
+**Description**: 
+This is a bug fix updating the treatment of aerosol-to-aqueous surrogates (AE2AQ) for those species in the aerosol namelists that had a mismatch in number of modes of a chosen surrogate and the CMAQ aerosol species, leading to incomplete or incorrect treatment for the affected aerosol species during cloud processing (e.g., if an aerosol species with an I and J mode was assigned to an AE2AQ surrogate with only a J-mode, Aitken scavenging was not calculated for that aerosol species). This update also corrects the redistribution of an aqueous surrogate to "CEND" aerosol species after cloud processing if (1) the surrogate has an I and J mode and (2) the I and J mode fractional compositions of the surrogate are different.
+
+**Significance and Impact**:  
+These updates correct the in-cloud treatment and post-cloud redistribution of inert aerosol species. PM2.5 impacts are minor. 
+
+![225371691-09844e1d-93b8-45da-b586-eae3de3e01bf](https://github.com/USEPA/CMAQ_Dev/assets/16884888/915fe6d5-b79f-4f1d-92eb-106c7b9ca61c)
+
+**References**: N/A
+
+**Internal PRs**: [PR#976](https://github.com/USEPA/CMAQ_Dev/pull/976)  
