@@ -21,7 +21,6 @@ Gives more accurate NH3 dry dep flux estimate.
 </tr>
 </table>
 
-
 **References**: N/A  
 **Internal PRs**: [PR#1073](https://github.com/USEPA/CMAQ_Dev/pull/1073) 
 
