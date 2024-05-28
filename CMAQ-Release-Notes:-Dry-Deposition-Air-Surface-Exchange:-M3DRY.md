@@ -4,13 +4,13 @@
 **Release Version/Date**: CMAQv5.5    
 **Description**:  
 Changed the calculation of NH3 dry dep flux and NH3 emission flux.
-Now the NH3 dry dep flux is calculated in ABFLUX by settin the ground and stomatal NH3 concentrations to zero. Emission flux is then the Net Flux - Dry Dep flux.  
+Now the NH3 dry dep flux is calculated in ABFLUX by setting the ground and stomatal NH3 concentrations to zero. Emission flux is then the Net Flux - Dry Dep flux.  
 
 Also, changed the ground resistance calculation in ABFLUX for non-vegetated fraction to include effects of snow.
  
 **Significance and Impact**:
 First part only changes NH3 and NH3_Emis output in CCTM_DRYDEP flies.
-Second part changes NH3 deposition to non-vegetated snow cover when running without ammonia bi-directional exchange (ABFLUX). This change causes a minor increase in PM and consequently decreases O3 through solar attenuation in the column (see figure below). 
+Second part changes NH3 deposition to non-vegetated snow cover when running without ammonia bi-directional exchange (ABFLUX). This change causes a minor increase in PM and decreases O3 (see figure below). 
 Gives more accurate NH3 dry dep flux estimate.
 
 
