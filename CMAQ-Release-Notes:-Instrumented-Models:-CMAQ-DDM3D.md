@@ -1,7 +1,7 @@
 ### CMAQ-HDDM-3D Second Order Sensitivity Fix  
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
-**Release Version/Date**: CMAQv5.5 / May 18, 2023  
+**Release Version/Date**: CMAQv5.5    
 **Description**: A bug made its way into the chemistry routines that calculated 2nd order sensitivities (HDDM-3D) resulting in erroneous output for these parameters. Additionally, there are some runtime errors in the log files associated with writing out deposition sensitivity output. Finally, dry deposition sensitivities were not written out correctly.  
 **Significance and Impact**: Second order sensitivities will now provide correct output and the log files will no longer display error messages about deposition sensitivities. Sensitivity of dry depositions will now output correctly past the 1st parameter.  
 **References**: N/A  
@@ -10,7 +10,7 @@
 ### CMAQ-DDM-3D potential vorticity sensitivity  
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update  
-**Release Version/Date**: CMAQv5.5 
+**Release Version/Date**: CMAQv5.5  
 **Description**: It is possible to compute sensitivity to ozone incursions at the top of the simulated volume if the base model is compiled with potential vorticity module enabled. For CMAQ-DDM-3D, the sensitivity is to the total domain-wide incursion.   
 **Significance and Impact**: The sensitivity parameter is defined in the control file as follows:
 
