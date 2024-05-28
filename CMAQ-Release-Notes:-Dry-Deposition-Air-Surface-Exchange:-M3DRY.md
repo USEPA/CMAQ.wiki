@@ -3,7 +3,7 @@
 **Type of update**: Science Update  
 **Release Version/Date**: CMAQv5.5    
 **Description**:  
-Changed the calculation of NH3 dry dep flux and NH3 emission flux
+Changed the calculation of NH3 dry dep flux and NH3 emission flux.
 Now the NH3 dry dep flux is calculated in ABFLUX by settin the ground and stomatal NH3 concentrations to zero. Emission flux is then the Net Flux - Dry Dep flux.  
 
 Also, changed the ground resistance calculation in ABFLUX for non-vegetated fraction to include effects of snow.
