@@ -50,7 +50,7 @@ Allows the CMAQ ISAM model to account for loss of aerosol mass from gravitationa
 **Type of update**: Science Update  
 **Release Version/Date**: CMAQv5.5    
 **Description**: It is possible to apportion species in the OZONE TAGCLASS to ozone incursions at the top of the simulated volume if the base model is compiled with potential vorticity module enabled. For CMAQ-ISAM, this apportionment can be further subdivided by geographical region.   
-**Significance and Impact**: Ozone introduced at the of the model can be tracked by specifying the keyword 'PVO3' in the 'EMIS STREAM(S)' section of the control file as follows:
+**Significance and Impact**: Ozone introduced at the top of the model can be tracked by specifying the keyword 'PVO3' in the 'EMIS STREAM(S)' section of the control file as follows:
 
     TAG NAME        |PVO    
     REGION(S)       |EVERYWHERE     
