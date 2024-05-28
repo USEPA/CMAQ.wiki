@@ -14,11 +14,11 @@ Second part changes NH3 deposition to non-vegetated snow cover when running with
 Gives more accurate NH3 dry dep flux estimate.
 
 <p align="center" width="100%">
-    <img width="40%" src="https://github.com/USEPA/CMAQ_Dev/assets/47453034/c895b3cc-0748-43a3-ba53-0b558732717b">
+    <img width="60%" src="https://github.com/USEPA/CMAQ_Dev/assets/47453034/c895b3cc-0748-43a3-ba53-0b558732717b">
 </p>
 
 <p align="center" width="100%">
-    <img width="40%" src="https://github.com/USEPA/CMAQ_Dev/assets/47453034/32cc44f9-977c-466b-90c3-4379cde515e9">
+    <img width="60%" src="https://github.com/USEPA/CMAQ_Dev/assets/47453034/32cc44f9-977c-466b-90c3-4379cde515e9">
 </p>  
 
 **References**: N/A  
