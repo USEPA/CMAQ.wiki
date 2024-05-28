@@ -10,8 +10,17 @@ Also, changed the ground resistance calculation in ABFLUX for non-vegetated frac
  
 **Significance and Impact**:
 First part only changes NH3 and NH3_Emis output in CCTM_DRYDEP flies.
-Second part changes NH3 deposition to non-vegetated snow cover.
+Second part changes NH3 deposition to non-vegetated snow cover when running with ammonia bi-directional exchange (ABFLUX). This change causes a minor increase in PM and consequently decreases O3 through solar attenuation in the column (see figure below). 
 Gives more accurate NH3 dry dep flux estimate.
+
+<p align="center" width="100%">
+    <img width="40%" src="https://github.com/USEPA/CMAQ_Dev/assets/47453034/c895b3cc-0748-43a3-ba53-0b558732717b">
+</p>
+
+<p align="center" width="100%">
+    <img width="40%" src="https://github.com/USEPA/CMAQ_Dev/assets/47453034/32cc44f9-977c-466b-90c3-4379cde515e9">
+</p>  
+
 
 **References**: N/A  
 **Internal PRs**: [PR#1073](https://github.com/USEPA/CMAQ_Dev/pull/1073) 
