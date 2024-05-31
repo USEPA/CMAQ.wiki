@@ -2,6 +2,7 @@
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
+
 **Description**: When the GRID_NAME sets the model domain to a column model, _i.e., NCOLS and NROWS equal one_. The model unpredictably crashes with the below error message.
 
      NCVGT: : NetCDF: Index exceeds dimension bound
@@ -13,16 +14,17 @@ The error occurs because SDATE and STIME are uninitialized in sciproc.F and late
 
 **Significance and Impact**: Allows running CCTM for a column domain without unpredictable crashes. Using a column model can speed up developing code or debugging species name-lists and emissions control files.  
 
-**References**: N/A  
 **Internal PRs**: [PR#1072](https://github.com/USEPA/CMAQ_Dev/pull/1072)  
 
 ## Fix bug in ELMO calculation of PMF_OC, PMF_NCOM 
 [Chris Nolte](mailto:nolte.chris@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
+
 **Description**: This fixes a bug in the calculation of the ELMO parameter PMF_OC, which inadvertently subtracts off non-carbonaceous mass that should instead be skipped. Because PMF_NCOM is calculated using the value of PMF_OC, this bug affects PMF_NCOM as well.  
+
 **Significance and Impact**: This change affects only PMF_OC and PMF_NCOM in the ELMO/AELMO outputs. There is no change in CONC/ACONC, CGRID, or deposition outputs. If using the default treatment of semivolatile organics, in which POC and PNCOM are mapped to VSVPO1, VSVPO2, VSVPO3, and VIVPO1 (see CMAQ_Control_DESID_<MECH>.nml), then the impact is minimal. However, if using the older method of treating POA as nonvolatile, with POC mapped to APOC and PNCOM mapped to APNCOM, then this bug has a significant impact on PMF_OC and PMF_NCOM.  
-**References**: N/A  
+  
 **Internal PRs**: [PR#1104](https://github.com/USEPA/CMAQ_Dev/pull/1104)
 
 
@@ -30,7 +32,9 @@ The error occurs because SDATE and STIME are uninitialized in sciproc.F and late
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
+ 
 **Description**: The summations within ELMO for nonexplicit coarse-mode cations (NA, K, CA, and MG) into output aerosol variables with hard size cutoffs (PM1, PM25, and PM25to10) were incomplete.  This issue was identified on the CMAS User Forum [https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615](https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615)  
+
 **Significance and Impact**: This change is important for a complete representation of PM25 cations. Significant impacts on PM25_NA (~33%), PM25_CA (~16%), PM25_MG (~27%), and PM25_K (9%) in tests on the southeast US benchmark domain.  
 
 **PM<sub>2.5</sub> Sodium**
@@ -47,16 +51,19 @@ The error occurs because SDATE and STIME are uninitialized in sciproc.F and late
 
 **PM<sub>2.5-10</sub> Sodium**
 ![Fig_PM25TO10_NA_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/74a4acd1-54ce-4462-898e-1aa420bfb5bd)
-**References**: N/A  
+
+
 **Internal PRs**: [PR#1078](https://github.com/USEPA/CMAQ_Dev/pull/1078)
 
 ## Accurate output of gas-phase species in mass units
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
+  
 **Description**: Although ELMO was correctly outputting gas species mixing ratios, ELMO had an error outputting these variables from the GC or NR lists if mass units were requested. This PR resolves the issue and adds the ability to output NH3 and HNO3 in mass units via ELMO.  
-**Significance and Impact**: Gas-phase Benzo-a-pyrene was yielding garbage output from ELMO.  
-**References**: N/A  
+
+**Significance and Impact**: Gas-phase Benzo-a-pyrene was yielding garbage output from ELMO.   
+
 **Internal PRs**: [PR#1008](https://github.com/USEPA/CMAQ_Dev/pull/1008)
 
 
@@ -64,15 +71,18 @@ The error occurs because SDATE and STIME are uninitialized in sciproc.F and late
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
+
 **Description**: ELMO gave erroneous results when run using met inputs not aligned with hour time steps such as seen when running WRF-CMAQ. See Issue [179](https://github.com/USEPA/CMAQ/issues/179) in public repo.  
+  
 **Significance and Impact**: This model bug fix should be adopted as soon as possible for any user running WRF-CMAQ or using met inputs with time steps not aligned with hourly structure. Simulations for offline CMAQ with hourly met inputs are unaffected.  
-**References**: N/A  
+
 **Internal PRs**: [PR#962](https://github.com/USEPA/CMAQ_Dev/pull/962)
 
 ## Introduction of the Explicit and Lumped air quality Model Output module (ELMO)
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: New Feature  
 **Release Version/Date**: CMAQv5.4  
+
 **Description**: 
 The ELMO Synthesizer streamlines the definition, calculation, and maintenance of over 170 aggregate particulate matter parameters online in CMAQ. Previously, aggregate parameters like PM2.5 and Fine-mode Sulfate (ASO4I + ASO4J) were calculated through the COMBINE post-processing utility and documented via the SpecDef input file for that program. With ELMO, these variables are defined in ELMO_DATA.F and their calculations are prescribed in ELMO_PROC.F. Thus, CMAQ can now output higher-level parameters without needing to run any particular post-processing tool.  
 
@@ -94,5 +104,5 @@ For each parameter, the subroutine CALC_ELMO is called to lookup the calculation
   
 **Significance and Impact**: There is no quantitative impact on results, but there will be a noticeable positive impact on the time invested in post-processing aggregate PM components and storage volumes required for standard runs. There can be some slight differences realized when one compares quantities averaged online vs. offline. For example, total PM2.5 have some small deviations when it is calculated as the hourly average of the sum of species (online) versus the sum of hourly averaged species (offline).  
 
-**References**: N/A  
+
 **Internal PRs**: [PR#639](https://github.com/USEPA/CMAQ_Dev/pull/639), [PR#637](https://github.com/USEPA/CMAQ_Dev/pull/637), [PR#769](https://github.com/USEPA/CMAQ_Dev/pull/769)  
