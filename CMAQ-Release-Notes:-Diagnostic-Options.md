@@ -30,7 +30,7 @@ The error occurs because SDATE and STIME are uninitialized in sciproc.F and late
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
-**Description**: The summations within ELMO for nonexplicit coarse-mode cations (NA, K, CA, and MG) into output aerosol variables with hard size cutoffs (PM1, PM25, and PM25to10) are incomplete.  This issue was identified on the CMAS User Forum [https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615](https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615)  
+**Description**: The summations within ELMO for nonexplicit coarse-mode cations (NA, K, CA, and MG) into output aerosol variables with hard size cutoffs (PM1, PM25, and PM25to10) were incomplete.  This issue was identified on the CMAS User Forum [https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615](https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615)  
 **Significance and Impact**: This change is important for a complete representation of PM25 cations. Significant impacts on PM25_NA (~33%), PM25_CA (~16%), PM25_MG (~27%), and PM25_K (9%) in tests on the southeast US benchmark domain.  
 
 **PM<sub>2.5</sub> Sodium**
@@ -50,21 +50,21 @@ The error occurs because SDATE and STIME are uninitialized in sciproc.F and late
 **References**: N/A  
 **Internal PRs**: [PR#1078](https://github.com/USEPA/CMAQ_Dev/pull/1078)
 
-## Resolve ELMO issue outputting gas-phase species in mass units
+## Accurate output of gas-phase species in mass units
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
-**Description**: ELMO had an error outputting gas-phase variables from the GC or NR lists in mass units. This PR resolves the issue and adds the ability to output NH3 and HNO3 in mass units via ELMO.  
+**Description**: Although ELMO was correctly outputting gas species mixing ratios, ELMO had an error outputting these variables from the GC or NR lists if mass units were requested. This PR resolves the issue and adds the ability to output NH3 and HNO3 in mass units via ELMO.  
 **Significance and Impact**: Gas-phase Benzo-a-pyrene was yielding garbage output from ELMO.  
 **References**: N/A  
 **Internal PRs**: [PR#1008](https://github.com/USEPA/CMAQ_Dev/pull/1008)
 
 
-## Resolve ELMO timestepping issue when running with temporally finer MET inputs 
+## Restore accurate timestepping when running with temporally finer MET inputs 
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
-**Description**: ELMO gives erroneous results when run using met inputs not aligned with hour time steps such as seen when running WRF-CMAQ. See Issue [179](https://github.com/USEPA/CMAQ/issues/179) in public repo.  
+**Description**: ELMO gave erroneous results when run using met inputs not aligned with hour time steps such as seen when running WRF-CMAQ. See Issue [179](https://github.com/USEPA/CMAQ/issues/179) in public repo.  
 **Significance and Impact**: This model bug fix should be adopted as soon as possible for any user running WRF-CMAQ or using met inputs with time steps not aligned with hourly structure. Simulations for offline CMAQ with hourly met inputs are unaffected.  
 **References**: N/A  
 **Internal PRs**: [PR#962](https://github.com/USEPA/CMAQ_Dev/pull/962)
