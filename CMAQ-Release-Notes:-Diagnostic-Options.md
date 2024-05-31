@@ -27,13 +27,14 @@ The error occurs because SDATE and STIME are uninitialized in sciproc.F and late
   
 **Internal PRs**: [PR#1104](https://github.com/USEPA/CMAQ_Dev/pull/1104)
 
-
-## Restore inclusion of NA, K, CA, and MG in PM1, PM25, and PM25to10 in ELMO
+## Correct calculation of PM1, PM2.5, and PM25to10 as well as speciated NA, K, CA, and MG in ELMO
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
  
 **Description**: The summations within ELMO for nonexplicit coarse-mode cations (NA, K, CA, and MG) into output aerosol variables with hard size cutoffs (PM1, PM25, and PM25to10) were incomplete.  This issue was identified on the CMAS User Forum [https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615](https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615)  
+
+A second correction also fixes a bug in the calculation of the ELMO parameter PM2.5 and PM2.5 species. To calculate the mass of particulate up to a hard size cutoff, the subroutine GET_AERO_INLET is called for each mode, with the second input parameter specifying the mode to be calculated. In CMAQv5.4, the variable IM was used, but the correct variable should be IMODE.
 
 **Significance and Impact**: This change is important for a complete representation of PM25 cations. Significant impacts on PM25_NA (~33%), PM25_CA (~16%), PM25_MG (~27%), and PM25_K (9%) in tests on the southeast US benchmark domain.  
 
@@ -52,6 +53,7 @@ The error occurs because SDATE and STIME are uninitialized in sciproc.F and late
 **PM<sub>2.5-10</sub> Sodium**
 ![Fig_PM25TO10_NA_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/74a4acd1-54ce-4462-898e-1aa420bfb5bd)
 
+The mode parameter fix for the calculation of mass with a hard diameter cut-off has important impacts on PM2.5 predictions across the model domain, and the specific impact depends on fraction of the total mass, or speciated mass, that is present in each of the Aitken, Accumulation and Coarse modes. The predictions for fine-mode particulate (PMF) are unaffected as the GET_AERO_INLET routine is not called for these cases. 
 
 **Internal PRs**: [PR#1078](https://github.com/USEPA/CMAQ_Dev/pull/1078)
 
