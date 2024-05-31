@@ -90,8 +90,8 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 | Tagclass Name | HAPS<sup>1</sup> |
 |:------------- |:-----|
 | HAP_GAS       | formaldehyde, acetaldehyde, 1,3-butadiene, acrolein, molecular chlorine |
-| HAP_AERO      | aerosol bound nickle, lead, trivalent chromium, hexavalent chromium, beryllium, cadium, deisel emissions, manganese from the Air Toxics Inventory, and arsenic |
-| PAH_TEQ       | Polycycle Aromatic Compounds lumped based on Toxic Equivalancy Quotient |
+| HAP_AERO      | aerosol bound nickel, lead, trivalent chromium, hexavalent chromium, beryllium, cadium, diesel emissions, manganese from the Air Toxics Inventory, and arsenic |
+| PAH_TEQ       | Polycycle Aromatic Compounds lumped based on Toxic Equivalency Quotient |
 | MERCURY       | Gas and Aerosol Phases of Atmospheric Mercury |
 | BENAPYRENE    | Gas and Aerosol Phases of Benzo[a]pyrene      |
 1. The exact species available per Tagclass depends on the chemical mechanism and the name-lists used.
