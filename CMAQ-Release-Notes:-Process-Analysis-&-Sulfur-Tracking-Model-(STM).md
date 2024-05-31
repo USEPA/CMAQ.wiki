@@ -16,7 +16,7 @@
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of Update**: Minor Feature Improvement  
 **Release Version/Date**: CMAQv5.4+ / July 21, 2023  
-**Description**: The budget file initialization algorithm creates the output filename manually using the simulation scenario character string and the output directory defined in the runscript. However, the standard runscript already defines the budget output filename in CTM_BUDGET and this variable isn't being used. This PR updates the algorithm to first check for this variable and if it is not present, then builds the filename manually as it currently does.  
+**Description**: The budget file initialization algorithm creates the output filename manually using the simulation scenario character string and the output directory defined in the runscript. However, the standard runscript already defines the budget output filename in CTM_BUDGET and this variable isn't being used. This update improves the algorithm in the source code to first check for this variable and if it is not present, then build the filename manually as it currently does.  
 **Significance and Impact**: Code change only impacts filenames and prevents error crashing. No impact on data values.    
 **References**: N/A  
 **Internal PRs**: [PR#967](https://github.com/USEPA/CMAQ_Dev/pull/967)
