@@ -1,18 +1,18 @@
-### Minor DESID updates needed for MPAS-CMAQ implementation  
+### Updates needed for MPAS-CMAQ implementation  
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency    
 **Type of update**: Bug Fix  
 **Release Version/Date**: v5.5  
 
 **Description**:  Two issues were found related to emissions processing algorithms in DESID.  
 
-(1) In desid_module.F, when the emission scale factor is applied, there are conditionals that govern whether the FAC should be adjusted by the map scale factor or grid cell area. These potential adjustments are applied within a loop over vertical levels and so their impact will accumulate as the algorithm treats higher model layers. This potential issue was not encountered since area adjustments are seldom needed in the current CMAQ workflow.
+(1) In desid_module.F, when the emission scale factor is applied, there are conditionals that govern whether the scale factor (FAC) should be adjusted by the map scale factor or grid cell area. These potential adjustments are applied within a loop over vertical levels and so their impact will accumulate as the algorithm treats higher model layers. This issue was not resolved earlier since area adjustments are seldom needed in the current CMAQ workflow.
 
-(2) A variable in AERO_EMIS (EMISM3) was allocated every time the subroutine was called, and David has suggested we instead define EMISM3 as a saved variable and allocate it once. It is a large variable so avoiding repeated allocations may have an impact on memory management.
+(2) A variable in AERO_EMIS (EMISM3) was allocated every time the subroutine was called, and a better approach is to define EMISM3 as a saved variable and allocate it once. It is a large variable so avoiding repeated allocations may have an impact on memory management.
 
 **Significance and Impact**: In addition to correcting potential vulnerabilities, these changes are needed to harmonize the code between offline CMAQ and MPAS-CMAQ.  
 
 **Internal PRs**: [PR#1007](https://github.com/USEPA/CMAQ_Dev/pull/1007)  
-### Reconcile DESID Emission Molecular Weight Table with CRACMM Speciation  
+### Reconcile Emission Molecular Weight Table with CRACMM Speciation  
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Mechanism Support  
 **Release Version/Date**: CMAQv5.5  
@@ -23,7 +23,7 @@
 
 **Internal PRs**: [PR #1006](https://github.com/USEPA/CMAQ_Dev/pull/1006)
 
-### DESID: Minor Improvement to Chemical Family Support
+### Chemical Family Support
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5   
@@ -34,7 +34,7 @@ Region             Stream      Emission    CMAQ     Phase       Scale      Basis
                                Variable    Species            Factor
 'EVERYWHERE', 'ALL'          ,'APOC',     'APOC'      ,'FINE',    1.0,        'UNIT',   'a',
 ```
-but it currently cannot because it automatically stores all aerosol bulk names as families with members equivalent to the list of aerosol species matching that chemical (i.e. APOC contains APOCI and APOCJ). If an input file has APOC on it, and the user tries to map to it, DESID looks for APOCI and APOCJ, can't find them, and reports a problem (but moves on and runs). Previous CMAQ versions (5.3.3) had this capability and the introduction of aerosol bulk name families broke it.
+but it currently cannot because it automatically stores all aerosol bulk names as families with members equivalent to the list of aerosol species matching that chemical (i.e. APOC contains APOCI and APOCJ). If an input file has APOC on it, and the user tries to map to it, DESID looks for APOCI and APOCJ, can't find them, and reports a problem (but moves on and runs). Previous CMAQ versions (5.3.3) had this capability and the introduction of aerosol bulk name families compromised it.
 
 In the new approach, if the algorithm detects that a variable name is an aerosol bulk name, it looks for an emission variable matching that name, instead of breaking it apart into its members. On the other hand, if the name is used in the CMAQ species column (i.e. the second occurrence of APOC in the example above), then DESID will match the components and scale them each as desired.
 
