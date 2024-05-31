@@ -1,7 +1,7 @@
 ##  Correct ISAM for aerosol sedimentation
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency      
 **Type of update**: Science Update    
-**Release Version/Date**: CMAQv5.5  
+**Release Version**: CMAQv5.5  
 
 **Description**: 
 Allows the CMAQ ISAM model to account for loss of aerosol mass from gravitational sedimentation.  
@@ -10,31 +10,27 @@ Allows the CMAQ ISAM model to account for loss of aerosol mass from gravitationa
 
 **Internal PRs**: [PR#979](https://github.com/USEPA/CMAQ_Dev/pull/979)  
 
-
 ## ISAM Cloud Processing Update
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
-**Release Version/Date**: CMAQv5.5  
+**Release Version**: CMAQv5.5  
+
 **Description**: In rare instances, the slight difference in mass between the sum of tags and the corresponding bulk quantity leads to instability in ISAM results. This PR also addresses the zero arrays for the first hour of the ISAM output files.  
 
 **Significance and Impact**: Some instabilities in the ISAM results can manifest as a results of how mass is distributed between tags immediately after cloud chemistry processing. ISAM output files will also have not-zero values during the first output timestep.  
 
-**References**: N/A  
 **Internal PRs**: [PR#1057](https://github.com/USEPA/CMAQ_Dev/pull/1057)
-
-
 
 ## CMAQ-ISAM Bug Fixes to CMAQ-ISAM released with v5.4 
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
-**Release Version/Date**: CMAQv5.5  
-**Description**: This update includes several bugfixes: 
+**Release Version**: CMAQv5.5  
 
+**Description**: This update includes several bugfixes:  
 1. CMAQ-ISAM crashes when compiled in debug mode and run for the TAGCLASS 'PM_TOT'. This error relates to aerosol indexing of water species.   
 2. The CMAQ-ISAM apportionment of the species 'AORGCJ' was not being calculated correctly, resulting in extremely high values (~E+20). 'AORGCJ' is tracked when the 'ALL' TAGCLASS is defined, but was not being properly tracked through aqueous chemistry. Additionally, 'MGLY' a precursor to 'AORGCJ' was missing from the CMAQ-ISAM gas species.  
 3. CMAQ-ISAM crashes when compiled in debug mode and run for the TAGCLASS 'ALL'. This error relates to CMAQ-ISAM tracking air density and incorrectly trying to do unit conversions on this species.  
 4. Ground level production and loss calculations in the deposition modules (M3DRY and STAGE) was incorrect. 
-
 
 **Significance and Impact**: No impact on CMAQ species concentrations found in the "CCTM_CONC* & CCTM_ACONC*" files.  
 1. The model no longer crashes in debug mode for the TAGCLASSES 'PM_TOT'.   
@@ -42,14 +38,15 @@ Allows the CMAQ ISAM model to account for loss of aerosol mass from gravitationa
 3. The model no longer crashes in debug mode for the TAGCLASSES 'ALL'.   
 4. The changes to ground level production and loss terms may impact a number of tracked CMAQ-ISAM species and TAGCLASSES depending on the case.  
 
-**References**: N/A  
 **Internal PRs**: [PR#973](https://github.com/USEPA/CMAQ_Dev/pull/973)
 
 ## CMAQ-ISAM potential vorticity apportionment  
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update  
-**Release Version/Date**: CMAQv5.5    
+**Release Version**: CMAQv5.5   
+ 
 **Description**: It is possible to apportion species in the OZONE TAGCLASS to ozone incursions at the top of the simulated volume if the base model is compiled with potential vorticity module enabled. For CMAQ-ISAM, this apportionment can be further subdivided by geographical region.   
+
 **Significance and Impact**: Ozone introduced at the top of the model can be tracked by specifying the keyword 'PVO3' in the 'EMIS STREAM(S)' section of the control file as follows:
 
     TAG NAME        |PVO    
@@ -61,7 +58,8 @@ Allows the CMAQ ISAM model to account for loss of aerosol mass from gravitationa
 ## CMAQ-ISAM version 5.4
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Science Update  
-**Release Version/Date**: CMAQv5.4  
+**Release Version**: CMAQv5.4  
+  
 **Description**:  
 The changes to ISAM include the added flexibility for the user to define how secondarily formed gaseous species are assigned to sources of parent reactants. Previously, daughter products were always assigned equally among the parents. However, in some applications, particularly in O3 apportionment, other assignment schemes are desired and requested by the users. The following options are now available in CMAQ-ISAM:
 
@@ -77,15 +75,16 @@ Option 5. Assignment is based on the ratio of production H2O2 to production HNO3
 
 Additionally, the transitional value for Option 5 is also customizable (default is PH2O2/PHNO3=0.35).  
 
-**Significance and Impact**: 
+**Significance and Impact**:  
 The changes here allow for greater ISAM user flexibility. Please, refer to the User's Guide chapter on ISAM for additional information.  
-**References**: 
+
 **Internal PRs** [PR#473](https://github.com/USEPA/CMAQ_Dev/pull/473), [PR#571](https://github.com/USEPA/CMAQ_Dev/pull/571), [PR#579](https://github.com/USEPA/CMAQ_Dev/pull/579), [PR#620](https://github.com/USEPA/CMAQ_Dev/pull/620), [PR#644](https://github.com/USEPA/CMAQ_Dev/pull/644), [PR#649](https://github.com/USEPA/CMAQ_Dev/pull/649), [PR#650](https://github.com/USEPA/CMAQ_Dev/pull/650), [PR#655](https://github.com/USEPA/CMAQ_Dev/pull/655), [PR#661](https://github.com/USEPA/CMAQ_Dev/pull/661), [PR#657](https://github.com/USEPA/CMAQ_Dev/pull/657), [PR#676](https://github.com/USEPA/CMAQ_Dev/pull/676), [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699), [PR#778](https://github.com/USEPA/CMAQ_Dev/pull/778), [PR#698](https://github.com/USEPA/CMAQ_Dev/pull/698), [PR#675](https://github.com/USEPA/CMAQ_Dev/pull/675) 
 
 ## CMAQ-ISAM tagclasses for Hazardous Air Pollutants (HAPs)  
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: New Feature  
-**Release Version/Date**: CMAQv5.4     
+**Release Version**: CMAQv5.4  
+   
 **Description**: Several tagclasses were added to CMAQ-ISAM to track the source contributions for HAPs. The below table lists the tagclasses and their HAPs.
 
 | Tagclass Name | HAPS<sup>1</sup> |
@@ -97,5 +96,6 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 | BENAPYRENE    | Gas and Aerosol Phases of Benzo[a]pyrene      |
 1. The exact species available per Tagclass depends on the chemical mechanism and the name-lists used.
 
-**Significance and Impact**: Based on the chemical mechanism used, the new tagclasses allow simulating how the emissions source contribute to concentrations and deposition of HAPS in air toxic assessments.     
+**Significance and Impact**: Based on the chemical mechanism used, the new tagclasses allow simulating how the emissions source contribute to concentrations and deposition of HAPS in air toxic assessments.
+     
 **Internal PRs**: [PR#922](https://github.com/USEPA/CMAQ_Dev/pull/922), [PR#887](https://github.com/USEPA/CMAQ_Dev/pull/887), [PR#773](https://github.com/USEPA/CMAQ_Dev/pull/773), [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699)     
