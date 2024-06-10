@@ -91,6 +91,26 @@ Additionally, the transitional value for Option 5 is also customizable (default 
 **Significance and Impact**:  
 The changes here allow for greater ISAM user flexibility. Please, refer to the User's Guide chapter on ISAM for additional information.  
 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#473](https://github.com/USEPA/CMAQ_Dev/commit/e57609fda0b2ebfe536160663140bba5a7e3aadc) | [PR#473](https://github.com/USEPA/CMAQ/pull/473)  |
+|[Merge for PR#571](https://github.com/USEPA/CMAQ_Dev/pull/571/commits/a0fda1e55e5636bb6c7b45b28425f89653eec68a) | [PR#571](https://github.com/USEPA/CMAQ/pull/571)  |
+|[Merge for PR#579](https://github.com/USEPA/CMAQ_Dev/commit/d4a1b233cb5a04ed475b5d2efd6470ac3d90fe3d) | [PR#579](https://github.com/USEPA/CMAQ/pull/579)  |
+|[Merge for PR#620](https://github.com/USEPA/CMAQ_Dev/commit/0945d28d177dbde3157e12e5f4bed32b2cce30cd) | [PR#620](https://github.com/USEPA/CMAQ/pull/620)  |
+|[Merge for PR#644](https://github.com/USEPA/CMAQ_Dev/commit/65cea9503a2ff489d4e9fdc8b7fec349669424fb) | [PR#644](https://github.com/USEPA/CMAQ/pull/644)  |
+|[Merge for PR#649](https://github.com/USEPA/CMAQ_Dev/commit/d80a986b1ad1559d26216895a2baec78893402f6) | [PR#649](https://github.com/USEPA/CMAQ/pull/649)  |
+|[Merge for PR#650](https://github.com/USEPA/CMAQ_Dev/commit/c545abd1cb28be92d346d756bc281994a95dac8d) | [PR#650](https://github.com/USEPA/CMAQ/pull/650)  |
+|[Merge for PR#655](https://github.com/USEPA/CMAQ_Dev/commit/155bdeef0d62caec50c31f46c784b6f2dfa89df6) | [PR#655](https://github.com/USEPA/CMAQ/pull/655)  |
+|[Merge for PR#661](https://github.com/USEPA/CMAQ_Dev/commit/2c30969f720575d0281532113228b21d88a4d3e6) | [PR#657](https://github.com/USEPA/CMAQ/pull/657)  |
+|[Merge for PR#661](https://github.com/USEPA/CMAQ_Dev/commit/f15d6a8fe67c0b81ad944a30d43b919915c6593e) | [PR#661](https://github.com/USEPA/CMAQ/pull/661)  |
+|[Merge for PR#675](https://github.com/USEPA/CMAQ_Dev/commit/77d4685a63f09bc4c1a0baf4ffda8a657a61a676) | [PR#675](https://github.com/USEPA/CMAQ/pull/675)  |
+|[Merge for PR#676](https://github.com/USEPA/CMAQ_Dev/commit/5a365698f578e6ca1bc82291c87e0b5dbc8b7cd4) | [PR#676](https://github.com/USEPA/CMAQ/pull/676)  |
+|[Merge for PR#698](https://github.com/USEPA/CMAQ_Dev/commit/f5756e053dac4184474c15e9e38793bf872b5463) | [PR#698](https://github.com/USEPA/CMAQ/pull/698)  |
+|[Merge for PR#699](https://github.com/USEPA/CMAQ_Dev/commit/9957dc5f89879a0a58dec83685a2629a6c075564) | [PR#699](https://github.com/USEPA/CMAQ/pull/699)  |
+|[Merge for PR#778](https://github.com/USEPA/CMAQ_Dev/commit/b938e98a8e1fdb4678ae89ee33f1d3457c850331) | [PR#778](https://github.com/USEPA/CMAQ/pull/778)  |
+
+
+
 **Internal PRs** [PR#473](https://github.com/USEPA/CMAQ_Dev/pull/473), [PR#571](https://github.com/USEPA/CMAQ_Dev/pull/571), [PR#579](https://github.com/USEPA/CMAQ_Dev/pull/579), [PR#620](https://github.com/USEPA/CMAQ_Dev/pull/620), [PR#644](https://github.com/USEPA/CMAQ_Dev/pull/644), [PR#649](https://github.com/USEPA/CMAQ_Dev/pull/649), [PR#650](https://github.com/USEPA/CMAQ_Dev/pull/650), [PR#655](https://github.com/USEPA/CMAQ_Dev/pull/655), [PR#661](https://github.com/USEPA/CMAQ_Dev/pull/661), [PR#657](https://github.com/USEPA/CMAQ_Dev/pull/657), [PR#676](https://github.com/USEPA/CMAQ_Dev/pull/676), [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699), [PR#778](https://github.com/USEPA/CMAQ_Dev/pull/778), [PR#698](https://github.com/USEPA/CMAQ_Dev/pull/698), [PR#675](https://github.com/USEPA/CMAQ_Dev/pull/675) 
 
 ## CMAQ-ISAM tagclasses for Hazardous Air Pollutants (HAPs)  
