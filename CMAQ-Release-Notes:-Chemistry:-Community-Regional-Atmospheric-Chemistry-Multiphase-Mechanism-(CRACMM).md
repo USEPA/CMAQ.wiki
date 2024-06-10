@@ -11,7 +11,10 @@ Formaldehyde is a hazardous air pollutant (HAP) and is a major contributor of he
 
 **References**: Skipper et al. 2024 in prep for Atmos Chem Phys
 
-**Internal PRs**: [PR#1095](https://github.com/USEPA/CMAQ_Dev/pull/1095)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1095](https://github.com/USEPA/CMAQ/commit/5c9f5441b24efd94ad6be5ad939c5f6fc8af2980) | [PR#1095](https://github.com/USEPA/CMAQ/pull/1095)  |
+
 
 ### Bug fixes for CRACMM1 biogenic emissions using MEGAN
 [Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
@@ -28,7 +31,9 @@ These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chem
 
 **References**: N/A
 
-**Internal PRs**: [PR#1095](https://github.com/USEPA/CMAQ_Dev/pull/1095)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1095](https://github.com/USEPA/CMAQ/commit/5c9f5441b24efd94ad6be5ad939c5f6fc8af2980) | [PR#1095](https://github.com/USEPA/CMAQ/pull/1095)  | 
 
 ### Bug fixes for CRACMM1 IEPOX uptake rate
 [Kathleen Fahey](mailto:fahey.kathleen@epa.gov) and [Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
@@ -43,7 +48,10 @@ These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chem
 
 **References**: N/A
 
-**Internal PRs**: [PR#976](https://github.com/USEPA/CMAQ_Dev/pull/976)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#976](https://github.com/USEPA/CMAQ_Dev/commit/53d0884fc138ab2cb48cf733de961be448b4395d) | [PR#976](https://github.com/USEPA/CMAQ/pull/976)  |
+
 
 ### CRACMM DESID Input File Updates 
 [Karl Seltzer](mailto:seltzer.karl@epa.gov), U.S. Environmental Protection Agency  
@@ -52,7 +60,10 @@ These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chem
 **Description**: Added ROC-ALK series of "Emission Surrogates" to ensure emission input files with and without the "ALK" identifier are processed/emitted.  
 **Significance and Impact**: Impacts results (SOA and PM2.5 predictions) if emissions were prepared using ROC-ALK species names. This fix is needed to propagate ROC-ALK emissions to the proper model species. Users should check at least one processor log to ensure emissions were properly mapped. Depending on the emission preparation method, ROC-ALK may or may not be populated. Newer versions of emissions prepared with gspro files created by [S2S-Tool](https://github.com/USEPA/S2S-Tool) are more likely to use consistent names.  
 **References**: N/A  
-**Internal PRs:** [PR#970](https://github.com/USEPA/CMAQ_Dev/pull/970) 
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#970](https://github.com/USEPA/CMAQ_Dev/commit/17ce8e23b04ddec4fcf32dd20b55d5c8902d6c29) | [PR#970](https://github.com/USEPA/CMAQ/pull/970)  |
 
 ### The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) Version 1.0
 [Havala O. T. Pye](mailto:pye.havala@epa.gov), U.S. Environmental Protection Agency  
@@ -73,5 +84,7 @@ Supporting data for CRACMM, including information on how to map emissions to the
 2. Place, B. K., Hutzell, W. T., Appel, K. W., Farrell, S., Valin, L., Murphy, B. N., Seltzer, K. M., Sarwar, G., Allen, C., Piletic, I., D'Ambro, E., Saunders, E., Simon, H., Torres-Vasquez, A., Pleim, J., Schwantes, R., Coggon, M., Xu, L., Stockwell, W. R., and Pye, H. O. T.: Initial evaluation of the CRACMMv1.0 chemical mechanism: Surface ozone predictions across the Northeast US summer 2018 in CMAQ, in preparation for Atmospheric Chemistry and Physics.
 3. Wiser, F., Place, B., Sen, S., Pye, H. O. T., Yang, B., Westervelt, D. M., Henze, D. K., Fiore, A. M., and McNeill, V. F.: AMORE-Isoprene v1.0: A new reduced mechanism for gas-phase isoprene oxidation, Geosci. Model Dev. Discuss. [preprint], https://doi.org/10.5194/gmd-2022-240, in review, 2022.
 
-**Internal PRs:** [PR#908](https://github.com/USEPA/CMAQ_Dev/pull/908) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#908](https://github.com/USEPA/CMAQ_Dev/commit/7ea4c901f754376ccdb1ad8b0b82c4a5efd3a6ba) | [PR#908](https://github.com/USEPA/CMAQ/pull/908)  |
 
