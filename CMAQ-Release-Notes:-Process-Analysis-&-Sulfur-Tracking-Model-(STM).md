@@ -11,7 +11,9 @@
 
 **Significance and Impact**: The code fix allows to accurately predict the inorganic and organic components of aerosol sulfate with CMAQv54. 
    
-**Internal PRs**: [PR#968](https://github.com/USEPA/CMAQ_Dev/pull/968)
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#968](https://github.com/USEPA/CMAQ/commit/19592006add22a559e275e98e71193f697d7b064) | [PR#968](https://github.com/USEPA/CMAQ/pull/968)  |
 
 ## Use Budget Filename set in Runscript
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -22,7 +24,9 @@
 
 **Significance and Impact**: Code change only impacts filenames and prevents error crashing. No impact on data values.  
    
-**Internal PRs**: [PR#967](https://github.com/USEPA/CMAQ_Dev/pull/967)
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#967](https://github.com/USEPA/CMAQ/commit/b3968964c6f8adfbb5fda9f3677b3ee1586b53e2) | [PR#967](https://github.com/USEPA/CMAQ/pull/967)  |
 
 ## Introduction of Budget Reporting Tool
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -38,7 +42,12 @@ Output is produced for every output time step (generally hourly). Units for both
   
 **Significance and Impact**: No impact on results for the cases tested.  
 
-**Internal PRs**: [PR#810](https://github.com/USEPA/CMAQ_Dev/pull/810), [PR#634](https://github.com/USEPA/CMAQ_Dev/pull/634), [PR#669](https://github.com/USEPA/CMAQ_Dev/pull/669)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#810](https://github.com/USEPA/CMAQ/commit/37c09c0a6617b1595f769c9d12f8911da2a12098) | [PR#810](https://github.com/USEPA/CMAQ/pull/810)  |
+|[Merge for PR#634](https://github.com/USEPA/CMAQ/commit/e040ca874d6cd468a31363dca92edc3500cab46b) | [PR#634](https://github.com/USEPA/CMAQ/pull/634)  |
+|[Merge for PR#669](https://github.com/USEPA/CMAQ/commit/22b870e33495c9e9f45b4a794f586bdb61d47333) | [PR#669](https://github.com/USEPA/CMAQ/pull/669)  |
+ 
 
 ## Resolve omission of organic condensable vapors from aerosol process analysis
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -51,4 +60,8 @@ The flux of every condensable inorganic and organic vapor should be aggregated a
 **Significance and Impact**: This is particularly important for ISAM and the Budget Tool which will use these net changes in aerosol processing to perform source apportionment and some domain-wide totals.
  
  
-**Internal PRs**: [PR#810](https://github.com/USEPA/CMAQ_Dev/pull/810), [PR#634](https://github.com/USEPA/CMAQ_Dev/pull/634), [PR#669](https://github.com/USEPA/CMAQ_Dev/pull/669)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#810](https://github.com/USEPA/CMAQ/commit/37c09c0a6617b1595f769c9d12f8911da2a12098) | [PR#810](https://github.com/USEPA/CMAQ/pull/810)  |
+|[Merge for PR#634](https://github.com/USEPA/CMAQ/commit/e040ca874d6cd468a31363dca92edc3500cab46b) | [PR#634](https://github.com/USEPA/CMAQ/pull/634)  |
+|[Merge for PR#669](https://github.com/USEPA/CMAQ/commit/22b870e33495c9e9f45b4a794f586bdb61d47333) | [PR#669](https://github.com/USEPA/CMAQ/pull/669)  | 
