@@ -10,9 +10,12 @@ This issue was first identified on the CMAS User forum by Shengpo (https://forum
 **Significance and Impact**: Documentation updates only. No changes to model results.  
 
 **References**:  
-Deanna L. Donohoue, Dieter Bauer, and Anthony J. Hynes. The Journal of Physical Chemistry A 2005 109 (34), 7732-7741. DOI: 10.1021/jp051354l  
-**Internal PRs:** [PR#1081](https://github.com/USEPA/CMAQ_Dev/pull/1081)  
+Deanna L. Donohoue, Dieter Bauer, and Anthony J. Hynes. The Journal of Physical Chemistry A 2005 109 (34), 7732-7741. DOI: 10.1021/jp051354l 
 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1081](https://github.com/USEPA/CMAQ/commit/30de01b8e0303592b70439908a0b4b02708f881f) | [PR#1081](https://github.com/USEPA/CMAQ/pull/1081)  | 
+ 
 
 ### Carbon Bond Chemical Mechanism Version 6 Release 5  (CB6r5)
 
@@ -52,7 +55,10 @@ Figure 2: Impact of CB6r5 on monthly mean Model Bias at AQS and CASTNET sites
 1. Yarwood, G.; Shi, Y.; Beardsley, R., 2020. Impact of CB6r5 mechanism changes on air pollutant modeling in Texas. Final Report for the Texas Commission on Environmental Quality, Work Order No. 582-20-11221-014.
 2. Amedro, D., Berasategui, M., Bunkan, A. J. C., Pozzer, A., Lelieveld, J., and Crowley, J. N.: Kinetics of the OH + NO2 reaction: effect of water vapour and new parameterization for global modelling, Atmos. Chem. Phys., 20, 3091–3105, https://doi.org/10.5194/acp-20-3091-2020, 2020.
 
-**Internal PRs:** [PR#731](https://github.com/USEPA/CMAQ_Dev/pull/731) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#731](https://github.com/USEPA/CMAQ/commit/deb5b42cdd0041549a4aa5b8e6d069f2b75c203d) | [PR#731](https://github.com/USEPA/CMAQ/pull/731)  | 
+
 
 ### Simple Halogen Chemistry Update
 
@@ -127,7 +133,12 @@ Two different model simulations were completed using the existing and updated im
 1.	Sarwar, G.; Gantt, B.; Foley, K.; Fahey, K.; Spero T. L.; Kang, D., Mathur, Rohit M., Hosein F.; Xing, J.; Sherwen, T.; Saiz-Lopez, A., 2019: Influence of bromine and iodine chemistry on annual, seasonal, diurnal, and background ozone: CMAQ simulations over the Northern Hemisphere, Atmospheric Environment, 213, 395-404.
 2.	Sarwar, G.; Gantt, B.; Schwede, D.; Foley, K.; Mathur, M.; Saiz-Lopez, A., 2015: Impact of enhanced ozone deposition and halogen chemistry on tropospheric ozone over the Northern Hemisphere, Environmental Science & Technology, 49(15):9203-9211.
 
-**Internal PRs** [PR#712, PR#784, PR#870](https://github.com/USEPA/CMAQ_Dev/pull/xxx) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#712](https://github.com/USEPA/CMAQ/commit/33a020e2ad4ce8fbf0ce2982e2ab139017afd71f) | [PR#712](https://github.com/USEPA/CMAQ/pull/712)  |
+|[Merge for PR#784](https://github.com/USEPA/CMAQ/commit/c197c5d98b0f3218092a2c2b2050b3b27c95f138) | [PR#784](https://github.com/USEPA/CMAQ/pull/784)  | 
+|[Merge for PR#870](https://github.com/USEPA/CMAQ/commit/b26adbc5c00f1ebd5f2361c13cf82c437bac9ccd) | [PR#870](https://github.com/USEPA/CMAQ/pull/870)  |  
+
 
 ### DMS Chemistry
 
