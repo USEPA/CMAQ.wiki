@@ -14,7 +14,9 @@ The error occurs because SDATE and STIME are uninitialized in sciproc.F and late
 
 **Significance and Impact**: Allows running CCTM for a column domain without unpredictable crashes. Using a column model can speed up developing code or debugging species name-lists and emissions control files.  
 
-**Internal PRs**: [PR#1072](https://github.com/USEPA/CMAQ_Dev/pull/1072)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1072](https://github.com/USEPA/CMAQ/commit/277c01c4b82b86a021949a72b3e387449cf68eda) | [PR#1072](https://github.com/USEPA/CMAQ/pull/1072)  |   
 
 ## Fix bug in ELMO calculation of PMF_OC, PMF_NCOM 
 [Chris Nolte](mailto:nolte.chris@epa.gov), U.S. Environmental Protection Agency  
@@ -25,7 +27,9 @@ The error occurs because SDATE and STIME are uninitialized in sciproc.F and late
 
 **Significance and Impact**: This change affects only PMF_OC and PMF_NCOM in the ELMO/AELMO outputs. There is no change in CONC/ACONC, CGRID, or deposition outputs. If using the default treatment of semivolatile organics, in which POC and PNCOM are mapped to VSVPO1, VSVPO2, VSVPO3, and VIVPO1 (see CMAQ_Control_DESID_<MECH>.nml), then the impact is minimal. However, if using the older method of treating POA as nonvolatile, with POC mapped to APOC and PNCOM mapped to APNCOM, then this bug has a significant impact on PMF_OC and PMF_NCOM.  
   
-**Internal PRs**: [PR#1104](https://github.com/USEPA/CMAQ_Dev/pull/1104)
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1104](https://github.com/USEPA/CMAQ/commit/3857d63aa00c2fbdd8278ccedc2c4986acc24f0e) | [PR#1104](https://github.com/USEPA/CMAQ/pull/1104)  | 
 
 ## Correct calculation of PM1, PM2.5, and PM25to10 as well as speciated NA, K, CA, and MG in ELMO
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -55,7 +59,9 @@ A second correction also fixes a bug in the calculation of the ELMO parameter PM
 
 The mode parameter fix for the calculation of mass with a hard diameter cut-off has important impacts on PM2.5 predictions across the model domain, and the specific impact depends on fraction of the total mass, or speciated mass, that is present in each of the Aitken, Accumulation and Coarse modes. The predictions for fine-mode particulate (PMF) are unaffected as the GET_AERO_INLET routine is not called for these cases. 
 
-**Internal PRs**: [PR#1078](https://github.com/USEPA/CMAQ_Dev/pull/1078)
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1078](https://github.com/USEPA/CMAQ/commit/52a12a0ac08237a871998996873dd57486833891) | [PR#1078](https://github.com/USEPA/CMAQ/pull/1078)  | 
 
 ## Accurate output of gas-phase species in mass units
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -66,7 +72,9 @@ The mode parameter fix for the calculation of mass with a hard diameter cut-off 
 
 **Significance and Impact**: Gas-phase Benzo-a-pyrene was yielding garbage output from ELMO.   
 
-**Internal PRs**: [PR#1008](https://github.com/USEPA/CMAQ_Dev/pull/1008)
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1008](https://github.com/USEPA/CMAQ/commit/f1d6b57dc10c2a02dffc60bd3ace522c40e677b6) | [PR#1008](https://github.com/USEPA/CMAQ/pull/1008)  | 
 
 
 ## Restore accurate timestepping when running with temporally finer MET inputs 
@@ -78,7 +86,9 @@ The mode parameter fix for the calculation of mass with a hard diameter cut-off 
   
 **Significance and Impact**: This model bug fix should be adopted as soon as possible for any user running WRF-CMAQ or using met inputs with time steps not aligned with hourly structure. Simulations for offline CMAQ with hourly met inputs are unaffected.  
 
-**Internal PRs**: [PR#962](https://github.com/USEPA/CMAQ_Dev/pull/962)
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#962](https://github.com/USEPA/CMAQ/commit/a6e2bf20b774467fed85fc82eacd93ff57ef3434) | [PR#962](https://github.com/USEPA/CMAQ/pull/962)  | 
 
 ## Introduction of the Explicit and Lumped air quality Model Output module (ELMO)
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -106,5 +116,9 @@ For each parameter, the subroutine CALC_ELMO is called to lookup the calculation
   
 **Significance and Impact**: There is no quantitative impact on results, but there will be a noticeable positive impact on the time invested in post-processing aggregate PM components and storage volumes required for standard runs. There can be some slight differences realized when one compares quantities averaged online vs. offline. For example, total PM2.5 have some small deviations when it is calculated as the hourly average of the sum of species (online) versus the sum of hourly averaged species (offline).  
 
-
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#639](https://github.com/USEPA/CMAQ/commit/3dc2bb6e3d3041bbbf0729643cc38bb2c52b2e11) | [PR#639](https://github.com/USEPA/CMAQ/pull/639)  | 
+|[Merge for PR#637](https://github.com/USEPA/CMAQ/commit/6bf6a3c367cb5fae088396c879e1c9609766a5dd) | [PR#637](https://github.com/USEPA/CMAQ/pull/637)  | 
+|[Merge for PR#769](https://github.com/USEPA/CMAQ/commit/c5bce3ef77dc54b29bf66046d07f766afc2d9f61) | [PR#769](https://github.com/USEPA/CMAQ/pull/769)  | 
 **Internal PRs**: [PR#639](https://github.com/USEPA/CMAQ_Dev/pull/639), [PR#637](https://github.com/USEPA/CMAQ_Dev/pull/637), [PR#769](https://github.com/USEPA/CMAQ_Dev/pull/769)  
