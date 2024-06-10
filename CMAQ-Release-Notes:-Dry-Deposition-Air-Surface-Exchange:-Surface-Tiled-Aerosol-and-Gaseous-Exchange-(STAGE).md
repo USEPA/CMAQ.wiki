@@ -7,7 +7,10 @@
 **Significance and Impact**: This allows for CMAQ simulations using the STAGE Emersion aerosol dry deposition option when compiled with debug flags. This correction makes relatively small changes in the aerosol dry deposition velocity when the gravitation settling velocity is large. This can result in small changes in the aerosol deposition velocity but has no impact on model evaluations to the precision that is reported in the AMET tool.  
 
 **References**:  NA
-**Internal PRs**: [PR#1102](https://github.com/USEPA/CMAQ_Dev/pull/1102) 
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1102](https://github.com/USEPA/CMAQ/commit/e54d26342569a1811195c4bb4e54579ae0192927) | [PR#1102](https://github.com/USEPA/CMAQ/pull/1102)  |
 
 
 ### STAGE Minor Bugfix
@@ -23,7 +26,10 @@
 **Significance and Impact**: This pull request corrects a units typo in the  CMAQ_Control_STAGE.nml and the FSG diffusive volume for air in the diffusivity calculation. This results in a minor reduction in model estimated O<sub>3</sub> concentrations with the largest reductions (less than 1 ppb) occurring during the summer over forested land cover where the model typically overestimates AQS observed O<sub>3</sub>. The model differences are not likely to impact the general model evaluation.   
 
 **References**:  [EPA Onsite toolbox](https://www3.epa.gov/ceampubl/learn2model/part-two/onsite/ed-background.html)  
-**Internal PRs**: [PR#1070](https://github.com/USEPA/CMAQ_Dev/pull/1070) 
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1070](https://github.com/USEPA/CMAQ/commit/372037a5e32bca159c57fab7703de99c4530f7e3) | [PR#1070](https://github.com/USEPA/CMAQ/pull/1070)  | 
 
 
 ### Land Use and Deposition Species Mapping
@@ -40,7 +46,10 @@ This update to STAGE has three primary parts:
 **Significance and Impact**: Overall, these result in a reduction in model run time, particularly when the MOSAIC option is set, and improved model O3 performance and reduced NH3 error when compared against AMoN observations when using meteorology with MODIS land use. There is little impact on other model species. Land use and species-specific deposition parameters have been aggregated allowing for easier maintenance, improved transparency, and gives the user much more control over the governing deposition processes.
 
 **References**: N/A
-**Internal PRs**: [PR#847](https://github.com/USEPA/CMAQ_Dev/pull/847) 
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#847](https://github.com/USEPA/CMAQ/commit/16f959108268dd2a55e2271a26d5d89a9ec54914) | [PR#847](https://github.com/USEPA/CMAQ/pull/847)  | 
 
 ### Updates to Gaseous and Aerosol Dry Deposition
 [Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
@@ -111,5 +120,7 @@ Massad, R.-S., Nemitz, E., Sutton. M.A., Review and parameterization of bi-direc
 
 Yi, X., Momentum Transfer within Canopies, J. Applied Meteorology and Climatology,47(1), 262-275, https://doi.org/10.1175/2007JAMC1667.1: 2008
 
-**Internal PRs**: [PR#883](https://github.com/USEPA/CMAQ_Dev/pull/883) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#883](https://github.com/USEPA/CMAQ/commit/bdcb56e60ca03248e4782fc296b855e6fdefd7c8) | [PR#883](https://github.com/USEPA/CMAQ/pull/883)  |  
 
