@@ -47,7 +47,7 @@ Allows the CMAQ ISAM model to account for loss of aerosol mass from gravitationa
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#973](https://github.com/USEPA/CMAQ_Dev/commit/3a6ad06d130b6dc81de1cc2ccc8a4ed0da448099) | [PR#973](https://github.com/USEPA/CMAQ_Dev/pull/973)  |
+|[Merge for PR#973](https://github.com/USEPA/CMAQ/commit/3a6ad06d130b6dc81de1cc2ccc8a4ed0da448099) | [PR#973](https://github.com/USEPA/CMAQ/pull/973)  |
 
 
 ## CMAQ-ISAM potential vorticity apportionment  
@@ -63,7 +63,10 @@ Allows the CMAQ ISAM model to account for loss of aerosol mass from gravitationa
     REGION(S)       |EVERYWHERE     
     EMIS STREAM(S)  |PVO3   
 
-**Internal PRs**: [PR#957](https://github.com/USEPA/CMAQ_Dev/pull/957)
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#957](https://github.com/USEPA/CMAQ/commit/bb4ebd757ebbb70f0f5e7ce32db52c716d08fdc8) | [PR#957](https://github.com/USEPA/CMAQ/pull/957)  |
+
 
 ## CMAQ-ISAM version 5.4
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
@@ -107,5 +110,10 @@ The changes here allow for greater ISAM user flexibility. Please, refer to the U
 1. The exact species available per Tagclass depends on the chemical mechanism and the name-lists used.
 
 **Significance and Impact**: Based on the chemical mechanism used, the new tagclasses allow simulating how the emissions source contribute to concentrations and deposition of HAPS in air toxic assessments.
-     
-**Internal PRs**: [PR#922](https://github.com/USEPA/CMAQ_Dev/pull/922), [PR#887](https://github.com/USEPA/CMAQ_Dev/pull/887), [PR#773](https://github.com/USEPA/CMAQ_Dev/pull/773), [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699)     
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#922](https://github.com/USEPA/CMAQ/commit/df82fd1c8381f873d9b56ab74a2af6b9ed4ee61e) | [PR#922](https://github.com/USEPA/CMAQ/pull/922)  |
+|[Merge for PR#887](https://github.com/USEPA/CMAQ/commit/2a64783ac1d0f6dc8ad708920f112c6f2035f8bc) | [PR#887](https://github.com/USEPA/CMAQ/pull/887)  |
+|[Merge for PR#773](https://github.com/USEPA/CMAQ/commit/f36332fdb4986a657acbf5e7b3d9a96d65389253) | [PR#773](https://github.com/USEPA/CMAQ/pull/773)  |
+|[Merge for PR#699](https://github.com/USEPA/CMAQ/commit/9957dc5f89879a0a58dec83685a2629a6c075564) | [PR#699](https://github.com/USEPA/CMAQ/pull/699)  |
