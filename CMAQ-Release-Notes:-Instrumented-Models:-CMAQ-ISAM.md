@@ -10,7 +10,7 @@ Allows the CMAQ ISAM model to account for loss of aerosol mass from gravitationa
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#979](https://github.com/USEPA/CMAQ/commit/c862ad8f561eb14196a6bb81329242940c8e1b8c) | [PR#979](https://github.com/USEPA/CMAQ_Dev/pull/979)  |
+|[Merge for PR#979](https://github.com/USEPA/CMAQ/commit/c862ad8f561eb14196a6bb81329242940c8e1b8c) | [PR#979](https://github.com/USEPA/CMAQ/pull/979)  |
 
 
 ## ISAM Cloud Processing Update
@@ -25,7 +25,7 @@ Allows the CMAQ ISAM model to account for loss of aerosol mass from gravitationa
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1057](https://github.com/USEPA/CMAQ/commit/d026eddeaf7c12c7e0828ce1528878ed794fa93e) | [PR#1057](https://github.com/USEPA/CMAQ_Dev/pull/1057)  |
+|[Merge for PR#1057](https://github.com/USEPA/CMAQ/commit/d026eddeaf7c12c7e0828ce1528878ed794fa93e) | [PR#1057](https://github.com/USEPA/CMAQ/pull/1057)  |
 
 
 ## CMAQ-ISAM Bug Fixes to CMAQ-ISAM released with v5.4 
@@ -45,7 +45,10 @@ Allows the CMAQ ISAM model to account for loss of aerosol mass from gravitationa
 3. The model no longer crashes in debug mode for the TAGCLASSES 'ALL'.   
 4. The changes to ground level production and loss terms may impact a number of tracked CMAQ-ISAM species and TAGCLASSES depending on the case.  
 
-**Internal PRs**: [PR#973](https://github.com/USEPA/CMAQ_Dev/pull/973)
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#973](https://github.com/USEPA/CMAQ_Dev/commit/3a6ad06d130b6dc81de1cc2ccc8a4ed0da448099) | [PR#973](https://github.com/USEPA/CMAQ_Dev/pull/973)  |
+
 
 ## CMAQ-ISAM potential vorticity apportionment  
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
