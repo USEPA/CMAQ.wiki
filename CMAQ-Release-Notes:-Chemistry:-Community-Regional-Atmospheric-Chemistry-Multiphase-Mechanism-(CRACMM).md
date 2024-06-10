@@ -50,7 +50,7 @@ These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chem
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#976](https://github.com/USEPA/CMAQ_Dev/commit/53d0884fc138ab2cb48cf733de961be448b4395d) | [PR#976](https://github.com/USEPA/CMAQ/pull/976)  |
+|[Merge for PR#976](https://github.com/USEPA/CMAQ/commit/53d0884fc138ab2cb48cf733de961be448b4395d) | [PR#976](https://github.com/USEPA/CMAQ/pull/976)  |
 
 
 ### CRACMM DESID Input File Updates 
@@ -63,7 +63,7 @@ These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chem
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#970](https://github.com/USEPA/CMAQ_Dev/commit/17ce8e23b04ddec4fcf32dd20b55d5c8902d6c29) | [PR#970](https://github.com/USEPA/CMAQ/pull/970)  |
+|[Merge for PR#970](https://github.com/USEPA/CMAQ/commit/17ce8e23b04ddec4fcf32dd20b55d5c8902d6c29) | [PR#970](https://github.com/USEPA/CMAQ/pull/970)  |
 
 ### The Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM) Version 1.0
 [Havala O. T. Pye](mailto:pye.havala@epa.gov), U.S. Environmental Protection Agency  
@@ -86,5 +86,5 @@ Supporting data for CRACMM, including information on how to map emissions to the
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#908](https://github.com/USEPA/CMAQ_Dev/commit/7ea4c901f754376ccdb1ad8b0b82c4a5efd3a6ba) | [PR#908](https://github.com/USEPA/CMAQ/pull/908)  |
+|[Merge for PR#908](https://github.com/USEPA/CMAQ/commit/7ea4c901f754376ccdb1ad8b0b82c4a5efd3a6ba) | [PR#908](https://github.com/USEPA/CMAQ/pull/908)  |
 
