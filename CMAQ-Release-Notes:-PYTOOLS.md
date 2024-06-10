@@ -14,7 +14,9 @@
 [DESID Tutorial](https://github.com/USEPA/CMAQ_Dev/blob/research/DOCS/Users_Guide/Tutorials/CMAQ_UG_tutorial_emissions.md)  
 [ISAM Tutorial](https://github.com/USEPA/CMAQ_Dev/blob/research/DOCS/Users_Guide/Tutorials/CMAQ_UG_tutorial_ISAM.md)  
 
-**Internal PRs**: [PR#904](https://github.com/USEPA/CMAQ_Dev/pull/904) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#904](https://github.com/USEPA/CMAQ/commit/cff875c350f99422bc56d43367762516aa15aa14) | [PR#904](https://github.com/USEPA/CMAQ/pull/904)  | 
 
 ## [DMSCHLO: Augment the Standard Ocean File for Marine Chemistry](https://github.com/USEPA/CMAQ/blob/main/PYTOOLS/dmschlo/README.md)
 [Barron Henderson](mailto:henderson.barron@epa.gov), U.S. Environmental Protection Agency  
@@ -25,7 +27,9 @@
 
 **Significance and Impact**: No impact on core model results. The significance of this tool is to provide an easy to use tool in which to augment the standard "Ocean" file for use with CCTM.  See the [Ocean File Tutorial](https://github.com/USEPA/CMAQ/blob/main/DOCS/Users_Guide/Tutorials/CMAQ_UG_tutorial_oceanfile.md) for further information.  
 
-**Internal PRs**: [PR#903](https://github.com/USEPA/CMAQ_Dev/pull/903) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#903](https://github.com/USEPA/CMAQ/commit/7e91d013bf75699783bb03773d5e9da2fb66b99f) | [PR#903](https://github.com/USEPA/CMAQ/pull/903)  | 
 
 
 
