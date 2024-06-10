@@ -8,7 +8,10 @@ Allows the CMAQ ISAM model to account for loss of aerosol mass from gravitationa
 
 **Significance and Impact**: The changes improves ISAM predictions for aerosol contributions for source sectors so the sum over source sectors better agrees with the concentrations. The improvements are strongest for coarse aerosols species that do not have complex aerosol chemistry. Aerosol species representing toxic metals belong to this category. Improvement was also noticed in accumulation and coarse modes for sulfate. However, the Normalized Mean Bias shifted from negative to positive in the accumulation modes for toxic metals but remained less than one precent.  
 
-**Internal PRs**: [PR#979](https://github.com/USEPA/CMAQ_Dev/pull/979)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#979](https://github.com/USEPA/CMAQ/commit/c862ad8f561eb14196a6bb81329242940c8e1b8c) | [PR#979](https://github.com/USEPA/CMAQ_Dev/pull/979)  |
+
 
 ## ISAM Cloud Processing Update
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
