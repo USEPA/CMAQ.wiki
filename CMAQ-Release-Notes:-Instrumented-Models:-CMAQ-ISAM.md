@@ -22,7 +22,11 @@ Allows the CMAQ ISAM model to account for loss of aerosol mass from gravitationa
 
 **Significance and Impact**: Some instabilities in the ISAM results can manifest as a results of how mass is distributed between tags immediately after cloud chemistry processing. ISAM output files will also have not-zero values during the first output timestep.  
 
-**Internal PRs**: [PR#1057](https://github.com/USEPA/CMAQ_Dev/pull/1057)
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1057](https://github.com/USEPA/CMAQ/commit/d026eddeaf7c12c7e0828ce1528878ed794fa93e) | [PR#1057](https://github.com/USEPA/CMAQ_Dev/pull/1057)  |
+
 
 ## CMAQ-ISAM Bug Fixes to CMAQ-ISAM released with v5.4 
 [Sergey L. Napelenok](mailto:contact.email@epa.gov), U.S. Environmental Protection Agency  
