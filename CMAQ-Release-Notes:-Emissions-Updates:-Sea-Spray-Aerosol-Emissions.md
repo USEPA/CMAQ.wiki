@@ -1,1 +1,1 @@
-No changes were made to Sea Spray Emissions in CMAQv5.4.
+No changes were made to Sea Spray Emissions in CMAQv5.5.
