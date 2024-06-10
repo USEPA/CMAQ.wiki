@@ -15,7 +15,9 @@ Several issues with emissions diagnostics were identified by internal developers
 
 **Significance and Impact**: These updates improve consistency among diagnostic output files and improve readability of the log files. 
  
-**Internal PRs**: [PR#1077](https://github.com/USEPA/CMAQ_Dev/pull/1077)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1077](https://github.com/USEPA/CMAQ/commit/1eef012a93faf0f7f9b523fede916fb5cd890fef) | [PR#1077](https://github.com/USEPA/CMAQ/pull/1077)  |  
 
 ## Add precision to timing metrics in logfiles
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -26,7 +28,9 @@ Several issues with emissions diagnostics were identified by internal developers
 
 **Significance and Impact**: At high computational efficiency, the default precision provided for the timing metrics in the logfile was yielding 0.0 for some processes. When aggregated, this underestimates the time taken by these processes.  
  
-**Internal PRs**: [961](https://github.com/USEPA/CMAQ_Dev/pull/961)
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#961](https://github.com/USEPA/CMAQ/commit/cf37d49e144b3aed1380c6a74f404063f5e047bf) | [PR#961](https://github.com/USEPA/CMAQ/pull/961)  | 
 
 ## Improvement of Logfile output and error reporting
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -40,4 +44,8 @@ Several issues with emissions diagnostics were identified by internal developers
   
 **Significance and Impact**: No impact on results for the cases tested.  
 
-**Internal PRs**: [PR#639](https://github.com/USEPA/CMAQ_Dev/pull/639), [PR#637](https://github.com/USEPA/CMAQ_Dev/pull/637), [PR#769](https://github.com/USEPA/CMAQ_Dev/pull/769)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#639](https://github.com/USEPA/CMAQ/commit/3dc2bb6e3d3041bbbf0729643cc38bb2c52b2e11) | [PR#639](https://github.com/USEPA/CMAQ/pull/639)  | 
+|[Merge for PR#637](https://github.com/USEPA/CMAQ/commit/6bf6a3c367cb5fae088396c879e1c9609766a5dd) | [PR#637](https://github.com/USEPA/CMAQ/pull/637)  | 
+|[Merge for PR#769](https://github.com/USEPA/CMAQ/commit/c5bce3ef77dc54b29bf66046d07f766afc2d9f61) | [PR#769](https://github.com/USEPA/CMAQ/pull/769)  | 
