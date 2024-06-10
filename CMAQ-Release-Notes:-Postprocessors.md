@@ -21,7 +21,9 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 **Significance and Impact**: Prevents Errors in Results from Postprocessing by COMBINE  
    
 **References**: N/A  
-**Internal PRs**: [PR#1091](https://github.com/USEPA/CMAQ_Dev/pull/1091) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1091](https://github.com/USEPA/CMAQ/commit/b4ff5c9631caa1361593656c38b70715211e11f7) | [PR#1091](https://github.com/USEPA/CMAQ/pull/1091)  |  
 
 ### Corrected Deposition Species Definition (SpecDef_Dep) files for missing nitrogen species
 [Jesse Bash](mailto:Bash.Jesse@epa.gov), U.S. Environmental Protection Agency  
@@ -36,7 +38,9 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 **Significance and Impact**: This does not change model results and only modifies post processing. The impact on post processed wet deposition results are minimal. The omissions from the dry deposition variables can amount to about a 1% increase in the post processed results. However, the largest increases are in remote vegetated and coastal areas which tend to be more sensitive to nitrogen loading.  
    
 **References**: N/A  
-**Internal PRs**: [PR#1063](https://github.com/USEPA/CMAQ_Dev/pull/1063) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1063](https://github.com/USEPA/CMAQ/commit/24c0840315978f94541d8b6288163e7a54c8694d) | [PR#1063](https://github.com/USEPA/CMAQ/pull/1063)  | 
 
 ### CRACMM SpecDef Deposition Updates for HNO4 and CLNO2
 [Havala Pye](mailto:Pye.Havala@epa.gov), U.S. Environmental Protection Agency  
@@ -45,7 +49,9 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 **Description**: Removes any formulas that include "CLNO2", CRACMM does not have "CLNO2". Fixes any formulas that contain "PNA", which is named "HNO4" in CRACMM.   
 **Significance and Impact**: Enables automated post processing of deposition via combine. Does not affect model results.    
 **References**: N/A  
-**Internal PRs**: [PR#966](https://github.com/USEPA/CMAQ_Dev/pull/966) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#966](https://github.com/USEPA/CMAQ/commit/1433cdb44cdc64b4f8209cf388c034510b18856e) | [PR#966](https://github.com/USEPA/CMAQ/pull/966)  |  
 
 ## [hr2day](https://github.com/USEPA/CMAQ/tree/main/POST/hr2day)
 ### Updating tz.csv to Natural Earth  
@@ -66,7 +72,9 @@ A new tz.csv file was created from the Natural Earth 10m time zone shapefile (v4
 **References**:  
 [1] http://efele.net/maps/tz/world/  
 [2] https://www.naturalearthdata.com/downloads/10m-cultural-vectors/timezones/  
-**Internal PRs**: [PR#1017](https://github.com/USEPA/CMAQ_Dev/pull/1017) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1017](https://github.com/USEPA/CMAQ/commit/d7d24f8f2ca536353fc9983fd4301319da8fbead) | [PR#1017](https://github.com/USEPA/CMAQ/pull/1017)  |   
 
 ### Clarification of W126 Daily Index Computation and Minor Code Corrections
 [Christian Hogrefe](mailto:hogrefe.christian@epa.gov), U.S. Environmental Protection Agency  
@@ -75,7 +83,9 @@ A new tz.csv file was created from the Natural Earth 10m time zone shapefile (v4
 **Description**: Updated the README and inline code documentation to clarify that the W126 option computes the W126 daily index value as a weighted average of ozone concentrations between 8am & 7pm and that these daily index values are only an intermediate step in computing the W126 metric for secondary ozone standard analyses. These daily index values can then be used to calculate annual W126 values for the secondary ozone standard by using different tools to first compute 3-month sums of daily W126 index values and then determine the consecutive three month period with the largest 3-month sum of daily W126 values. There were also minor code corrections that fixed two issues that may have caused problems for certain compilers in debug mode but did not affect the results of the computations in the tests conducted.   
 **Significance and Impact**: No impact on results for the cases tested.  
 **References**: N/A  
-**Internal PRs**: [PR#859](https://github.com/USEPA/CMAQ_Dev/pull/859) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#859](https://github.com/USEPA/CMAQ/commit/3fbf66df2a123de5d4cc4c75352c08016a1123d2) | [PR#859](https://github.com/USEPA/CMAQ/pull/859)  |    
 
 ## [sitecmp](https://github.com/USEPA/CMAQ/tree/main/POST/sitecmp)
  No changes were made to this tool in CMAQv5.4.
