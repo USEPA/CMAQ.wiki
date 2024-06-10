@@ -12,7 +12,10 @@ This code update simplifies the unit conversions in cldproc and the mapping of w
 
 **Significance and Impact**: This code update is designed to improve the transparency and flexibility of mapping, speciation, and instrumentation within the cloud chemistry/removal processor.  
 
-**Internal PRs**: [PR#651](https://github.com/USEPA/CMAQ_Dev/pull/651)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#651](https://github.com/USEPA/CMAQ/commit/cd7b0e8939552ca8056e348fc3758513280cc095) | [PR#651](https://github.com/USEPA/CMAQ/pull/651)  |
+  
 
 ### Bug fix for AE2AQ surrogates and redistribution of aerosol species after cloud processing 
 [Kathleen Fahey](mailto:fahey.kathleen@epa.gov), U.S. Environmental Protection Agency    
@@ -29,4 +32,6 @@ These updates correct the in-cloud treatment and post-cloud redistribution of in
 
 **References**: N/A
 
-**Internal PRs**: [PR#976](https://github.com/USEPA/CMAQ_Dev/pull/976)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#976](https://github.com/USEPA/CMAQ/commit/53d0884fc138ab2cb48cf733de961be448b4395d) | [PR#976](https://github.com/USEPA/CMAQ/pull/976)  | 
