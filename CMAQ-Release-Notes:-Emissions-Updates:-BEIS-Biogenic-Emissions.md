@@ -49,4 +49,6 @@ Wilson, Barry Tyler; Lister, Andrew J.; Riemann, Rachel I.; Griffith, Douglas M.
  
 Wilson, Barry Tyler; Woodall, Christopher W.; Griffith, Douglas M. 2013b. Forest carbon stocks of the contiguous United States (2000-2009). Newtown Square, PA: U.S. Department of Agriculture, Forest Service, Northern Research Station. https://doi.org/10.2737/RDS-2013-0004
 
-**Internal PRs** [PR #868](https://github.com/USEPA/CMAQ_Dev/pull/868)
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#868](https://github.com/USEPA/CMAQ/commit/e5af32542cf7f60e16620857d1a20f85c0049528) | [PR#868](https://github.com/USEPA/CMAQ/pull/868)  | 
