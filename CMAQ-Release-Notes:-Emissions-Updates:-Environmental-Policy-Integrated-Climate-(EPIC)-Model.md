@@ -6,4 +6,6 @@
 
 **Significance and Impact**: Allows the user to run CCTM with bidirectional NH3 exchange with debug flags when EPIC data contains NaNs. Model runtime and results are unchanged. The FORTRAN 2003 IEEE arithmetic intrinsic functions are included in Intel 16+, PGI 16+ and GCC 5+ compiler versions.
 
-**Internal PRs**: [PR #1036](https://github.com/USEPA/CMAQ_Dev/pull/1036)
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1036](https://github.com/USEPA/CMAQ/commit/68377cdbc6fcd4d4e8d0cb94e448fcb60b048fd7) | [PR#1036](https://github.com/USEPA/CMAQ/pull/1036)  |
