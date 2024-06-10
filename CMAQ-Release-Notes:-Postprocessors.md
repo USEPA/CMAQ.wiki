@@ -99,7 +99,9 @@ A new tz.csv file was created from the Natural Earth 10m time zone shapefile (v4
 **Significance and Impact**:
 There is no impact on results for stations with IDs not exceeding 9 characters. When the previous code encountered a station ID with more than 9 characters, each such site was processed and written out 24 times per day (rather than just once), and the observed daily metrics were missing for each of these 24 output records per day. The modeled daily metrics were correct and repeated for each of the 24 output records written for each day. Due to this 24-fold repetition of matched records for each day in such cases, the output files created with the previous code were substantially larger than they should have been, and they also contained no valid observed metrics at such stations. The updated code corrects this behavior.  
 **References**: N/A  
-**Internal PRs**: [PR#967](https://github.com/USEPA/CMAQ_Dev/pull/987)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#987](https://github.com/USEPA/CMAQ/commit/8d67a79d9cfd45bf421fcc864f3c0c70960df17b) | [PR#987](https://github.com/USEPA/CMAQ/pull/987)  |    
 
 ## Removal of appendwrf, bldoverlay and blockextract  
 **Type of update**: Model Clean-up  
