@@ -21,7 +21,11 @@ Jacobson, M.Z. (1993). SMVGEAR (Version II) [Source Code], U.S. Copyright Office
 Jacobson, M.Z. and Turco, R.P (1994). SMVGEAR: A sparse-matrix, vectorized gear code for atmospheric models. Atmospheric Environment 28(2), 273-284 pp.  
 Jacobson, M.Z. (1998). Improvement of SMVGEAR II on vector and scalar machines through absolute error tolerance control. Atmospheric Environment 32(4), 791-796 pp.
 
-**Internal PRs**: [PR#954](https://github.com/USEPA/CMAQ_Dev/pull/954)
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#954](https://github.com/USEPA/CMAQ/commit/defef195f15d828cdf47d222866f79b855684361) | [PR#954](https://github.com/USEPA/CMAQ/pull/954)  | 
+
+
 ### EBI Solver Update
 
 [Golam Sarwar](mailto:sarwar.golam@epa.gov), U.S. Environmental Protection Agency  
@@ -57,4 +61,6 @@ Figure 1: Impact of updated convergence criteria in EBI solver on predicted ozon
 
 **References**: N/A  
 
-**Internal PRs** [PR#782](https://github.com/USEPA/CMAQ_Dev/pull/782) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#782](https://github.com/USEPA/CMAQ/commit/e8f37b49d3f67023b874d4cd5d299d9dfd4345e0) | [PR#782](https://github.com/USEPA/CMAQ/pull/782)  | 
