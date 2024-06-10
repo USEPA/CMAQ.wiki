@@ -5,4 +5,7 @@
 **Description**: The environment variable `VDIFF_DIAG_FILE` is supposed to control whether the CCTM outputs the vertical diffusion diagnostic file `CTM_VDIFF_DIAG`, and if gravitational settling is being used, additionally the `CTM_VSED_DIAG` file. However, there was a bug that prevented these diagnostic files from being written even if the user requested these outputs in the run script.   
 **Significance and Impact**: No change to model calculation. Allows for outputting vertical diffusion and gravitational settling diagnostic files.    
 **References**: N/A  
-**Internal PRs**: [PR#1016](https://github.com/USEPA/CMAQ_Dev/pull/1016)
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1016](https://github.com/USEPA/CMAQ/commit/eddb4a71ce8e46b509d973462696c9fd8cea7ede) | [PR#1016](https://github.com/USEPA/CMAQ/pull/1016)  |
