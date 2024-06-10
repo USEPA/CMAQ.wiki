@@ -15,4 +15,9 @@
 
 **Significance and Impact**: Users can selectively model a wide range of Hazardous Air Pollutants based on the r5 version of the carbon bond 6 mechanisms in CMAQ 5.4.
 
-**Internal PRs**: [PR#887](https://github.com/USEPA/CMAQ_Dev/pull/887), [PR#731](https://github.com/USEPA/CMAQ_Dev/pull/731), [PR#722](https://github.com/USEPA/CMAQ_Dev/pull/722), [PR#887](https://github.com/USEPA/CMAQ_Dev/pull/887), [PR#684](https://github.com/USEPA/CMAQ_Dev/pull/684)
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#887](https://github.com/USEPA/CMAQ/commit/2a64783ac1d0f6dc8ad708920f112c6f2035f8bc) | [PR#887](https://github.com/USEPA/CMAQ/pull/887)  |
+|[Merge for PR#731](https://github.com/USEPA/CMAQ/commit/deb5b42cdd0041549a4aa5b8e6d069f2b75c203d) | [PR#731](https://github.com/USEPA/CMAQ/pull/731)  |
+|[Merge for PR#722](https://github.com/USEPA/CMAQ/commit/fefb235c2c3808284a9364b59c2f7d6ef659b5f8) | [PR#722](https://github.com/USEPA/CMAQ/pull/722)  |
+|[Merge for PR#684](https://github.com/USEPA/CMAQ/commit/2c24787922277311d113815f9073296a4623bc77) | [PR#684](https://github.com/USEPA/CMAQ/pull/684)  |
