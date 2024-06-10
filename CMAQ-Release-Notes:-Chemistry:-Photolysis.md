@@ -7,7 +7,10 @@
 
 **Significance and Impact**: The pull request restores a supported option for building CCTM in the CMAQ version 5.5.
 
-**Internal PRs**: [PR#1054](https://github.com/USEPA/CMAQ_Dev/pull/1054)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1054](https://github.com/USEPA/CMAQ/commit/93df9b26e93c61e72b974589a27798468b997af7) | [PR#1054](https://github.com/USEPA/CMAQ/pull/1054)  | 
+ 
 
 ### Calculating of Photolysis Frequencies: New Method for Aerosol Optical Properties  
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency    
@@ -27,7 +30,9 @@ Andrews, E., Ogren, J. A., Kinne, S., and Samset, B.: Comparison of AOD, AAOD an
 
 Fast, J. D., Gustafson Jr., W. I., Easter, R. C., Zaveri, R. A., Barnard, J. C., Chapman, E. G., Grell, G. A. and Peckham, S. E. Evolution of ozone, particulates, and aerosol direct radiative forcing in the vicinity of Houston using a fully coupled meteorology-chemistry-aerosol model, J. Geophys. Res., 111, D21305, [https://doi.org/10.1029/2005JD00672](https://doi.org/10.1029/2005JD006721), 2006.
 
-**Internal PRs**: [PR#1034](https://github.com/USEPA/CMAQ_Dev/pull/1034)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1034](https://github.com/USEPA/CMAQ/commit/8dbab2dd301bbc148c707ed0b1659df2b3c6e850) | [PR#1034](https://github.com/USEPA/CMAQ/pull/1034)  |  
 
 ### Correct sub-grid cloud effect on in-line photolysis frequencies
 [[William T. Hutzell](mailto:hutzell.bill@epa.gov)], U.S. Environmental Protection Agency    
@@ -39,4 +44,6 @@ Fast, J. D., Gustafson Jr., W. I., Easter, R. C., Zaveri, R. A., Barnard, J. C.,
 **Significance and Impact**: Over the hemispheric domain using the cb6r5m_ae7_aq mechanism, a simulation from June 21 to July 1, 2018 show daily ozone concentrations change plus or minus several ppb at the surface on July 1<sup>st</sup>. The large changes were increases over central Asia.   
 Over the 12US1 domain, simulations covered the same period and used boundary conditions from the corrected hemispheric simulations. The code correction predominately decreased daily ozone at the surface on  July 1<sup>st</sup> by several. The large decreases occurred over the southwestern US. The updated boundary conditions appear the likely cause for largest ozone decreases because they did not occur when using uncorrected boundary conditions.    
 
-**Internal PRs**: [PR#1045](https://github.com/USEPA/CMAQ_Dev/pull/1045)  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1045](https://github.com/USEPA/CMAQ/commit/7a31e6c4dd12a45b8aebcc941ab784ca83e6603a) | [PR#1045](https://github.com/USEPA/CMAQ/pull/1045)  |   
