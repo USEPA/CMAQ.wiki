@@ -23,7 +23,10 @@ Gives more accurate NH3 dry dep flux estimate.
 </table>
 
 **References**: N/A  
-**Internal PRs**: [PR#1073](https://github.com/USEPA/CMAQ_Dev/pull/1073) 
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1073](https://github.com/USEPA/CMAQ/commit/c58dbf7b0f60d4bd04188205236e664fab7902cd) | [PR#1073](https://github.com/USEPA/CMAQ/pull/1073)  |
 
 
 
@@ -39,4 +42,6 @@ The most significant effect of the new model is to increase the mass dry deposit
 **References**: 
 Pleim, J. E., Ran, L., Saylor, R. D., Willison, J., & Binkowski, F. S. (2022). A new aerosol dry deposition model for air quality and climate modeling. Journal of Advances in Modeling Earth Systems, 14, e2022MS003050. [https://doi. org/10.1029/2022MS003050](https://doi.%20org/10.1029/2022MS003050)
 
-**Internal PRs**: [PR#842](https://github.com/USEPA/CMAQ_Dev/pull/842) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#842](https://github.com/USEPA/CMAQ/commit/289701974ba9610cf92043e9f223fbbf0f888bbd) | [PR#842](https://github.com/USEPA/CMAQ/pull/842)  |
