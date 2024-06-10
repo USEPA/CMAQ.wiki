@@ -13,8 +13,12 @@ The update is needed for any runs performed with GEOSChem boundary conditions, e
 
 There is no impact on simulations run with Hemispheric CMAQ boundary conditions, which include particle number and surface are variables on the boundary condition input files.
   
-**References**: N/A  
-**Internal PRs**: [PR#1080](https://github.com/USEPA/CMAQ_Dev/pull/1080)  
+**References**: N/A 
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1080](https://github.com/USEPA/CMAQ/commit/5638ccd750eb63e48664a53d7fe8a14c2a410e58) | [PR#1080](https://github.com/USEPA/CMAQ/pull/1080)  | 
+  
 
 ### Two-Moment Option for Particle Coagulation
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -30,7 +34,9 @@ Minimal change to PM concentration predictions or code structure. Non-negligible
 **References**:  
 Whitby, McMurry, Shankar, and Binkowski. Modal Aerosol Dynamics Modeling, Report to the Atmospheric Research and Exposure Assessment Laboratory, US EPA, 1991.
 
-**Internal PRs** [PR#879](https://github.com/USEPA/CMAQ_Dev/pull/879) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#879](https://github.com/USEPA/CMAQ/commit/ae76f45de41c78bdd76afd65187b3f900f606c8a) | [PR#879](https://github.com/USEPA/CMAQ/pull/879)  |  
 
 ### Sulfuric Acid Conservation in VOLINORG
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -69,7 +75,9 @@ Deprecated variables including AVISDIAG, ZERO_PCSOA and AOD are also removed sin
 Impact on surface concentrations and domain-wide budget were assessed for a July 2016 case. Average PM2.5 surface concentrations changed by less than 0.025 ug m-3. Average Accumulation and Aitken mode diameters changed by less than 2.5 nm.
 
 **References**: N/A
-**Internal PRs** [PR#874](https://github.com/USEPA/CMAQ_Dev/pull/874) 
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#874](https://github.com/USEPA/CMAQ/commit/c6bb6fe9d84fc4d6cd277c761715a83031ac5611) | [PR#874](https://github.com/USEPA/CMAQ/pull/874)  |  
 
 ### Reclassify all SOA species as 'dry' aerosol
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -85,7 +93,10 @@ This PR builds on top of PR #874 by using the improved IC/BC size distribution c
 Modest decreases to organic aerosol concentrations throughout the US domain for a July 1-31, 2016 case. Some reductions in bias, but changes are not very large.
 
 **References**: N/A
-**Internal PRs**: [PR#890](https://github.com/USEPA/CMAQ_Dev/pull/890) 
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#890](https://github.com/USEPA/CMAQ/commit/d5bdbad4e83e945533b851ab74dfef6b59b366a7) | [PR#890](https://github.com/USEPA/CMAQ/pull/890)  |
 
 ### Simplify Aerosol Chemical Namelist
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -101,4 +112,7 @@ Code has also been added to chemmech to process the new namelist format correctl
 No impact on predictions should be observed.
 
 **References**: N/A  
-**Internal PRs**: [PR#885](https://github.com/USEPA/CMAQ_Dev/pull/885) 
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#885](https://github.com/USEPA/CMAQ/commit/0012539ab2c4927ed6fb28107d71c505bb1a9fe1) | [PR#885](https://github.com/USEPA/CMAQ/pull/885)  |
