@@ -6,8 +6,10 @@
 
 **Significance and Impact:**  The change allows running CCTM with gcc 6.1 compiler where CORE_SHELL_OPTICS is set to True. Using the intel 18.0, tests showed the change does not alter model predictions over the 2018 12NE3 and 2015 HEMI domains.  
  
-**References**: N/A  
-**Internal PRs**: [PR#1021](https://github.com/USEPA/CMAQ_Dev/pull/1021)    
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#1021](https://github.com/USEPA/CMAQ/commit/ef4565bc785ccd5367311e429a49b7b3ccd54ded) | [PR#1021](https://github.com/USEPA/CMAQ/pull/1021)  | 
+    
 
 ## New WRF-CMAQ model using WRFv4.4 and CMAQv5.4
 [David Wong](mailto:wong.david-c@epa.gov), U.S. Environmental Protection Agency  
@@ -52,5 +54,8 @@ Similarly the last block of code in the feedback_read subroutine suffers a simil
 
 **Significance and Impact**: The bug impacts the WRF-CMAQ coupled system in the CMAQv5.3 release series (v5.3, v5.3.1, v5.3.2, v5.3.3) when running with short wave radiative feedback. The bug was not present in prior WRF-CMAQ versions.  The bugfix in CMAQv5.4 now correctly captures the variations in the aerosol optical properties and consequently the direct feedback effects through all layers.
  
-**References**: N/A  
-**Internal PRs**: [PR 951](https://github.com/USEPA/CMAQ_Dev/pull/951)
+**References**: N/A
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#951](https://github.com/USEPA/CMAQ_Dev/commit/50cf578877c377fb00c74619e60ae511ab14dd3e) | [PR#951](https://github.com/USEPA/CMAQ/pull/951)  |   
