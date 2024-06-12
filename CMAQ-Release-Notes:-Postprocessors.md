@@ -19,8 +19,7 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 ````     
 
 **Significance and Impact**: Prevents Errors in Results from Postprocessing by COMBINE  
-   
-**References**: N/A  
+
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#1091](https://github.com/USEPA/CMAQ/commit/b4ff5c9631caa1361593656c38b70715211e11f7) | [PR#1091](https://github.com/USEPA/CMAQ/pull/1091)  |  
@@ -36,8 +35,7 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 4. PANT was not added to the organic N deposition 
 
 **Significance and Impact**: This does not change model results and only modifies post processing. The impact on post processed wet deposition results are minimal. The omissions from the dry deposition variables can amount to about a 1% increase in the post processed results. However, the largest increases are in remote vegetated and coastal areas which tend to be more sensitive to nitrogen loading.  
-   
-**References**: N/A  
+
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#1063](https://github.com/USEPA/CMAQ/commit/24c0840315978f94541d8b6288163e7a54c8694d) | [PR#1063](https://github.com/USEPA/CMAQ/pull/1063)  | 
@@ -48,7 +46,7 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 **Release Version/Date**: CMAQv5.5  
 **Description**: Removes any formulas that include "CLNO2", CRACMM does not have "CLNO2". Fixes any formulas that contain "PNA", which is named "HNO4" in CRACMM.   
 **Significance and Impact**: Enables automated post processing of deposition via combine. Does not affect model results.    
-**References**: N/A  
+
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#966](https://github.com/USEPA/CMAQ/commit/1433cdb44cdc64b4f8209cf388c034510b18856e) | [PR#966](https://github.com/USEPA/CMAQ/pull/966)  |  
@@ -82,7 +80,7 @@ A new tz.csv file was created from the Natural Earth 10m time zone shapefile (v4
 **Release Version/Date**: CMAQv5.4  
 **Description**: Updated the README and inline code documentation to clarify that the W126 option computes the W126 daily index value as a weighted average of ozone concentrations between 8am & 7pm and that these daily index values are only an intermediate step in computing the W126 metric for secondary ozone standard analyses. These daily index values can then be used to calculate annual W126 values for the secondary ozone standard by using different tools to first compute 3-month sums of daily W126 index values and then determine the consecutive three month period with the largest 3-month sum of daily W126 values. There were also minor code corrections that fixed two issues that may have caused problems for certain compilers in debug mode but did not affect the results of the computations in the tests conducted.   
 **Significance and Impact**: No impact on results for the cases tested.  
-**References**: N/A  
+
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#859](https://github.com/USEPA/CMAQ/commit/3fbf66df2a123de5d4cc4c75352c08016a1123d2) | [PR#859](https://github.com/USEPA/CMAQ/pull/859)  |    
@@ -98,7 +96,7 @@ A new tz.csv file was created from the Natural Earth 10m time zone shapefile (v4
 **Description**: The previous version of sitecmp_dailyo3 code imposed a maximum station ID character limit of 9. While sufficient for all observational networks previously processed through sitecmp_dailyo3, this constraint caused problems when processing emerging networks with hourly data which had station IDs exceeding that limit. The increase of the maximum station ID length to 20 remedies this problem and makes the limit consistent with the one being used in sitecmp.    
 **Significance and Impact**:
 There is no impact on results for stations with IDs not exceeding 9 characters. When the previous code encountered a station ID with more than 9 characters, each such site was processed and written out 24 times per day (rather than just once), and the observed daily metrics were missing for each of these 24 output records per day. The modeled daily metrics were correct and repeated for each of the 24 output records written for each day. Due to this 24-fold repetition of matched records for each day in such cases, the output files created with the previous code were substantially larger than they should have been, and they also contained no valid observed metrics at such stations. The updated code corrects this behavior.  
-**References**: N/A  
+ 
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#987](https://github.com/USEPA/CMAQ/commit/8d67a79d9cfd45bf421fcc864f3c0c70960df17b) | [PR#987](https://github.com/USEPA/CMAQ/pull/987)  |    
