@@ -19,7 +19,6 @@ The following plot summarizes the impact of the remaining changes above:
 
 Again, note, in the image above, the impacts of changing windblown dust input data from BELD to MCIP/WRF is not shown, but was not found to be a large contributor to the changes seen. As can be seen the largest change on modeled windblown dust is a result of the bug fix that was causing low erodibility values. 
 
-**References**: N/A
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#877](https://github.com/USEPA/CMAQ/commit/632673aa0abc81a4f88223e67744a3744174708d) | [PR#877](https://github.com/USEPA/CMAQ/pull/877)  |
