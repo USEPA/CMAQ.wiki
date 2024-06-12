@@ -58,9 +58,6 @@ Model with updated convergence criteria has only small impacts on model results.
 
 Figure 1: Impact of updated convergence criteria in EBI solver on predicted ozone
 
-
-**References**: N/A  
-
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#782](https://github.com/USEPA/CMAQ/commit/e8f37b49d3f67023b874d4cd5d299d9dfd4345e0) | [PR#782](https://github.com/USEPA/CMAQ/pull/782)  | 
