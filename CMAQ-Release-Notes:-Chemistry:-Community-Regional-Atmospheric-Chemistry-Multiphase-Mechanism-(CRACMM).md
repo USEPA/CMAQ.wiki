@@ -29,8 +29,6 @@ The following fixes have also been implemented for CRACMM1 biogenic emissions us
 **Significance and Impact**:  
 These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chemical mechanisms and the MEGAN biogenic emissions model. Applications using BEIS or using any other chemical mechanism are not impacted.
 
-**References**: N/A
-
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#1095](https://github.com/USEPA/CMAQ/commit/5c9f5441b24efd94ad6be5ad939c5f6fc8af2980) | [PR#1095](https://github.com/USEPA/CMAQ/pull/1095)  | 
@@ -46,8 +44,6 @@ A typo in the rate of sulfate catalyzed IEPOX where the nucleophile was HSO4 has
 **Significance and Impact**:  
 These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chemical mechanisms. The impact of this fix is to increase sulfate (as less sulfate is taken up as organosulfate) and to decrease organic aerosol.
 
-**References**: N/A
-
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#976](https://github.com/USEPA/CMAQ/commit/53d0884fc138ab2cb48cf733de961be448b4395d) | [PR#976](https://github.com/USEPA/CMAQ/pull/976)  |
@@ -59,7 +55,6 @@ These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chem
 **Release Version/Date**: CMAQv5.5  
 **Description**: Added ROC-ALK series of "Emission Surrogates" to ensure emission input files with and without the "ALK" identifier are processed/emitted.  
 **Significance and Impact**: Impacts results (SOA and PM2.5 predictions) if emissions were prepared using ROC-ALK species names. This fix is needed to propagate ROC-ALK emissions to the proper model species. Users should check at least one processor log to ensure emissions were properly mapped. Depending on the emission preparation method, ROC-ALK may or may not be populated. Newer versions of emissions prepared with gspro files created by [S2S-Tool](https://github.com/USEPA/S2S-Tool) are more likely to use consistent names.  
-**References**: N/A  
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
