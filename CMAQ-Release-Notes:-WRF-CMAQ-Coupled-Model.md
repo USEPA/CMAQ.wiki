@@ -37,7 +37,6 @@ A complete step by step build process and run instructions are provided in the [
 
 **Significance and Impact**  This simplifies the WRF-CMAQ coupled model construction process and lets users have choices to build the coupled model with a desirable version of WRF and CMAQ.
  
-**References**: N/A  
 **Internal PRs**: N/A
 
 ## WRF-CMAQ model Aerosol Feedback Bugfix
@@ -53,8 +52,6 @@ Similarly the last block of code in the feedback_read subroutine suffers a simil
 **Additional information on the bug and the code fix is posted on the [CMAS User Forum](https://forum.cmascenter.org/t/important-note-wrf-cmaq-coupled-model-bug/3617).**
 
 **Significance and Impact**: The bug impacts the WRF-CMAQ coupled system in the CMAQv5.3 release series (v5.3, v5.3.1, v5.3.2, v5.3.3) when running with short wave radiative feedback. The bug was not present in prior WRF-CMAQ versions.  The bugfix in CMAQv5.4 now correctly captures the variations in the aerosol optical properties and consequently the direct feedback effects through all layers.
- 
-**References**: N/A
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
