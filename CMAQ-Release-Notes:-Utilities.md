@@ -9,8 +9,7 @@
 The pull request also changes chemmech's build script so the makefile copied to the build directory uses the requested compiler by default. The change supports rebuilding chemmech with the requested compiler without re-using the build script.   
 
 **Significance and Impact**:  Code change do not change model predictions but accomplish two goals. First, they allow building a mechanism (i.e., create its _RXNS\_DATA\_MODULE.F90_, _RXNS\_FUNC\_MODULE.F90_, _CSQY\_DATA_ and _ebi solver_ files) with nvfortran or recent version of pgf90 so a developer can perform the task using the two compilers. Second, chemmech give error messages to a developer when a mechanism definitions file uses reaction label more than one time. The problem impedes using IRR analysis because IRR control files reference reactions by their label and because a mechanism definition files can set reaction rate constants by referencing labels for other reactions.  
-
-**References**: N/A       
+      
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#1069](https://github.com/USEPA/CMAQ/commit/f27f30b92f85337e573d50f1516c24a5344fbc5a) | [PR#1069](https://github.com/USEPA/CMAQ/pull/1069)  | 
@@ -23,7 +22,7 @@ The pull request also changes chemmech's build script so the makefile copied to 
 **Release Version/Date**: CMAQ Version 5.5
 **Description**: Updates remove typographic errors in CHEMMECH output files documenting a chemical mechanism such as the markdown files found under the repository's _**CCTM/src/MECHS/mechanism_information**_ directory.  
 **Significance and Impact**:  Updates have no effect on CCTM predictions but supporting documenting a photochemical mechanism's reactions.
-**References**: N/A       
+   
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#964](https://github.com/USEPA/CMAQ/commit/1e8fa83fea7b6b4d0b476d755779e072c0ee6d5f) | [PR#964](https://github.com/USEPA/CMAQ/pull/964)  | 
@@ -35,7 +34,7 @@ The pull request also changes chemmech's build script so the makefile copied to 
 **Release Version/Date**: CMAQ Version 5.4  
 **Description**: Both the create_ebi and inline_phot_prerproc have files in their source code directories that only differ in letter case in filenames such as _**UTIL/create_ebi/junit.F**_ and _**UTIL/create_ebi/junit.f**_. The property does not cause problems on Linux systems but can cause problems on Window and Macintosh systems. The problem is easily removed because only one file is needed or neither file is needed to build these chemistry utilities. The pull request removes the unneeded files causing the problems as well as removing two unneeded files under _**UTIL/inline_phot_preproc/src**_.   
 **Significance and Impact**:  None, but allows to more efficiently use the CMAQ repository on Windows and Macintosh operating systems.  
-**References**: N/A       
+     
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#899](https://github.com/USEPA/CMAQ/commit/fb1683a0497db9343fbc8158c5acdea888442124) | [PR#899](https://github.com/USEPA/CMAQ/pull/899)  | 
@@ -53,8 +52,6 @@ By default, the script will copy any new mechanism files produced back into the 
 set clobber_mech  
 
 **Significance and Impact**:  None, but allows to more efficiently use the CMAQ repository.
-
-**References**: N/A  
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
@@ -84,9 +81,6 @@ set clobber_mech
 Consult UTIL/chemmech/README.md for more Items 1 and 2.
 
 **Significance and Impact**:  (1) Allows users to run the F0AM box-model when creating a CMAQ mechanism via the chemmech utility. (2) Adds to chemmech a run-time option revising the input mechanism definitions file for how each reaction changes the balance of elements such as carbon, nitrogen, and sulfur.            
-
-
-**References**: N/A 
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
