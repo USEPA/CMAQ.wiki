@@ -5,7 +5,6 @@
 **Description**:  
 The time steps in the lightning NOx diagnostic files were from 1 t0 24 in the previous versions. For CMAQv5.4, the time steps for the diagnostic files are from 0 to 23 in agreement with other output files.    
 **Significance and Impact**: No impact on results.  
-**References**: N/A 
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
