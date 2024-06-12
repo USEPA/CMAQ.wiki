@@ -5,9 +5,8 @@
 **Description**:  
 The diagnostic output for dry deposition of PMOTHR species was activated in the AE namelist by default.
  
-**Significance and Impact**: 
-None.
-**References**: N/A   
+**Significance and Impact**: None.
+
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#808](https://github.com/USEPA/CMAQ/commit/20ffc395a7d2e6c4686621dc43ea6d65f00b3679) | [PR#808](https://github.com/USEPA/CMAQ/pull/808)  |
