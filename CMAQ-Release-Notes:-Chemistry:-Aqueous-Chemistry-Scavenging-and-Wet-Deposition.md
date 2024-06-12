@@ -30,8 +30,6 @@ These updates correct the in-cloud treatment and post-cloud redistribution of in
 
 ![225371691-09844e1d-93b8-45da-b586-eae3de3e01bf](https://github.com/USEPA/CMAQ_Dev/assets/16884888/915fe6d5-b79f-4f1d-92eb-106c7b9ca61c)
 
-**References**: N/A
-
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#976](https://github.com/USEPA/CMAQ/commit/53d0884fc138ab2cb48cf733de961be448b4395d) | [PR#976](https://github.com/USEPA/CMAQ/pull/976)  | 
