@@ -12,8 +12,6 @@ With this update, the lower bound is raised to 1.1E-30 which should be able to d
 The update is needed for any runs performed with GEOSChem boundary conditions, especially if particle predictions are an output of interest. The impact on PM2.5 is mostly seen at the boundaries although some differences in the internal domain can also be observed. There should be minimal impact on ozone concentrations. 
 
 There is no impact on simulations run with Hemispheric CMAQ boundary conditions, which include particle number and surface are variables on the boundary condition input files.
-  
-**References**: N/A 
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
@@ -74,7 +72,6 @@ Deprecated variables including AVISDIAG, ZERO_PCSOA and AOD are also removed sin
 **Significance and Impact**:
 Impact on surface concentrations and domain-wide budget were assessed for a July 2016 case. Average PM2.5 surface concentrations changed by less than 0.025 ug m-3. Average Accumulation and Aitken mode diameters changed by less than 2.5 nm.
 
-**References**: N/A
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#874](https://github.com/USEPA/CMAQ/commit/c6bb6fe9d84fc4d6cd277c761715a83031ac5611) | [PR#874](https://github.com/USEPA/CMAQ/pull/874)  |  
@@ -92,8 +89,6 @@ This PR builds on top of PR #874 by using the improved IC/BC size distribution c
 **Significance and Impact**:  
 Modest decreases to organic aerosol concentrations throughout the US domain for a July 1-31, 2016 case. Some reductions in bias, but changes are not very large.
 
-**References**: N/A
-
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#890](https://github.com/USEPA/CMAQ/commit/d5bdbad4e83e945533b851ab74dfef6b59b366a7) | [PR#890](https://github.com/USEPA/CMAQ/pull/890)  |
@@ -110,8 +105,6 @@ Code has also been added to chemmech to process the new namelist format correctl
 
 **Significance and Impact**:  
 No impact on predictions should be observed.
-
-**References**: N/A  
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
