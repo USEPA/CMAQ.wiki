@@ -1,5 +1,5 @@
 ### Updated mechanism CRACMM2
-[Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
+[Nash Skipper](mailto:skipper.tommy@epa.gov) and [Havala Pye](mailto:pye.havala@epa.gov), U.S. Environmental Protection Agency    
 **Type of update**: Science Update  
 **Release Version/Date**: CMAQv5.5  
 
