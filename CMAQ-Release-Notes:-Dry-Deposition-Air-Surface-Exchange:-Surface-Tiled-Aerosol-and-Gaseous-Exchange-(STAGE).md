@@ -33,7 +33,7 @@
 ### Land Use and Deposition Species Mapping
 [Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix, New Feature  
-**Release Version/Date**: CMAQ 5.5  
+**Release Version/Date**: CMAQ 5.4  
 **Description**:  
 This update to STAGE has three primary parts: 
 1. introduces the mapping of land use data from the meteorological model to an internal land use category similar as with the AQMEII 4 project. This mapping is defined in the CMAQ_Control_STAGE.nml and is fully customizable allowing the user to set the number and parameters for the land use types and define the meteorological models land use data. These parameters now include the NH3 and Hg compensation points for bidirectional options. This also provides the logic when mapping from land use specific deposition to high resolution land use data, e.g. MODIS.
@@ -50,7 +50,7 @@ This update to STAGE has three primary parts:
 ### Updates to Gaseous and Aerosol Dry Deposition
 [Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug fix, New feature  
-**Release Version/Date**: CMAQ 5.5  
+**Release Version/Date**: CMAQ 5.4  
 **Description**:  
 
 The STAGE option in CMAQ v5.5 now allows the user to specify key land use parameters for gaseous and aerosol dry deposition process using the CMAQ_Control_STAGE.nml name list. Default values have been populated using median observations from the TRY Plant Trait Database. These updates reduce the bias in summertime NH3 concentrations by approximately half.
