@@ -47,7 +47,7 @@ The original algorithm was removed from _combine_, and it was replaced with logi
 ### Additional MCIP release notes can be found under the [DOCS/MCIP](https://github.com/USEPA/CMAQ/tree/main/PREP/mcip/docs) folder. 
 
 ## [ICON](https://github.com/USEPA/CMAQ/tree/main/PREP/icon)
- No changes were made to ICON in CMAQv5.4.
+ No changes were made to ICON in CMAQv5.5.
 
 ## [BCON](https://github.com/USEPA/CMAQ/tree/main/PREP/bcon)
 
