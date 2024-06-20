@@ -31,7 +31,11 @@ Find the appropriate section below.  Copy and fill out the following template wi
 **Release Version/Date**:  
 **Description**:  
 **Significance and Impact**:    
-**References**:   
-**Internal PRs**: [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx)  
+**References**: 
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+|[Merge for PR#xxx](https://github.com/USEPA/CMAQ/commit/xxx - will be filled in by documentation team) | [PR#xxx](https://github.com/USEPA/CMAQ_Dev/pull/xxx)  |  
+
 
 ```
