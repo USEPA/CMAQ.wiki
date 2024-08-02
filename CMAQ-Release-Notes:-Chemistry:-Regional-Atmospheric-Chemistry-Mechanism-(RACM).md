@@ -49,5 +49,5 @@ Figure 3: (a) Differences in predicted mean sulfate concentrations with the upda
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#739](https://github.com/USEPA/CMAQ/commit/c6d10e71ce10c4b6d6ad2816da89c6ed977a06d4) | [PR#739](https://github.com/USEPA/CMAQ/pull/739)  |
-|[Merge for PR#790](https://github.com/USEPA/CMAQ/commit/7eedde0e988a62e6ea9f8444927c7a9a82797731) | [PR#790](https://github.com/USEPA/CMAQ/pull/790)  | 
+|[Merge for PR#739](https://github.com/USEPA/CMAQ/commit/c6d10e71ce10c4b6d6ad2816da89c6ed977a06d4) | [PR#739](https://github.com/USEPA/CMAQ_Dev/pull/739)  |
+|[Merge for PR#790](https://github.com/USEPA/CMAQ/commit/7eedde0e988a62e6ea9f8444927c7a9a82797731) | [PR#790](https://github.com/USEPA/CMAQ_Dev/pull/790)  | 
