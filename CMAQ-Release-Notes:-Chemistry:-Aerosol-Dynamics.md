@@ -15,7 +15,7 @@ There is no impact on simulations run with Hemispheric CMAQ boundary conditions,
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1080](https://github.com/USEPA/CMAQ/commit/5638ccd750eb63e48664a53d7fe8a14c2a410e58) | [PR#1080](https://github.com/USEPA/CMAQ/pull/1080)  | 
+|[Merge for PR#1080](https://github.com/USEPA/CMAQ/commit/5638ccd750eb63e48664a53d7fe8a14c2a410e58) | [PR#1080](https://github.com/USEPA/CMAQ_Dev/pull/1080)  | 
   
 
 ### Two-Moment Option for Particle Coagulation
@@ -34,7 +34,7 @@ Whitby, McMurry, Shankar, and Binkowski. Modal Aerosol Dynamics Modeling, Report
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#879](https://github.com/USEPA/CMAQ/commit/ae76f45de41c78bdd76afd65187b3f900f606c8a) | [PR#879](https://github.com/USEPA/CMAQ/pull/879)  |  
+|[Merge for PR#879](https://github.com/USEPA/CMAQ/commit/ae76f45de41c78bdd76afd65187b3f900f606c8a) | [PR#879](https://github.com/USEPA/CMAQ_Dev/pull/879)  |  
 
 ### Sulfuric Acid Conservation in VOLINORG
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -74,7 +74,7 @@ Impact on surface concentrations and domain-wide budget were assessed for a July
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#874](https://github.com/USEPA/CMAQ/commit/c6bb6fe9d84fc4d6cd277c761715a83031ac5611) | [PR#874](https://github.com/USEPA/CMAQ/pull/874)  |  
+|[Merge for PR#874](https://github.com/USEPA/CMAQ/commit/c6bb6fe9d84fc4d6cd277c761715a83031ac5611) | [PR#874](https://github.com/USEPA/CMAQ_Dev/pull/874)  |  
 
 ### Reclassify all SOA species as 'dry' aerosol
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -91,7 +91,7 @@ Modest decreases to organic aerosol concentrations throughout the US domain for 
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#890](https://github.com/USEPA/CMAQ/commit/d5bdbad4e83e945533b851ab74dfef6b59b366a7) | [PR#890](https://github.com/USEPA/CMAQ/pull/890)  |
+|[Merge for PR#890](https://github.com/USEPA/CMAQ/commit/d5bdbad4e83e945533b851ab74dfef6b59b366a7) | [PR#890](https://github.com/USEPA/CMAQ_Dev/pull/890)  |
 
 ### Simplify Aerosol Chemical Namelist
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -108,4 +108,4 @@ No impact on predictions should be observed.
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#885](https://github.com/USEPA/CMAQ/commit/0012539ab2c4927ed6fb28107d71c505bb1a9fe1) | [PR#885](https://github.com/USEPA/CMAQ/pull/885)  |
+|[Merge for PR#885](https://github.com/USEPA/CMAQ/commit/0012539ab2c4927ed6fb28107d71c505bb1a9fe1) | [PR#885](https://github.com/USEPA/CMAQ_Dev/pull/885)  |
