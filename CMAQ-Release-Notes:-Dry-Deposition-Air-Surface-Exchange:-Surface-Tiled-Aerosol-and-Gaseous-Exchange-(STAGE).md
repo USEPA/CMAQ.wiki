@@ -8,7 +8,7 @@
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1102](https://github.com/USEPA/CMAQ/commit/e54d26342569a1811195c4bb4e54579ae0192927) | [PR#1102](https://github.com/USEPA/CMAQ/pull/1102)  |
+|[Merge for PR#1102](https://github.com/USEPA/CMAQ/commit/e54d26342569a1811195c4bb4e54579ae0192927) | [PR#1102](https://github.com/USEPA/CMAQ_Dev/pull/1102)  |
 
 
 ### STAGE Minor Bugfix
@@ -27,7 +27,7 @@
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1070](https://github.com/USEPA/CMAQ/commit/372037a5e32bca159c57fab7703de99c4530f7e3) | [PR#1070](https://github.com/USEPA/CMAQ/pull/1070)  | 
+|[Merge for PR#1070](https://github.com/USEPA/CMAQ/commit/372037a5e32bca159c57fab7703de99c4530f7e3) | [PR#1070](https://github.com/USEPA/CMAQ_Dev/pull/1070)  | 
 
 
 ### Land Use and Deposition Species Mapping
@@ -45,7 +45,7 @@ This update to STAGE has three primary parts:
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#847](https://github.com/USEPA/CMAQ/commit/16f959108268dd2a55e2271a26d5d89a9ec54914) | [PR#847](https://github.com/USEPA/CMAQ/pull/847)  | 
+|[Merge for PR#847](https://github.com/USEPA/CMAQ/commit/16f959108268dd2a55e2271a26d5d89a9ec54914) | [PR#847](https://github.com/USEPA/CMAQ_Dev/pull/847)  | 
 
 ### Updates to Gaseous and Aerosol Dry Deposition
 [Jesse Bash](mailto:bash.jesse@epa.gov), U.S. Environmental Protection Agency  
@@ -118,5 +118,5 @@ Yi, X., Momentum Transfer within Canopies, J. Applied Meteorology and Climatolog
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#883](https://github.com/USEPA/CMAQ/commit/bdcb56e60ca03248e4782fc296b855e6fdefd7c8) | [PR#883](https://github.com/USEPA/CMAQ/pull/883)  |  
+|[Merge for PR#883](https://github.com/USEPA/CMAQ/commit/bdcb56e60ca03248e4782fc296b855e6fdefd7c8) | [PR#883](https://github.com/USEPA/CMAQ_Dev/pull/883)  |  
 
