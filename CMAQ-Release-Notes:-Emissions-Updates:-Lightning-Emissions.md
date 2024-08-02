@@ -8,4 +8,4 @@ The time steps in the lightning NOx diagnostic files were from 1 t0 24 in the pr
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#819](https://github.com/USEPA/CMAQ/commit/a3626ee9e8b60f9b0526d942f4fd44a4e9db0fc5) | [PR#819](https://github.com/USEPA/CMAQ/pull/819)  |
+|[Merge for PR#819](https://github.com/USEPA/CMAQ/commit/a3626ee9e8b60f9b0526d942f4fd44a4e9db0fc5) | [PR#819](https://github.com/USEPA/CMAQ_Dev/pull/819)  |
