@@ -22,7 +22,7 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1091](https://github.com/USEPA/CMAQ/commit/b4ff5c9631caa1361593656c38b70715211e11f7) | [PR#1091](https://github.com/USEPA/CMAQ/pull/1091)  |  
+|[Merge for PR#1091](https://github.com/USEPA/CMAQ/commit/b4ff5c9631caa1361593656c38b70715211e11f7) | [PR#1091](https://github.com/USEPA/CMAQ_Dev/pull/1091)  |  
 
 ### Corrected Deposition Species Definition (SpecDef_Dep) files for missing nitrogen species
 [Jesse Bash](mailto:Bash.Jesse@epa.gov), U.S. Environmental Protection Agency  
@@ -38,7 +38,7 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1063](https://github.com/USEPA/CMAQ/commit/24c0840315978f94541d8b6288163e7a54c8694d) | [PR#1063](https://github.com/USEPA/CMAQ/pull/1063)  | 
+|[Merge for PR#1063](https://github.com/USEPA/CMAQ/commit/24c0840315978f94541d8b6288163e7a54c8694d) | [PR#1063](https://github.com/USEPA/CMAQ_Dev/pull/1063)  | 
 
 ### CRACMM SpecDef Deposition Updates for HNO4 and CLNO2
 [Havala Pye](mailto:Pye.Havala@epa.gov), U.S. Environmental Protection Agency  
@@ -49,7 +49,7 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#966](https://github.com/USEPA/CMAQ/commit/1433cdb44cdc64b4f8209cf388c034510b18856e) | [PR#966](https://github.com/USEPA/CMAQ/pull/966)  |  
+|[Merge for PR#966](https://github.com/USEPA/CMAQ/commit/1433cdb44cdc64b4f8209cf388c034510b18856e) | [PR#966](https://github.com/USEPA/CMAQ_Dev/pull/966)  |  
 
 ## [hr2day](https://github.com/USEPA/CMAQ/tree/main/POST/hr2day)
 ### Updating tz.csv to Natural Earth  
@@ -72,7 +72,7 @@ A new tz.csv file was created from the Natural Earth 10m time zone shapefile (v4
 [2] https://www.naturalearthdata.com/downloads/10m-cultural-vectors/timezones/  
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1017](https://github.com/USEPA/CMAQ/commit/d7d24f8f2ca536353fc9983fd4301319da8fbead) | [PR#1017](https://github.com/USEPA/CMAQ/pull/1017)  |   
+|[Merge for PR#1017](https://github.com/USEPA/CMAQ/commit/d7d24f8f2ca536353fc9983fd4301319da8fbead) | [PR#1017](https://github.com/USEPA/CMAQ_Dev/pull/1017)  |   
 
 ### Clarification of W126 Daily Index Computation and Minor Code Corrections
 [Christian Hogrefe](mailto:hogrefe.christian@epa.gov), U.S. Environmental Protection Agency  
@@ -83,7 +83,7 @@ A new tz.csv file was created from the Natural Earth 10m time zone shapefile (v4
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#859](https://github.com/USEPA/CMAQ/commit/3fbf66df2a123de5d4cc4c75352c08016a1123d2) | [PR#859](https://github.com/USEPA/CMAQ/pull/859)  |    
+|[Merge for PR#859](https://github.com/USEPA/CMAQ/commit/3fbf66df2a123de5d4cc4c75352c08016a1123d2) | [PR#859](https://github.com/USEPA/CMAQ_Dev/pull/859)  |    
 
 ## [sitecmp](https://github.com/USEPA/CMAQ/tree/main/POST/sitecmp)
  No changes were made to this tool in CMAQv5.5.
@@ -99,7 +99,7 @@ There is no impact on results for stations with IDs not exceeding 9 characters. 
  
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#987](https://github.com/USEPA/CMAQ/commit/8d67a79d9cfd45bf421fcc864f3c0c70960df17b) | [PR#987](https://github.com/USEPA/CMAQ/pull/987)  |    
+|[Merge for PR#987](https://github.com/USEPA/CMAQ/commit/8d67a79d9cfd45bf421fcc864f3c0c70960df17b) | [PR#987](https://github.com/USEPA/CMAQ_Dev/pull/987)  |    
 
 ## Removal of appendwrf, bldoverlay and blockextract  
 **Type of update**: Model Clean-up  
