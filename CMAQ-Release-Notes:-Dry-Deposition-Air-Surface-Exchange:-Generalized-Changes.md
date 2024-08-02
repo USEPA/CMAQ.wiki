@@ -9,7 +9,7 @@ The diagnostic output for dry deposition of PMOTHR species was activated in the 
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#808](https://github.com/USEPA/CMAQ/commit/20ffc395a7d2e6c4686621dc43ea6d65f00b3679) | [PR#808](https://github.com/USEPA/CMAQ/pull/808)  |
+|[Merge for PR#808](https://github.com/USEPA/CMAQ/commit/20ffc395a7d2e6c4686621dc43ea6d65f00b3679) | [PR#808](https://github.com/USEPA/CMAQ_Dev/pull/808)  |
 
 ## Remove Remnants of Reading Dry Deposition Velocities from MCIP
 [Chris Nolte](mailto:nolte.chris@epa.gov), U.S. Environmental Protection Agency  
@@ -24,4 +24,4 @@ Dry deposition velocities used to be computed in MCIP, then read by CMAQ. The ca
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#679](https://github.com/USEPA/CMAQ/commit/e3021a6aadc355f3fad85d9bf325bbd6d871c2e8) | [PR#679](https://github.com/USEPA/CMAQ/pull/679)  |
+|[Merge for PR#679](https://github.com/USEPA/CMAQ/commit/e3021a6aadc355f3fad85d9bf325bbd6d871c2e8) | [PR#679](https://github.com/USEPA/CMAQ_Dev/pull/679)  |
