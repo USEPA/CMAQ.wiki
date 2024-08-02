@@ -123,5 +123,5 @@ References:
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#717](https://github.com/USEPA/CMAQ/commit/69bb1dd6fc76bdb1ca3042f951734d17e9ff6a9c) | [PR#717](https://github.com/USEPA/CMAQ/pull/717)  |
-|[Merge for PR#738](https://github.com/USEPA/CMAQ/commit/cbe950a910c785aa24d047480c8a3c4a05d4c329) | [PR#738](https://github.com/USEPA/CMAQ/pull/738)  |
+|[Merge for PR#717](https://github.com/USEPA/CMAQ/commit/69bb1dd6fc76bdb1ca3042f951734d17e9ff6a9c) | [PR#717](https://github.com/USEPA/CMAQ_Dev/pull/717)  |
+|[Merge for PR#738](https://github.com/USEPA/CMAQ/commit/cbe950a910c785aa24d047480c8a3c4a05d4c329) | [PR#738](https://github.com/USEPA/CMAQ_Dev/pull/738)  |
