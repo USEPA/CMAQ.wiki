@@ -16,7 +16,7 @@
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#904](https://github.com/USEPA/CMAQ/commit/cff875c350f99422bc56d43367762516aa15aa14) | [PR#904](https://github.com/USEPA/CMAQ/pull/904)  | 
+|[Merge for PR#904](https://github.com/USEPA/CMAQ/commit/cff875c350f99422bc56d43367762516aa15aa14) | [PR#904](https://github.com/USEPA/CMAQ_Dev/pull/904)  | 
 
 ## [DMSCHLO: Augment the Standard Ocean File for Marine Chemistry](https://github.com/USEPA/CMAQ/blob/main/PYTOOLS/dmschlo/README.md)
 [Barron Henderson](mailto:henderson.barron@epa.gov), U.S. Environmental Protection Agency  
@@ -29,7 +29,7 @@
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#903](https://github.com/USEPA/CMAQ/commit/7e91d013bf75699783bb03773d5e9da2fb66b99f) | [PR#903](https://github.com/USEPA/CMAQ/pull/903)  | 
+|[Merge for PR#903](https://github.com/USEPA/CMAQ/commit/7e91d013bf75699783bb03773d5e9da2fb66b99f) | [PR#903](https://github.com/USEPA/CMAQ_Dev/pull/903)  | 
 
 
 
