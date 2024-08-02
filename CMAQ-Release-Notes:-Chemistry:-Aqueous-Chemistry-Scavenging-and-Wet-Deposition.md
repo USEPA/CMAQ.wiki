@@ -14,7 +14,7 @@ This code update simplifies the unit conversions in cldproc and the mapping of w
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#651](https://github.com/USEPA/CMAQ/commit/cd7b0e8939552ca8056e348fc3758513280cc095) | [PR#651](https://github.com/USEPA/CMAQ/pull/651)  |
+|[Merge for PR#651](https://github.com/USEPA/CMAQ/commit/cd7b0e8939552ca8056e348fc3758513280cc095) | [PR#651](https://github.com/USEPA/CMAQ_Dev/pull/651)  |
   
 
 ### Bug fix for AE2AQ surrogates and redistribution of aerosol species after cloud processing 
@@ -32,4 +32,4 @@ These updates correct the in-cloud treatment and post-cloud redistribution of in
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#976](https://github.com/USEPA/CMAQ/commit/53d0884fc138ab2cb48cf733de961be448b4395d) | [PR#976](https://github.com/USEPA/CMAQ/pull/976)  | 
+|[Merge for PR#976](https://github.com/USEPA/CMAQ/commit/53d0884fc138ab2cb48cf733de961be448b4395d) | [PR#976](https://github.com/USEPA/CMAQ_Dev/pull/976)  | 
