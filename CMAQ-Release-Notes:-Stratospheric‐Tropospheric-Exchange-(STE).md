@@ -14,7 +14,7 @@
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1089](https://github.com/USEPA/CMAQ/commit/9d715843c1b2eba3d3662824b635d6b7b529917f) | [PR#1089](https://github.com/USEPA/CMAQ/pull/1089)  |  
+|[Merge for PR#1089](https://github.com/USEPA/CMAQ/commit/9d715843c1b2eba3d3662824b635d6b7b529917f) | [PR#1089](https://github.com/USEPA/CMAQ_Dev/pull/1089)  |  
 
 ## Removed dependency on coordinate system in PV-O3
 
@@ -40,4 +40,4 @@ Mathur, R., Xing, J., Gilliam, R., Sarwar, G., Hogrefe, C., Pleim, J., Pouliot, 
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#980](https://github.com/USEPA/CMAQ/commit/f3b87b84768a249c10b472ee76d9a4e525db90c3) | [PR#980](https://github.com/USEPA/CMAQ/pull/980)  | 
+|[Merge for PR#980](https://github.com/USEPA/CMAQ/commit/f3b87b84768a249c10b472ee76d9a4e525db90c3) | [PR#980](https://github.com/USEPA/CMAQ_Dev/pull/980)  | 
