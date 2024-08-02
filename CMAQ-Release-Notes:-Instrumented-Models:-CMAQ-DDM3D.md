@@ -7,7 +7,7 @@
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#971](https://github.com/USEPA/CMAQ/commit/b39c23827b1d68a661d4b45815229e22d8691c03) | [PR#971](https://github.com/USEPA/CMAQ/pull/971)  |
+|[Merge for PR#971](https://github.com/USEPA/CMAQ/commit/b39c23827b1d68a661d4b45815229e22d8691c03) | [PR#971](https://github.com/USEPA/CMAQ_Dev/pull/971)  |
 
 
 ### CMAQ-DDM-3D potential vorticity sensitivity  
@@ -24,7 +24,7 @@
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#957](https://github.com/USEPA/CMAQ/commit/bb4ebd757ebbb70f0f5e7ce32db52c716d08fdc8) | [PR#957](https://github.com/USEPA/CMAQ/pull/957)  |
+|[Merge for PR#957](https://github.com/USEPA/CMAQ/commit/bb4ebd757ebbb70f0f5e7ce32db52c716d08fdc8) | [PR#957](https://github.com/USEPA/CMAQ_Dev/pull/957)  |
 
 
 ### CMAQ-DDM-3D Version 5.4
@@ -39,13 +39,13 @@ Additionally, some code structure changes were made to the DDM-3D mainly in the 
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#609](https://github.com/USEPA/CMAQ/commit/2195617d6a2ff682c8089bcf82674a3862d73efb) | [PR#609](https://github.com/USEPA/CMAQ/pull/609)  |
-|[Merge for PR#630](https://github.com/USEPA/CMAQ/commit/b78c26bccdba7cafcadb2a6ca58ec10317c31b5f) | [PR#630](https://github.com/USEPA/CMAQ/pull/630)  |
-|[Merge for PR#922](https://github.com/USEPA/CMAQ/commit/df82fd1c8381f873d9b56ab74a2af6b9ed4ee61e) | [PR#922](https://github.com/USEPA/CMAQ/pull/922)  |
-|[Merge for PR#929](https://github.com/USEPA/CMAQ/pull/929#issuecomment-1169352469) | [PR#929](https://github.com/USEPA/CMAQ/pull/929)  |
-|[Merge for PR#930](https://github.com/USEPA/CMAQ/commit/72765f335188d9b32a24dc8281fa248b139b3b2a) | [PR#930](https://github.com/USEPA/CMAQ/pull/930)  |
-|[Merge for PR#935](https://github.com/USEPA/CMAQ/commit/7ae4c28e8a50c56f9b0dd4aa3319abdcfcbc36c4) | [PR#935](https://github.com/USEPA/CMAQ/pull/935)  |
-|[Merge for PR#946](https://github.com/USEPA/CMAQ/commit/dddfab60e47bdf9b9782252dc5d85bf0d962ebe1) | [PR#946](https://github.com/USEPA/CMAQ/pull/946)  |
+|[Merge for PR#609](https://github.com/USEPA/CMAQ/commit/2195617d6a2ff682c8089bcf82674a3862d73efb) | [PR#609](https://github.com/USEPA/CMAQ_Dev/pull/609)  |
+|[Merge for PR#630](https://github.com/USEPA/CMAQ/commit/b78c26bccdba7cafcadb2a6ca58ec10317c31b5f) | [PR#630](https://github.com/USEPA/CMAQ_Dev/pull/630)  |
+|[Merge for PR#922](https://github.com/USEPA/CMAQ/commit/df82fd1c8381f873d9b56ab74a2af6b9ed4ee61e) | [PR#922](https://github.com/USEPA/CMAQ_Dev/pull/922)  |
+|[Merge for PR#929](https://github.com/USEPA/CMAQ/pull/929#issuecomment-1169352469) | [PR#929](https://github.com/USEPA/CMAQ_Dev/pull/929)  |
+|[Merge for PR#930](https://github.com/USEPA/CMAQ/commit/72765f335188d9b32a24dc8281fa248b139b3b2a) | [PR#930](https://github.com/USEPA/CMAQ_Dev/pull/930)  |
+|[Merge for PR#935](https://github.com/USEPA/CMAQ/commit/7ae4c28e8a50c56f9b0dd4aa3319abdcfcbc36c4) | [PR#935](https://github.com/USEPA/CMAQ_Dev/pull/935)  |
+|[Merge for PR#946](https://github.com/USEPA/CMAQ/commit/dddfab60e47bdf9b9782252dc5d85bf0d962ebe1) | [PR#946](https://github.com/USEPA/CMAQ_Dev/pull/946)  |
 
 
 ### Speed up DDM3 solution of Gas Chemistry Sensitivities
@@ -63,5 +63,5 @@ Changes have no impact of predicted concentrations and deposition of the base mo
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#935](https://github.com/USEPA/CMAQ/commit/7ae4c28e8a50c56f9b0dd4aa3319abdcfcbc36c4) | [PR#935](https://github.com/USEPA/CMAQ/pull/935)  |
-|[Merge for PR#630](https://github.com/USEPA/CMAQ/commit/b78c26bccdba7cafcadb2a6ca58ec10317c31b5f) | [PR#630](https://github.com/USEPA/CMAQ/pull/630)  |
+|[Merge for PR#935](https://github.com/USEPA/CMAQ/commit/7ae4c28e8a50c56f9b0dd4aa3319abdcfcbc36c4) | [PR#935](https://github.com/USEPA/CMAQ_Dev/pull/935)  |
+|[Merge for PR#630](https://github.com/USEPA/CMAQ/commit/b78c26bccdba7cafcadb2a6ca58ec10317c31b5f) | [PR#630](https://github.com/USEPA/CMAQ_Dev/pull/630)  |
