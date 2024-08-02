@@ -8,7 +8,7 @@
  
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1021](https://github.com/USEPA/CMAQ/commit/ef4565bc785ccd5367311e429a49b7b3ccd54ded) | [PR#1021](https://github.com/USEPA/CMAQ/pull/1021)  | 
+|[Merge for PR#1021](https://github.com/USEPA/CMAQ/commit/ef4565bc785ccd5367311e429a49b7b3ccd54ded) | [PR#1021](https://github.com/USEPA/CMAQ_Dev/pull/1021)  | 
     
 
 ## New WRF-CMAQ model using WRFv4.4 and CMAQv5.4
@@ -55,4 +55,4 @@ Similarly the last block of code in the feedback_read subroutine suffers a simil
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#951](https://github.com/USEPA/CMAQ_Dev/commit/50cf578877c377fb00c74619e60ae511ab14dd3e) | [PR#951](https://github.com/USEPA/CMAQ/pull/951)  |   
+|[Merge for PR#951](https://github.com/USEPA/CMAQ_Dev/commit/50cf578877c377fb00c74619e60ae511ab14dd3e) | [PR#951](https://github.com/USEPA/CMAQ_Dev/pull/951)  |   
