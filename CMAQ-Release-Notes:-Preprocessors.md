@@ -13,7 +13,7 @@ The original algorithm was removed from _combine_, and it was replaced with logi
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1090](https://github.com/USEPA/CMAQ/commit/c426d91df2f905110a0c6a131217c49482869bf3) | [PR#1090](https://github.com/USEPA/CMAQ/pull/1090)  |   
+|[Merge for PR#1090](https://github.com/USEPA/CMAQ/commit/c426d91df2f905110a0c6a131217c49482869bf3) | [PR#1090](https://github.com/USEPA/CMAQ_Dev/pull/1090)  |   
 
 
 ### Removed Superfluous Open/Close Couplet to Read WRF Files in MCIP
@@ -27,7 +27,7 @@ The original algorithm was removed from _combine_, and it was replaced with logi
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1097](https://github.com/USEPA/CMAQ/commit/7319ff625dd70a88eb43124a3989574fc0f8551f) | [PR#1097](https://github.com/USEPA/CMAQ/pull/1097)  |    
+|[Merge for PR#1097](https://github.com/USEPA/CMAQ/commit/7319ff625dd70a88eb43124a3989574fc0f8551f) | [PR#1097](https://github.com/USEPA/CMAQ_Dev/pull/1097)  |    
 
 ### Updated MCIP Metadata for WRF Physics Beyond WRFv4.1
 [Tanya Spero](mailto:spero.tanya@epa.gov), U.S. Environmental Protection Agency   
@@ -42,7 +42,7 @@ The original algorithm was removed from _combine_, and it was replaced with logi
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1098](https://github.com/USEPA/CMAQ/commit/a93487cc482cebfa9d43bb2b82bec8f45a63942c) | [PR#1098](https://github.com/USEPA/CMAQ/pull/1098)  |    
+|[Merge for PR#1098](https://github.com/USEPA/CMAQ/commit/a93487cc482cebfa9d43bb2b82bec8f45a63942c) | [PR#1098](https://github.com/USEPA/CMAQ_Dev/pull/1098)  |    
 
 ### Additional MCIP release notes can be found under the [DOCS/MCIP](https://github.com/USEPA/CMAQ/tree/main/PREP/mcip/docs) folder. 
 
@@ -64,9 +64,9 @@ Additionally, the mapping of carbon bond species SVSQT was updated for both CRAC
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#958](https://github.com/USEPA/CMAQ/commit/97f04d8143da5f70d20a76384494657411c77416) | [PR#958](https://github.com/USEPA/CMAQ/pull/958)  |
-|[Merge for PR#1095](https://github.com/USEPA/CMAQ/commit/5c9f5441b24efd94ad6be5ad939c5f6fc8af2980) | [PR#1095](https://github.com/USEPA/CMAQ/pull/1095)  |
-|[Merge for PR#1133](https://github.com/USEPA/CMAQ/commit/ee260009f408e528f187260edb6bcd51ad58f75d) | [PR#1133](https://github.com/USEPA/CMAQ/pull/1133)  |
+|[Merge for PR#958](https://github.com/USEPA/CMAQ/commit/97f04d8143da5f70d20a76384494657411c77416) | [PR#958](https://github.com/USEPA/CMAQ_Dev/pull/958)  |
+|[Merge for PR#1095](https://github.com/USEPA/CMAQ/commit/5c9f5441b24efd94ad6be5ad939c5f6fc8af2980) | [PR#1095](https://github.com/USEPA/CMAQ_Dev/pull/1095)  |
+|[Merge for PR#1133](https://github.com/USEPA/CMAQ/commit/ee260009f408e528f187260edb6bcd51ad58f75d) | [PR#1133](https://github.com/USEPA/CMAQ_Dev/pull/1133)  |
 
 
 ## [Create OMI](https://github.com/USEPA/CMAQ/tree/main/PREP/create_omi) 
@@ -81,5 +81,5 @@ Additionally, the mapping of carbon bond species SVSQT was updated for both CRAC
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#779](https://github.com/USEPA/CMAQ/commit/095ea1e8e40e320786045701a8d0d1cd5b0b4b41) | [PR#779](https://github.com/USEPA/CMAQ/pull/779)  |
+|[Merge for PR#779](https://github.com/USEPA/CMAQ/commit/095ea1e8e40e320786045701a8d0d1cd5b0b4b41) | [PR#779](https://github.com/USEPA/CMAQ_Dev/pull/779)  |
 
