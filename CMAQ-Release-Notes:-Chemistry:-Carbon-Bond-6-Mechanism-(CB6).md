@@ -14,7 +14,7 @@ Deanna L. Donohoue, Dieter Bauer, and Anthony J. Hynes. The Journal of Physical 
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1081](https://github.com/USEPA/CMAQ/commit/30de01b8e0303592b70439908a0b4b02708f881f) | [PR#1081](https://github.com/USEPA/CMAQ/pull/1081)  | 
+|[Merge for PR#1081](https://github.com/USEPA/CMAQ/commit/30de01b8e0303592b70439908a0b4b02708f881f) | [PR#1081](https://github.com/USEPA/CMAQ_Dev/pull/1081)  | 
  
 
 ### Carbon Bond Chemical Mechanism Version 6 Release 5  (CB6r5)
@@ -57,7 +57,7 @@ Figure 2: Impact of CB6r5 on monthly mean Model Bias at AQS and CASTNET sites
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#731](https://github.com/USEPA/CMAQ/commit/deb5b42cdd0041549a4aa5b8e6d069f2b75c203d) | [PR#731](https://github.com/USEPA/CMAQ/pull/731)  | 
+|[Merge for PR#731](https://github.com/USEPA/CMAQ/commit/deb5b42cdd0041549a4aa5b8e6d069f2b75c203d) | [PR#731](https://github.com/USEPA/CMAQ_Dev/pull/731)  | 
 
 
 ### Simple Halogen Chemistry Update
@@ -135,9 +135,9 @@ Two different model simulations were completed using the existing and updated im
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#712](https://github.com/USEPA/CMAQ/commit/33a020e2ad4ce8fbf0ce2982e2ab139017afd71f) | [PR#712](https://github.com/USEPA/CMAQ/pull/712)  |
-|[Merge for PR#784](https://github.com/USEPA/CMAQ/commit/c197c5d98b0f3218092a2c2b2050b3b27c95f138) | [PR#784](https://github.com/USEPA/CMAQ/pull/784)  | 
-|[Merge for PR#870](https://github.com/USEPA/CMAQ/commit/b26adbc5c00f1ebd5f2361c13cf82c437bac9ccd) | [PR#870](https://github.com/USEPA/CMAQ/pull/870)  |  
+|[Merge for PR#712](https://github.com/USEPA/CMAQ/commit/33a020e2ad4ce8fbf0ce2982e2ab139017afd71f) | [PR#712](https://github.com/USEPA/CMAQ_Dev/pull/712)  |
+|[Merge for PR#784](https://github.com/USEPA/CMAQ/commit/c197c5d98b0f3218092a2c2b2050b3b27c95f138) | [PR#784](https://github.com/USEPA/CMAQ_Dev/pull/784)  | 
+|[Merge for PR#870](https://github.com/USEPA/CMAQ/commit/b26adbc5c00f1ebd5f2361c13cf82c437bac9ccd) | [PR#870](https://github.com/USEPA/CMAQ_Dev/pull/870)  |  
 
 
 ### DMS Chemistry
