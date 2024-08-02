@@ -12,7 +12,7 @@ The pull request also changes chemmech's build script so the makefile copied to 
       
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1069](https://github.com/USEPA/CMAQ/commit/f27f30b92f85337e573d50f1516c24a5344fbc5a) | [PR#1069](https://github.com/USEPA/CMAQ/pull/1069)  | 
+|[Merge for PR#1069](https://github.com/USEPA/CMAQ/commit/f27f30b92f85337e573d50f1516c24a5344fbc5a) | [PR#1069](https://github.com/USEPA/CMAQ_Dev/pull/1069)  | 
 
 
 ## Remove Typographic Errors in CHEMMECH Output Files
@@ -25,7 +25,7 @@ The pull request also changes chemmech's build script so the makefile copied to 
    
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#964](https://github.com/USEPA/CMAQ/commit/1e8fa83fea7b6b4d0b476d755779e072c0ee6d5f) | [PR#964](https://github.com/USEPA/CMAQ/pull/964)  | 
+|[Merge for PR#964](https://github.com/USEPA/CMAQ/commit/1e8fa83fea7b6b4d0b476d755779e072c0ee6d5f) | [PR#964](https://github.com/USEPA/CMAQ_Dev/pull/964)  | 
 
 ## Remove Conflicting Filenames on Window and Macintosh Operating Systems
 
@@ -37,7 +37,7 @@ The pull request also changes chemmech's build script so the makefile copied to 
      
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#899](https://github.com/USEPA/CMAQ/commit/fb1683a0497db9343fbc8158c5acdea888442124) | [PR#899](https://github.com/USEPA/CMAQ/pull/899)  | 
+|[Merge for PR#899](https://github.com/USEPA/CMAQ/commit/fb1683a0497db9343fbc8158c5acdea888442124) | [PR#899](https://github.com/USEPA/CMAQ_Dev/pull/899)  | 
 
 ## Autochem
 [Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency  
@@ -55,8 +55,8 @@ set clobber_mech
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#643](https://github.com/USEPA/CMAQ/commit/3e2a8fd5ede4751addcb638f3dabcbe564854ed5) | [PR#643](https://github.com/USEPA/CMAQ/pull/643)  | 
-|[Merge for PR#770](https://github.com/USEPA/CMAQ/commit/2ab818e06e3d929d5f59b1d36112bd251aed932f) | [PR#770](https://github.com/USEPA/CMAQ/pull/770)  | 
+|[Merge for PR#643](https://github.com/USEPA/CMAQ/commit/3e2a8fd5ede4751addcb638f3dabcbe564854ed5) | [PR#643](https://github.com/USEPA/CMAQ_Dev/pull/643)  | 
+|[Merge for PR#770](https://github.com/USEPA/CMAQ/commit/2ab818e06e3d929d5f59b1d36112bd251aed932f) | [PR#770](https://github.com/USEPA/CMAQ_Dev/pull/770)  | 
   
 
 ## New Output Files and Runtime Options for CHEMMECH
@@ -84,5 +84,5 @@ Consult UTIL/chemmech/README.md for more Items 1 and 2.
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#845](https://github.com/USEPA/CMAQ/commit/773eff8f8f6c432494b116648a4b95188b77db6a) | [PR#845](https://github.com/USEPA/CMAQ/pull/845)  | 
-|[Merge for PR#913](https://github.com/USEPA/CMAQ/commit/f0673e722b5372ee38254f39130b5d59c50b14b8) | [PR#913](https://github.com/USEPA/CMAQ/pull/913)  | 
+|[Merge for PR#845](https://github.com/USEPA/CMAQ/commit/773eff8f8f6c432494b116648a4b95188b77db6a) | [PR#845](https://github.com/USEPA/CMAQ_Dev/pull/845)  | 
+|[Merge for PR#913](https://github.com/USEPA/CMAQ/commit/f0673e722b5372ee38254f39130b5d59c50b14b8) | [PR#913](https://github.com/USEPA/CMAQ_Dev/pull/913)  | 
