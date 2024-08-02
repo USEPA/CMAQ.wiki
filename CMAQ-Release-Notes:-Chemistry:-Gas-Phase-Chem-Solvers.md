@@ -23,7 +23,7 @@ Jacobson, M.Z. (1998). Improvement of SMVGEAR II on vector and scalar machines t
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#954](https://github.com/USEPA/CMAQ/commit/defef195f15d828cdf47d222866f79b855684361) | [PR#954](https://github.com/USEPA/CMAQ/pull/954)  | 
+|[Merge for PR#954](https://github.com/USEPA/CMAQ/commit/defef195f15d828cdf47d222866f79b855684361) | [PR#954](https://github.com/USEPA/CMAQ_Dev/pull/954)  | 
 
 
 ### EBI Solver Update
@@ -60,4 +60,4 @@ Figure 1: Impact of updated convergence criteria in EBI solver on predicted ozon
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#782](https://github.com/USEPA/CMAQ/commit/e8f37b49d3f67023b874d4cd5d299d9dfd4345e0) | [PR#782](https://github.com/USEPA/CMAQ/pull/782)  | 
+|[Merge for PR#782](https://github.com/USEPA/CMAQ/commit/e8f37b49d3f67023b874d4cd5d299d9dfd4345e0) | [PR#782](https://github.com/USEPA/CMAQ_Dev/pull/782)  | 
