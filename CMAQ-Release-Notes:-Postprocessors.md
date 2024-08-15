@@ -30,9 +30,10 @@ O3_ERROR5 , ppmV, O3[1]O3[1]
 **Release Version/Date**: CMAQv5.5  
 **Description**: There are a couple of issues with the SpecDef_Dep files resulting in the underestimation of total nitrogen deposition. The following changes were made to be more consistent with new NADP wet deposition and field scale dry deposition measurements: 
 1. HNO4 (PNA) was missing from oxidized dry deposition 
-2. NO3 radicle was omitted from oxidized dry and wet deposition 
-3. cb6 was missing MTNO3J in the organic N deposition
-4. PANT was not added to the organic N deposition 
+2. NO3 radicle was omitted from oxidized dry and wet deposition
+3. CLNO2 and CLNO3 were omitted from oxidized dry and wet deposition   
+4. cb6 was missing MTNO3J in the organic N deposition
+5. PANT was not added to the organic N deposition 
 
 **Significance and Impact**: This does not change model results and only modifies post processing. The impact on post processed wet deposition results are minimal. The omissions from the dry deposition variables can amount to about a 1% increase in the post processed results. However, the largest increases are in remote vegetated and coastal areas which tend to be more sensitive to nitrogen loading.  
 
