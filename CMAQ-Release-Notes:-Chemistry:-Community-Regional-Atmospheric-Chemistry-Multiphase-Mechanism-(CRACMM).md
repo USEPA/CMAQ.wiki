@@ -1,5 +1,5 @@
 ### Updated mechanism CRACMM2
-[Nash Skipper](mailto:skipper.tommy@epa.gov) and [Havala Pye](mailto:pye.havala@epa.gov), U.S. Environmental Protection Agency    
+[Nash Skipper](mailto:skipper.nash@epa.gov) and [Havala Pye](mailto:pye.havala@epa.gov), U.S. Environmental Protection Agency    
 **Type of update**: Science Update  
 **Release Version/Date**: CMAQv5.5  
 
@@ -9,14 +9,15 @@ CRACMM2 includes several updates to CRACMM1. Many updates are intended to improv
 **Significance and Impact**:  
 Formaldehyde is a hazardous air pollutant (HAP) and is a major contributor of health risks from air toxics; however, it is biased low in CRACMM1 by about a factor of two. Formaldehyde performance should be improved to provide a more accurate estimate of risk from ambient exposure. Formaldehyde can also be sensed remotely from satellites and is often used (as a proxy for VOC abundance) along with satellite-based estimates of NO2 to diagnose ozone production regimes. Improvements to HCHO in CRACMM may allow for more meaningful comparisons between observed and modeled chemical regime. The updates in CRACMM2 also tend to increase ozone and decrease organic aerosol, particularly in the summer and particularly in the southeastern US.  
 
-**References**: Skipper et al. 2024 in prep for Atmos Chem Phys
+**References**:  
+Skipper, T. N., D'Ambro, E. L., Wiser, F. C., McNeill, V. F., Schwantes, R. H., Henderson, B. H., Piletic, I. R., Baublitz, C. B., Bash, J. O., Whitehill, A. R., Valin, L. C., Mouat, A. P., Kaiser, J., Wolfe, G. M., St. Clair, J. M., Hanisco, T. F., Fried, A., Place, B. K., and Pye, H. O. T.: Role of chemical production and depositional losses on formaldehyde in the Community Regional Atmospheric Chemistry Multiphase Mechanism (CRACMM), EGUsphere, 2024, 1-34, https://doi.org/10.5194/egusphere-2024-1680, 2024.
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#1095](https://github.com/USEPA/CMAQ/commit/5c9f5441b24efd94ad6be5ad939c5f6fc8af2980) | [PR#1095](https://github.com/USEPA/CMAQ_Dev/pull/1095)  |
 
 ### workaround for gcc incompatibility with CRACMM namelists
-[Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
+[Nash Skipper](mailto:skipper.nash@epa.gov), U.S. Environmental Protection Agency    
 **Type of update**: Script update  
 **Release Version/Date**:  CMAQv5.5  
 
@@ -30,7 +31,7 @@ Formaldehyde is a hazardous air pollutant (HAP) and is a major contributor of he
 
 
 ### Bug fixes for CRACMM1 biogenic emissions using MEGAN
-[Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
+[Nash Skipper](mailto:skipper.nash@epa.gov), U.S. Environmental Protection Agency    
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
 
@@ -47,7 +48,7 @@ These updates only impact applications that use the CRACMM1 or CRACMM1AMORE chem
 |[Merge for PR#1095](https://github.com/USEPA/CMAQ/commit/5c9f5441b24efd94ad6be5ad939c5f6fc8af2980) | [PR#1095](https://github.com/USEPA/CMAQ_Dev/pull/1095)  | 
 
 ### Bug fixes for CRACMM1 IEPOX uptake rate
-[Kathleen Fahey](mailto:fahey.kathleen@epa.gov) and [Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
+[Kathleen Fahey](mailto:fahey.kathleen@epa.gov) and [Nash Skipper](mailto:skipper.nash@epa.gov), U.S. Environmental Protection Agency    
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
 
