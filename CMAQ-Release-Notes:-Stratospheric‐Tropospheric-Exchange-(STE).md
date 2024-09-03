@@ -28,7 +28,7 @@
   
 **Significance and Impact**: The changes make the model consistent with the O3-PV parameterization detailed in Xing et al. (2016). For the current 44-layer configuration (Mathur et al., 2017), the existing approximations (VGLVLS and constant surface pressure) resulted in O3 being scaled by PV fields always in layers 41-44. For the hybrid coordinate and the 44-layer configuration, the mid-level pressure of layers 42 and above are less than the 110hPa threshold so the scaling is now applied to layers 42-44. Thus, there is no impact on O3 in the top three model layers, but O3 mixing ratios change between 300-100hPa. The difference in O3 mixing ratios within the boundary layer and at the surface are negligible and not impacted by this change for the current 44-layer configuration. The impact of model changes on comparisons with ozonesonde measurements at 4 sites across North America (Hilo, Trinidad Head, Boulder, and Huntsville) are illustrated in the figures below which compare mean vertical profiles at each site for all launches during Spring (March-April-May) and Summer (June-July-August) and further illustrate that the larger differences are confined to 300-100hPa and in general the updates help improve the model estimates relative to observations at these levels.  
 
-![230477069-7e9a02b9-793f-4276-8909-3ab57a3a8b37](https://github.com/USEPA/CMAQ_Dev/assets/47453034/7430d442-fe98-450d-859f-44466cf428ef)
+![Mathur_SpringMAM_SummerJJA](https://github.com/user-attachments/assets/57c56bb9-7793-45f2-8089-cd3d16bdd2d3)
 
  
 **References**: 
@@ -41,3 +41,6 @@ Mathur, R., Xing, J., Gilliam, R., Sarwar, G., Hogrefe, C., Pleim, J., Pouliot, 
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#980](https://github.com/USEPA/CMAQ/commit/f3b87b84768a249c10b472ee76d9a4e525db90c3) | [PR#980](https://github.com/USEPA/CMAQ_Dev/pull/980)  | 
+
+
+
