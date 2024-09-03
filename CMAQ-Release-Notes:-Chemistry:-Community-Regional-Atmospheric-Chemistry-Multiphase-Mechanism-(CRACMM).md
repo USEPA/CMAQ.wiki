@@ -15,6 +15,18 @@ Formaldehyde is a hazardous air pollutant (HAP) and is a major contributor of he
 |:------:|:-------:|
 |[Merge for PR#1095](https://github.com/USEPA/CMAQ/commit/5c9f5441b24efd94ad6be5ad939c5f6fc8af2980) | [PR#1095](https://github.com/USEPA/CMAQ_Dev/pull/1095)  |
 
+### workaround for gcc incompatibility with CRACMM namelists
+[Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
+**Type of update**: Script update  
+**Release Version/Date**:  CMAQv5.5  
+
+**Description**:  Remove trailing comments in CRACMM species namelists when building CMAQ with gcc  
+
+**Significance and Impact**: CRACMM uses trailing comments in the species namelists (e.g., `GC_cracmm2.nml`, `AE_cracmm2_nml`, and `NR_cracmm2.nml` files) for species metadata. If CMAQ is compiled with gcc, the model will crash at runtime because gcc does not allow trailing comments in namelist files. Previously if a user wanted to use CRACMM with gcc, they would have to either obtain versions of the namelist files without trailing comments from the CMAS Center or remove the trailing comments themselves. The removal of trailing comments in the namelist files has now been automated at build time if the `bldit_cctm.csh` script detects that a gcc compiler is used with a CRACMM mechansim.  
+
+**References**:  n/a  
+
+**Internal PRs**: [PR#1127](https://github.com/USEPA/CMAQ_Dev/pull/1127), [PR#1154](https://github.com/USEPA/CMAQ_Dev/pull/1154)  
 
 ### Bug fixes for CRACMM1 biogenic emissions using MEGAN
 [Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
