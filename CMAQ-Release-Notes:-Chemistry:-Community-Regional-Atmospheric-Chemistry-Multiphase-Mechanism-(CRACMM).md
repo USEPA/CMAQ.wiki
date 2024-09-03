@@ -24,9 +24,10 @@ Formaldehyde is a hazardous air pollutant (HAP) and is a major contributor of he
 
 **Significance and Impact**: CRACMM uses trailing comments in the species namelists (e.g., `GC_cracmm2.nml`, `AE_cracmm2_nml`, and `NR_cracmm2.nml` files) for species metadata. If CMAQ is compiled with gcc, the model will crash at runtime because gcc does not allow trailing comments in namelist files. Previously if a user wanted to use CRACMM with gcc, they would have to either obtain versions of the namelist files without trailing comments from the CMAS Center or remove the trailing comments themselves. The removal of trailing comments in the namelist files has now been automated at build time if the `bldit_cctm.csh` script detects that a gcc compiler is used with a CRACMM mechansim.  
 
-**References**:  n/a  
+|Merge Commit | Internal record|
+|:------:|:-------:|
+| [Merge for PR#1154](https://github.com/USEPA/CMAQ_Dev/commit/c31983b72a3049d708138da3f57227875333eb39) | [PR#1154](https://github.com/USEPA/CMAQ_Dev/pull/1154) |  
 
-**Internal PRs**: [PR#1127](https://github.com/USEPA/CMAQ_Dev/pull/1127), [PR#1154](https://github.com/USEPA/CMAQ_Dev/pull/1154)  
 
 ### Bug fixes for CRACMM1 biogenic emissions using MEGAN
 [Nash Skipper](mailto:skipper.tommy@epa.gov), U.S. Environmental Protection Agency    
