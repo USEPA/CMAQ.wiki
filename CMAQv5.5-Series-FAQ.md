@@ -11,10 +11,15 @@
 
 <a id=why_update_v54_v55></a>
 ## Do I need to update from v5.4 to v5.5?
-CMAQv5.4 is a major update from version 5.4 including many scientific enhancements and new features. See the v5.5 Release Notes for a description of each change.  
+CMAQv5.5 includes many scientific enhancements and new features that will benefit certain applications. See the v5.5 Release Notes for a description of each change.   
 
 #### Instrumented Models
-* 
+* Several updates were incorporated in CMAQ-ISAM: (1) accounting for the loss of aerosol mass from gravitational settling was incorporated, so that the tagged and bulk concentrations matched more precisely; (2) a new tag was incorporated to attribute O3 to be of “stratospheric origin” based on the PV-scaling methodology; (3) addressed instabilities associated with mass distribution between tags immediately after cloud chemistry. See: [CMAQ-ISAM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Instrumented-Models:-CMAQ-ISAM) for more information. 
+
+* In CMAQ-DDM: (1) enabled estimation of sensitivity of O3 to PV-O3 specification; (2) corrected calculation of second-order sensitivity in chemistry routines; (3) corrected error that caused incorrect dry deposition sensitivity in output. See  [CMAQ-DDM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Instrumented-Models:-CMAQ-DDM3D) for more information. 
+
+* Fixes to Sulfur Tracking Model (STM) correct errors in attribution of sulfate from gas phase chemistry, which inadvertently got introduced in the previous model version. See [CMAQ-STM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Process-Analysis-&-Sulfur-Tracking-Model-(STM)#fix-to-option-for-sulfur-tracking-model) for more information. 
+
 #### WRF-CMAQ Coupled Model  
 * 
 #### Chemistry
