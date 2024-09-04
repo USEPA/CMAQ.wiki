@@ -74,6 +74,12 @@ CMAQv5.5 includes many scientific enhancements and new features that will benefi
 <a id=diff_v54_v55_model_results></a>
 ## What differences should I expect in my model results with v5.5 compared to v5.4?
 
+The following summary is based on our testing of CMAQv5.4 and CMAQv5.5 using annual 2018 simulations performed over both the northern hemisphere (108 km horizontal grid spacing, 44 vertical layers) and the CONUS (12 km horizontal grid resolution, 35 vertical layers). The 108 km simulations were used to generate lateral boundary conditions for the 12 km simulations, with science options (except chemical mechanisms & bidi-directional ammonia exchange) matching across both domains. 
+
+All CMAQv5.5 108 km simulations used the cb6r5m_ae7_aq chemical mechanism that includes a detailed representation of halogen chemistry while the 12 km simulations used either the cb6r5_ae7_aq (simplified halogen chemistry), cracmm1, or cracmm2 chemical mechanisms. The CMAQv5.4 108 km simulations used the cb6r5m_ae7_aq chemical mechanism while the 12 km simulations used either the cb6r5_ae7_aq (simplified halogen chemistry), or cracmm1 chemical mechanisms.
+
+The updates made to the representation of aerosol dry deposition in CMAQv5.4 differ markedly between the M3Dry and STAGE dry deposition schemes. CMAQv5.4 M3Dry updates are based on on Pleim et al., 2022 ([see M3DRY release notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-M3DRY#new-aerosol-deposition-model-aero_depv)) and STAGE updates in its default configuration are based on Emerson et al., 2020 ([see STAGE release notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-Surface-Tiled-Aerosol-and-Gaseous-Exchange-(STAGE))). Because of these differences, the impacts of switching from CMAQv5.4 to CMAQv5.5 differ depending on whether users select the M3Dry or STAGE dry deposition scheme. Therefore, all simulations comparing v5.4 and v5.5 were performed for both M3Dry and STAGE and results for both schemes are summarized below.
+
 #### Natural Emissions
 * Emissions from natural sources (e.g., lightning, wind-blown dust, biogenic emissions) remained the same in v5.5 when compared to v5.4.
 
