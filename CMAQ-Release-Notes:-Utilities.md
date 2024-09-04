@@ -19,7 +19,7 @@ The pull request also changes chemmech's build script so the makefile copied to 
 
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Documentation  
-**Release Version/Date**: CMAQ Version 5.5
+**Release Version/Date**: CMAQ Version 5.5  
 **Description**: Updates remove typographic errors in CHEMMECH output files documenting a chemical mechanism such as the markdown files found under the repository's _**CCTM/src/MECHS/mechanism_information**_ directory.  
 **Significance and Impact**:  Updates have no effect on CCTM predictions but supporting documenting a photochemical mechanism's reactions.
    
