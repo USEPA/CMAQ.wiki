@@ -28,7 +28,7 @@ This is a bug fix updating the treatment of aerosol-to-aqueous surrogates (AE2AQ
 **Significance and Impact**:  
 These updates correct the in-cloud treatment and post-cloud redistribution of inert aerosol species. PM2.5 impacts are minor. 
 
-![225371691-09844e1d-93b8-45da-b586-eae3de3e01bf](https://github.com/USEPA/CMAQ_Dev/assets/16884888/915fe6d5-b79f-4f1d-92eb-106c7b9ca61c)
+![Fahey_AE2AQ_BugFix](https://github.com/user-attachments/assets/4a16562f-faa3-4c0c-a59b-817d30cda615)
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
