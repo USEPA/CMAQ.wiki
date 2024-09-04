@@ -66,7 +66,7 @@ A new tz.csv file was created from the Natural Earth 10m time zone shapefile (v4
 
 **Significance and Impact**: This will not affect model concentrations, but it will impact h2day calculations because small areas have updated time zones. This tends to matter most along the edges of time zones.  The original, new, and difference in "TZ hours behind UTC" are shown below.  
 
-<img width="523" alt="image" src="https://github.com/USEPA/CMAQ_Dev/assets/1191149/0143d1cf-aaa4-476b-ae9b-9551b743185a">
+<img width="523" alt="image" src="https://github.com/user-attachments/assets/cf3ab1fb-fa09-48c9-ba7e-c21a18434121">
 
 **References**:  
 [1] http://efele.net/maps/tz/world/  
