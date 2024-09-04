@@ -21,7 +21,9 @@ CMAQv5.5 includes many scientific enhancements and new features that will benefi
 * Fixes to Sulfur Tracking Model (STM) correct errors in attribution of sulfate from gas phase chemistry, which inadvertently got introduced in the previous model version. See [CMAQ-STM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Process-Analysis-&-Sulfur-Tracking-Model-(STM)#fix-to-option-for-sulfur-tracking-model) for more information. 
 
 #### WRF-CMAQ Coupled Model  
-* 
+*  
+* Coupled WRF-CMAQv5.5 [(Wong et al., 2010)](https://doi.org/10.5194/gmd-5-299-2012) is compatible with WRF versions 4.4 to 4.5.1. EPA's testing of WRF-CMAQ has included chemical mechanisms CB6r5 and CRACMMv1 with the M3DRY dry deposition scheme. Other model options can be used with the WRF-CMAQ model but will have limited user support for issues that are encountered.  
+
 #### Chemistry
 * 
 #### Dry Deposition/Air Surface Exchange
