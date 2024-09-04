@@ -43,19 +43,19 @@ A second correction also fixes a bug in the calculation of the ELMO parameter PM
 **Significance and Impact**: This change is important for a complete representation of PM25 cations. Significant impacts on PM25_NA (~33%), PM25_CA (~16%), PM25_MG (~27%), and PM25_K (9%) in tests on the southeast US benchmark domain.  
 
 **PM<sub>2.5</sub> Sodium**
-![Fig_PM25_NA_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/b9b90222-11ee-4830-9cf9-d1462c9dddce)
+![Murphy_PM_Sodium](https://github.com/user-attachments/assets/3281f30b-e914-4c5f-a8cc-da6ebb9b2282)
 
 **PM<sub>2.5</sub> Calcium**
-![Fig_PM25_CA_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/4d36428b-c422-4369-bec7-1d75472aa6b2)
+![Murphy_PM_Calcium](https://github.com/user-attachments/assets/02609bbb-d56c-4c2e-bda3-93da53e32fe3)
 
 **PM<sub>2.5</sub> Magnesium**
-![Fig_PM25_MG_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/ec75e1d8-fecc-4098-ba3b-e9b2810cc182)
+![Murphy_PM_Magnesium](https://github.com/user-attachments/assets/a459a040-a2de-43b7-a981-41d8c314f2ea)
 
 **PM<sub>2.5</sub> Potassium**
-![Fig_PM25_K_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/faee2e58-8d21-4cd7-a6a4-c03b0870284b)
+![Murphy_PM_K](https://github.com/user-attachments/assets/8f546043-686d-46ee-be8b-c023e2729d4e)
 
 **PM<sub>2.5-10</sub> Sodium**
-![Fig_PM25TO10_NA_FRAC](https://github.com/USEPA/CMAQ_Dev/assets/5229531/74a4acd1-54ce-4462-898e-1aa420bfb5bd)
+![Murphy_PM_Sodium_II](https://github.com/user-attachments/assets/5881c212-1206-4a41-ba0f-999bcaafaa93)
 
 The mode parameter fix for the calculation of mass with a hard diameter cut-off has important impacts on PM2.5 predictions across the model domain, and the specific impact depends on fraction of the total mass, or speciated mass, that is present in each of the Aitken, Accumulation and Coarse modes. The predictions for fine-mode particulate (PMF) are unaffected as the GET_AERO_INLET routine is not called for these cases. 
 
