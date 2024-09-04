@@ -68,7 +68,7 @@ CMAQv5.5 includes many scientific enhancements and new features that will benefi
 
 <a id=diff_v54_v55_input_files></a>
 ### What differences should I expect in the required model input files?
-* If you have already successfully migrated to v5.4, you will not need to any additional input to run with the analogous options in v5.5. However, if you trying to run with the newest released version of CRACMM in v5.5, users will have to generate or map existing emissions to CRACMMv2.0. For additional information on generating emissions for CRACMMv2.0 please see the [CRACMM GitHub Page](https://github.com/USEPA/CRACMM/tree/main/emissions).  
+* If you have already successfully migrated to v5.4, you will not need to any additional input to run with the analogous options in v5.5. However, if you trying to run with the newest released version of CRACMM in v5.5, users will have to generate or map existing emissions to CRACMMv2.0. For additional information on emissions for CRACMMv2.0 please see the [CRACMM GitHub Page](https://github.com/USEPA/CRACMM/tree/main/emissions).  
 
 <a id=diff_v54_v55_ouput_files></a>
 ### What differences should I expect in my model output files?
