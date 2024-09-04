@@ -31,13 +31,16 @@ CMAQv5.5 includes many scientific enhancements and new features that will benefi
 * The photolysis module was updated to correct an error in calculation of cloud optical depth for grid cells with sub-grid/convective clouds. The net impact is to increase the attenuation of photolysis frequencies under cloudy conditions.
 
 #### Dry Deposition/Air Surface Exchange
-* 
+* In STAGE, updates were made to land use mappings to an internal land use category via CMAQ_Control_STAGE.nml that is user customizable.  Updates were also made to rectify an underflow encountered in the STAGE Emerson in debug mode.
+
+* In M3DRY, (1) changes to Ammonia (NH3) deposition in M3DRY for model configurations without NH3 BIDI, (2) changes to NH3 dry deposition flux and NH3 emissions flux calculations in M3DRY, upward and downwards fluxes changed, but net flux remains the same. 
 
 #### Stratosphere-Troposphere Exchange
 * Removed dependency on sigma-P coordinate system in PV-O3 scaling. The update impacted O3 distributions between 300-100hPa and generally improved model estimates relative to observations at these levels.
 
 #### Emissions
-* 
+* Updates to the in-line version of MEGAN BDSNP, which corrects a bug in the pulsing subroutine of BDSNP (small impact on estimated soil NO). 
+
 #### Process Analysis & Sulfur Tracking Model (STM) 
 * Fixes to Sulfur Tracking Model (STM) correct errors in attribution of sulfate from gas phase chemistry, which inadvertently got introduced in the previous model version. See [CMAQ-STM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Process-Analysis-&-Sulfur-Tracking-Model-(STM)#fix-to-option-for-sulfur-tracking-model) for more information. 
 
@@ -45,7 +48,7 @@ CMAQv5.5 includes many scientific enhancements and new features that will benefi
 * Updated model code and run-scripts so that PV-O3 scaling can be invoked now as a runtime option.
 
 #### Diagnostic Options
-* Updates to ELMO to fix erroneous output for various PM aggregates (PMF_OC, PMF_NCOM, TNO3, etc.)
+* Updates to ELMO to fix erroneous output for various PM aggregates (PMF_OC, PMF_NCOM, TNO3, etc.). 
 
 #### Pre-processors and Utilities
 * MCIP: Updates were implemented to the definition of grid origin for fine-scale lambert conformal grids (i.e. < 4km resolution)
