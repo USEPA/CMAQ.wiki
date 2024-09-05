@@ -89,7 +89,9 @@ The updates made to the representation of aerosol dry deposition in CMAQv5.4 dif
 * Emissions from natural sources (e.g., lightning, wind-blown dust, biogenic emissions) remained the same in v5.5 when compared to v5.4.
 
 ### Ozone
-* 
+* Widespread increases in seasonal mean ozone from CMAQv5.5 to CMAQv5.4 using Carbon Bond Mechanism over most of the domain. 
+
+
 * **Summary**:   
 
 ### PM2.5
