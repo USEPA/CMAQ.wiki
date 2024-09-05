@@ -31,37 +31,39 @@ CMAQv5.5 includes many scientific enhancements and new features that will benefi
 * The photolysis module was updated to correct an error in calculation of cloud optical depth for grid cells with sub-grid/convective clouds. The net impact is to increase the attenuation of photolysis frequencies under cloudy conditions. Please see the [photolysis release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Chemistry:-Photolysis) to learn more. 
 
 #### Dry Deposition/Air Surface Exchange
-* In STAGE, updates were made to land use mappings to an internal land use category via CMAQ_Control_STAGE.nml that is user customizable.  Updates were also made to rectify an underflow encountered in the STAGE Emerson in debug mode.
+* In STAGE, updates were made to land use mappings to an internal land use category via CMAQ_Control_STAGE.nml that is user customizable.  Updates were also made to rectify an underflow encountered in the STAGE Emerson in debug mode. See the [STAGE release notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-Surface-Tiled-Aerosol-and-Gaseous-Exchange-(STAGE)) to learn more. 
 
 * In M3DRY, (1) changes to Ammonia (NH3) deposition in M3DRY for model configurations without NH3 BIDI, (2) changes to NH3 dry deposition flux and NH3 emissions flux calculations in M3DRY, upward and downwards fluxes changed, but net flux remains the same. See the [M3DRY release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-M3DRY#revised-dry-dep-flux-for-nh3) to learn more. 
 
 #### Stratosphere-Troposphere Exchange
-* Removed dependency on sigma-P coordinate system in PV-O3 scaling. The update impacted O3 distributions between 300-100hPa and generally improved model estimates relative to observations at these levels.
+* Removed dependency on sigma-P coordinate system in PV-O3 scaling. The update impacted O3 distributions between 300-100hPa and generally improved model estimates relative to observations at these levels. See the [Stratospheric-Troposphere exchange release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Stratospheric%E2%80%90Tropospheric-Exchange-(STE)#removed-dependency-on-coordinate-system-in-pv-o3) for more information. 
 
 #### Emissions
-* Updates to the in-line version of MEGAN BDSNP, which corrects a bug in the pulsing subroutine of BDSNP (small impact on estimated soil NO). 
+* Updates to the in-line version of MEGAN BDSNP, which corrects a bug in the pulsing subroutine of BDSNP (small impact on estimated soil NO). See the [MEGAN-BDSNP](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Emissions-Updates:-Model-of-Emissions-of-Gases-and-Aerosols-from-Nature-(MEGAN)-Biogenic-Emissions#bdsnp-dry-hours-calculation) to learn more. 
 
 #### Process Analysis & Sulfur Tracking Model (STM) 
 * Fixes to Sulfur Tracking Model (STM) correct errors in attribution of sulfate from gas phase chemistry, which inadvertently got introduced in the previous model version. See [CMAQ-STM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Process-Analysis-&-Sulfur-Tracking-Model-(STM)#fix-to-option-for-sulfur-tracking-model) for more information. 
 
 #### Structural Improvements
-* Updated model code and run-scripts so that PV-O3 scaling can be invoked now as a runtime option.
+* Updated model code and run-scripts so that PV-O3 scaling can be invoked now as a runtime option. See the [Stratospheric-Troposphere exchange release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Stratospheric%E2%80%90Tropospheric-Exchange-(STE)#potential-vorticity-scaling-of-ozone-pvo3-a-runtime-option) for more information. 
 
 #### Diagnostic Options
-* Updates to ELMO to fix erroneous output for various PM aggregates (PMF_OC, PMF_NCOM, TNO3, etc.). 
+* Updates to ELMO to fix erroneous output for various PM aggregates (PMF_OC, PMF_NCOM, TNO3, etc.). See the [Diagnostic Options](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Diagnostic-Options) release notes to learn more. 
 
 #### Pre-processors and Utilities
-* MCIP: Updates were implemented to the definition of grid origin for fine-scale lambert conformal grids (i.e. < 4km resolution)
+* MCIP: Updates were implemented to the definition of grid origin for fine-scale lambert conformal grids (i.e. < 4km resolution). See the [MCIP release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Preprocessors#mcip) for additional details. 
 
 #### Post-processors
-* Corrected deposition SpecDef for NOy species.  
+* Corrected deposition SpecDef for NOy species. See [release note](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Postprocessors#corrected-deposition-species-definition-specdef_dep-files-for-missing-nitrogen-species) for more information. 
 
-* Improved checks on formulas used by Combine. 
+* Improved checks on formulas used by Combine. See [combine release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Postprocessors#improve-checks-on-formulas-used-by-combine) for more details. 
 
-* Increase character limit for station ID in sitecmp_dailyO3 to accommodate emerging networks. 
+* Increase character limit for station ID in sitecmp_dailyO3 to accommodate emerging networks. See [Site Compare Daily O3 release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Postprocessors#sitecmp_dailyo3) for more details.  
+
+* Updated time zone csv file used to time shift CMAQ outputs in HR2DAY program to version 4.1.0 released by Natural Earth. Minor impacts on h2day calculations due to time zone updates. See [HR2DAY release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Postprocessors#updating-tzcsv-to-natural-earth) for more details.
 
 #### Python Tools
-* New Python tool to create CMAQ-ready grid masks from a shape file for defining regions and region families with DESID and using geographic source regions when running CMAQ-ISAM 
+* New Python tool to create CMAQ-ready grid masks from a shape file for defining regions and region families with DESID and using geographic source regions when running CMAQ-ISAM. See [CMAQ-Python tools release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-PYTOOLS#shp2cmaq-create-cmaq-ready-file-from-shapefile). for more details. 
 
 <a id=update_v54_v55></a>
 ## What do I need to do to update from v5.4 to v5.5?
