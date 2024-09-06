@@ -4,7 +4,7 @@
 
   # [[Home]]
   # [[CMAQ Bugfix Branch]]
-  # [[CMAQv5.4-Series-FAQ]]
+  # [[CMAQv5.5-Series-FAQ]]
   # [[CMAQ Release Notes]]
    * [Instrumented Models](./CMAQ-Release-Notes%3A-Instrumented-Models)
    * [WRF-CMAQ Coupled Model](./CMAQ-Release-Notes:-WRF-CMAQ-Coupled-Model)
