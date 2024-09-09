@@ -1,6 +1,7 @@
 This page contains links to Wiki pages describing current and past changes to the CMAQ system.
 
    * [Instrumented Models](./CMAQ-Release-Notes:-Instrumented-Models)
+   * [MPAS-CMAQ Coupled Model](./CMAQ-Release-Notes:-MPAS-CMAQ-Coupled-Model)
    * [WRF-CMAQ Coupled Model](./CMAQ-Release-Notes:-WRF-CMAQ-Coupled-Model)
    * [Chemistry](./CMAQ-Release-Notes:-Chemistry)
    * [Transport Processes](./CMAQ-Release-Notes:-Transport-Processes)
