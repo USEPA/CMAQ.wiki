@@ -1,4 +1,4 @@
-## New MPAS-CMAQ model using WRFv4.4 and CMAQv5.4  
+## New MPAS-CMAQ model
 [Jeff Willison](mailto:willison.jeff@epa.gov), U.S. Environmental Protection Agency  
 **Type of update:** New Feature  
 **Release Version/Date:** CMAQv5.5  
