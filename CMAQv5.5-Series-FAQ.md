@@ -16,12 +16,13 @@ CMAQv5.5 includes many scientific enhancements and new features that will benefi
 #### Instrumented Models
 * Several updates were incorporated in CMAQ-ISAM: (1) includes detailed attribution of aerosol carbonaceous mass; (2) accounts for the loss of aerosol mass from gravitational settling was incorporated, so that the tagged and bulk concentrations matched more precisely; (3) incorporates a tag to attribute O3 to be of “stratospheric origin” based on the PV-scaling methodology; (4) addressed instabilities associated with mass distribution between tags immediately after cloud chemistry. See: [CMAQ-ISAM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Instrumented-Models:-CMAQ-ISAM) for more information. 
 
-* In CMAQ-DDM: (1) enabled estimation of sensitivity of O3 to PV-O3 specification; (2) corrected calculation of second-order sensitivity in chemistry routines; (3) corrected error that caused incorrect dry deposition sensitivity in output. See  [CMAQ-DDM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Instrumented-Models:-CMAQ-DDM3D) for more information. 
+* In CMAQ-DDM: (1) enabled estimation of sensitivity of O3 to PV-O3 specification; (2) corrected calculation of second-order sensitivity in chemistry routines; (3) corrected error that caused incorrect dry deposition sensitivity in output. See  [CMAQ-DDM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-MPAS-CMAQ-Coupled-Model) for more information. 
 
 #### On-line coupling of CMAQ with meteorological models   
+* CMAQv5.5 is the first public release that allows coupling of CMAQ with the Model for Prediction Across Scales (MPAS). Please see the [MPAS-CMAQ release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Chemistry:-Photolysis) to learn more.
+
 * A bug was identified within the CMAQ to WRF coupling routine in the CMAQv5.4 series; layer heights were incorrectly being assigned to wind speed in the plume rise calculations leading to erroneous allocation of point source emissions. Users of WRF-CMAQ are strongly encouraged to update to CMAQv5.5. See the [WRF-CMAQ Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-WRF-CMAQ-Coupled-Model#new-wrf-cmaq-model-using-wrfv44-and-cmaqv54) for more information.
 
-* CMAQv5.5 is the first public release that allows coupling of CMAQ with the Model for Prediction Across Scales (MPAS).
 
 #### Chemistry
 * In the Community Regional Atmospheric Chemistry Multiphase Mechanism version 1 (CRACMM1), the rate of sulfate catalyzed IEPOX was updated. The impact is to increase sulfate (as less sulfate is taken up as organosulfate) and to decrease organic aerosol. If you are interested in learning more, please see the [CRACMM1 release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Chemistry:-Community-Regional-Atmospheric-Chemistry-Multiphase-Mechanism-(CRACMM)#bug-fixes-for-cracmm1-iepox-uptake-rate).
