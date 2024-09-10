@@ -7,6 +7,7 @@
   # [[CMAQv5.5-Series-FAQ]]
   # [[CMAQ Release Notes]]
    * [Instrumented Models](./CMAQ-Release-Notes%3A-Instrumented-Models)
+   * [MPAS-CMAQ Coupled Model](./CMAQ-Release-Notes:-MPAS-CMAQ-Coupled-Model)
    * [WRF-CMAQ Coupled Model](./CMAQ-Release-Notes:-WRF-CMAQ-Coupled-Model)
    * [Chemistry](./CMAQ-Release-Notes:-Chemistry)
    * [Transport Processes](./CMAQ-Release-Notes:-Transport-Processes)
