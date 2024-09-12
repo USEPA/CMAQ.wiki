@@ -1,3 +1,26 @@
+##  Source Apportionment of SOA
+[Ben Murphy](mailto:murphy.ben@epa.gov), U.S. Environmental Protection Agency      
+**Type of update**: Science Update    
+**Release Version**: CMAQv5.5  
+
+**Description**: 
+Allows the CMAQ ISAM model to account for gain and loss of secondary organic aerosol mass from gravitational sedimentation.  
+
+**Significance and Impact**: The changes expand ISAM capabilities to quantify the contributions from anthropogenic and biogenic sources to total secondary organic aerosol (SOA) and individual species. The approach extends the apportionment already represented for VOC species to their oxidation products and finally to the aerosol counterparts of those products. The connections between reversibly partitioning particle- and vapor-phase species are prescribed in the main table for aerosol parameters in AERO_DATA.F. Some SOA species are so low in volatility that they irreversibly partition to the particle phase. These species are connected to their reaction counter variable from the gas-phase mechanism.
+
+Dynamic equilibrium is a challenging concept in the context of source apportionment. If mass is transferred to and from both the particle and vapor phases during a time step, then it is difficult to represent the mixing of source attribution that most likely occurs. As a simplification, CMAQ-ISAM assumes that the particle- and vapor-phase source attribution for each species are identical at the end of the time step. Nevertheless, attribution typically varies widely from species to species, and this variability impacts the apparent source attribution of the bulk SOA.
+
+With SOA source apportionment now supported, all components of the particulate and gas phases are represented by CMAQ-ISAM and the apportionment of bulk PM metrics may be quantified.
+
+|Merge Commit | Internal record|
+|:------:|:-------:|
+| | [PR#773](https://github.com/USEPA/CMAQ_Dev/pull/773)  |
+| | [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699)  |
+| | [PR#698](https://github.com/USEPA/CMAQ_Dev/pull/698)  |
+| | [PR#676](https://github.com/USEPA/CMAQ_Dev/pull/676)  |
+| | [PR#675](https://github.com/USEPA/CMAQ_Dev/pull/675)  |
+
+
 ##  Correct ISAM for aerosol sedimentation
 [William T. Hutzell](mailto:hutzell.bill@epa.gov), U.S. Environmental Protection Agency      
 **Type of update**: Science Update    
