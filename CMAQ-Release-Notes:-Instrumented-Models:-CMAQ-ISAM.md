@@ -3,10 +3,9 @@
 **Type of update**: Science Update    
 **Release Version**: CMAQv5.5  
 
-**Description**: 
-Allows the CMAQ ISAM model to account for gain and loss of secondary organic aerosol mass from gravitational sedimentation.  
+**Description**: The changes expand ISAM capabilities to quantify source contributions to total secondary organic aerosol (SOA) and individual species.
 
-**Significance and Impact**: The changes expand ISAM capabilities to quantify source contributions to total secondary organic aerosol (SOA) and individual species. The approach extends the apportionment already represented for VOC species to their oxidation products and finally to the aerosol counterparts of those products. The connections between reversibly partitioning particle- and vapor-phase species are prescribed in the main table for aerosol parameters in AERO_DATA.F. Some SOA species are so low in volatility that they irreversibly partition to the particle phase. These species are connected to their reaction counter variable from the gas-phase mechanism.
+**Significance and Impact**: The model update extends the apportionment already represented for VOC species to their oxidation products and finally to the aerosol counterparts of those products. The connections between reversibly partitioning particle- and vapor-phase species are prescribed in the main table for aerosol parameters in AERO_DATA.F. Some SOA species are so low in volatility that they irreversibly partition to the particle phase. These species are connected to their reaction counter variable from the gas-phase mechanism.
 
 Dynamic equilibrium is a challenging concept in the context of source apportionment. If mass is transferred to and from both the particle and vapor phases during a time step, then it is difficult to represent the mixing of source attribution that most likely occurs. As a simplification, CMAQ-ISAM assumes that the particle- and vapor-phase source attribution for each species are identical at the end of the time step. Nevertheless, attribution typically varies widely from species to species, and this variability impacts the apparent source attribution of the bulk SOA.
 
