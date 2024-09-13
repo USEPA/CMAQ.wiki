@@ -17,11 +17,11 @@ With SOA source apportionment now supported, all components of the particulate a
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-| | [PR#773](https://github.com/USEPA/CMAQ_Dev/pull/773)  |
-| | [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699)  |
-| | [PR#698](https://github.com/USEPA/CMAQ_Dev/pull/698)  |
-| | [PR#676](https://github.com/USEPA/CMAQ_Dev/pull/676)  |
-| | [PR#675](https://github.com/USEPA/CMAQ_Dev/pull/675)  |
+|[Merge for PR#773](https://github.com/USEPA/CMAQ/commit/f36332fdb4986a657acbf5e7b3d9a96d65389253) | [PR#773](https://github.com/USEPA/CMAQ_Dev/pull/773)  |
+|[Merge for PR#699](https://github.com/USEPA/CMAQ/commit/9957dc5f89879a0a58dec83685a2629a6c075564) | [PR#699](https://github.com/USEPA/CMAQ_Dev/pull/699)  |
+| [Merge for PR#698](https://github.com/USEPA/CMAQ/commit/f5756e053dac4184474c15e9e38793bf872b5463)| [PR#698](https://github.com/USEPA/CMAQ_Dev/pull/698)  |
+| [Merge for PR#676](https://github.com/USEPA/CMAQ/commit/5a365698f578e6ca1bc82291c87e0b5dbc8b7cd4)| [PR#676](https://github.com/USEPA/CMAQ_Dev/pull/676)  |
+| [Merge for PR#675](https://github.com/USEPA/CMAQ/commit/77d4685a63f09bc4c1a0baf4ffda8a657a61a676)| [PR#675](https://github.com/USEPA/CMAQ_Dev/pull/675)  |
 
 
 ##  Correct ISAM for aerosol sedimentation
