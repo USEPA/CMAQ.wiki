@@ -19,7 +19,7 @@ CMAQv5.5 includes many scientific enhancements and new features that will benefi
 * In CMAQ-DDM: (1) enabled estimation of sensitivity of O3 to PV-O3 specification; (2) corrected calculation of second-order sensitivity in chemistry routines; (3) corrected error that caused incorrect dry deposition sensitivity in output. See  [CMAQ-DDM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-MPAS-CMAQ-Coupled-Model) for more information. 
 
 #### On-line coupling of CMAQ with meteorological models   
-* CMAQv5.5 is the first public release that allows coupling of CMAQ with the Model for Prediction Across Scales (MPAS). Please see the [MPAS-CMAQ release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Chemistry:-Photolysis) to learn more.
+* CMAQv5.5 is the first public release that allows coupling of CMAQ with the Model for Prediction Across Scales (MPAS). Please see the [MPAS-CMAQ release note](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-MPAS-CMAQ-Coupled-Model) to learn more.
 
 * A bug was identified within the CMAQ to WRF coupling routine in the CMAQv5.4 series; layer heights were incorrectly being assigned to wind speed in the plume rise calculations leading to erroneous allocation of point source emissions. Users of WRF-CMAQ are strongly encouraged to update to CMAQv5.5. See the [WRF-CMAQ Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-WRF-CMAQ-Coupled-Model#new-wrf-cmaq-model-using-wrfv44-and-cmaqv54) for more information.
 
