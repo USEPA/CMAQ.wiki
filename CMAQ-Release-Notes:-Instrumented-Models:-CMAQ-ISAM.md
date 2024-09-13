@@ -12,6 +12,10 @@ Dynamic equilibrium is a challenging concept in the context of source apportionm
 
 With SOA source apportionment now supported, all components of the particulate and gas phases are represented by CMAQ-ISAM and the apportionment of bulk PM metrics may be quantified.
 
+<img src="https://github.com/user-attachments/assets/52338562-c096-4471-af4d-b14e4e04d7f0" width="80%">
+<img src="https://github.com/user-attachments/assets/0dc5e0fe-9281-4002-af43-e544d3acd3f5" width="80%">
+
+
 |Merge Commit | Internal record|
 |:------:|:-------:|
 | | [PR#773](https://github.com/USEPA/CMAQ_Dev/pull/773)  |
