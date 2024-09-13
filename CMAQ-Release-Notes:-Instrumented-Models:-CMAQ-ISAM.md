@@ -11,8 +11,7 @@ Dynamic equilibrium is a challenging concept in the context of source apportionm
 
 With SOA source apportionment now supported, all components of the particulate and gas phases are represented by CMAQ-ISAM and the apportionment of bulk PM metrics may be quantified.  
 
-In the example below, CMAQ-ISAM is used to investigate how SOA formed from biogenic VOCs is impacted by anthropogenic sources.  
-Between 2005 and 2018, NOX and SO2 emissions reductions yielded substantial reductions in this "biogenic SOA". 
+In the example below, CMAQ-ISAM is used to investigate how SOA formed from biogenic VOCs is impacted by anthropogenic sources. Between 2005 and 2018, NOX and SO2 emissions reductions yielded substantial reductions in this "biogenic SOA". 
 <img src="https://github.com/user-attachments/assets/6c2e2110-4b3f-4c74-b72a-cb5d659dfe4a" width="90%">
 <img src="https://github.com/user-attachments/assets/0dc5e0fe-9281-4002-af43-e544d3acd3f5" width="90%">
 
