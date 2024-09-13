@@ -111,8 +111,6 @@ Option 5. Assignment is based on the ratio of production H2O2 to production HNO3
 
 Additionally, the transitional value for Option 5 is also customizable (default is PH2O2/PHNO3=0.35).  
 
-Finally, the capability of CMAQ-ISAM to track Secondary Organic Aerosols (SOA) has also been added allowing for full species list representation.
-
 **Significance and Impact**:  
 The changes here allow for greater ISAM user flexibility. Please, refer to the User's Guide chapter on ISAM for additional information.  
 
