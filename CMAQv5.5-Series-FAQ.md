@@ -120,8 +120,11 @@ The CMAQ team would like to thank the CMAS community for contributing to model u
 * An [issue identified by shatani](https://forum.cmascenter.org/t/aerosol-bulk-name-as-emission-species-name-in-the-desid-chemical-mapping-control/3692/1) on the CMAS User Forum led to [an updated to the DESID module](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Emissions-Updates:-Detailed-Emissions-Scaling-Isolation-and-Diagnostics-Module-(DESID)#chemical-family-support).  
 * An [issue identified by Bonyoung Koo](https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615) on the CMAS User Forum let do [an update to the ELMO module](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Diagnostic-Options#correct-calculation-of-pm1-pm25-and-pm25to10-as-well-as-speciated-na-k-ca-and-mg-in-elmo).  
 * An [issue identified by Abi](https://forum.cmascenter.org/t/cmaqv5-2-ddm-not-able-to-output-more-than-one-sens/3669/1) on the CMAS User Forum led to an update to CMAQ-HDDM to allow for correct sub-setting of variables to the ASENS output file.   
+**incomplete list - still editing**
 
 \*We attempted to be comprehensive in this list but if we have missed a contribution from you or a colleague, please forgive our oversight and contact us at [CMAQ_Team@epa.gov](mailto:CMAQ_Team@epa.gov) so that we can correct our mistake. Thank you for helping us improve the CMAQ modeling system!   
+
+**still editing**
 
 <a id=additional_faq></a>
 ## Additional FAQ
