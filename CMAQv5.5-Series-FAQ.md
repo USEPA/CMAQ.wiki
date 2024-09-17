@@ -109,9 +109,8 @@ The updates made to the representation of aerosol dry deposition in CMAQv5.4 dif
 * **Summary**: Very minor change in seasonal mean PM fine concentrations for simulations without bidi directional ammonia exchange. Updates to the CRACMM system caused a decrease in seasonal mean PM fine concentrations over most of the modeling domain. 
 
 ### Deposition
-* 
-* **Summary**:   
-
+* v5.5 CRACMM2 - v5.4 CRACMM1: Changes in Total S and N Deposition for both M3DRY and STAGE were minor. The most substantial change was a 5-25% increase in Sulfur wet deposition in the summer over the Southeastern U.S., in agreement with the increase in mean sulfate concentrations in the same region.  
+  
 <a id=additional_faq></a>
 ## Additional FAQ
 A more general list of Frequent CMAQ Questions can be found on our website: https://www.epa.gov/cmaq/frequent-cmaq-questions
