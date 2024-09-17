@@ -122,7 +122,8 @@ The CMAQ team would like to thank our user community for contributing to model u
 * An issue identified by Abi on the [CMAS User Forum](https://forum.cmascenter.org/t/cmaqv5-2-ddm-not-able-to-output-more-than-one-sens/3669/1) led to an update to CMAQ-HDDM to allow for correct sub-setting of variables to the ASENS output file.   
 * Sheng-Po Chen identified an error in the molecular weight of HGIIGAS in several species tables on the [CMAS User Forum](https://forum.cmascenter.org/t/error-of-the-molecular-weight-for-hgiigas/4673) which has now been fixed ([Release Note](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Chemistry:-Carbon-Bond-6-Mechanism-(CB6)#correction-to-molecular-weight-of-hgiigas-in-species-tables)).
 * Will Hatheway caught a typo in the config_cmaq.csh file and proposed an update on the [CMAQ GitHub repository](https://github.com/USEPA/CMAQ/issues/199).
-* Simon Rosanka, from the University of California, Irvine, proposed a bugfix to CCTM/src/gas/ros3/rbdriver.F on the [CMAQ GitHug repo](https://github.com/USEPA/CMAQ/pull/198) to avoid a model crash when using the conditional rbstats option. 
+* Simon Rosanka, from the University of California, Irvine, proposed a bugfix to CCTM/src/gas/ros3/rbdriver.F on the [CMAQ GitHug repo](https://github.com/USEPA/CMAQ/pull/198) to avoid a model crash when using the conditional rbstats option.  
+
 \*We attempted to be comprehensive in this list but if we have missed a contribution from you or a colleague, please forgive our oversight and contact us at [CMAQ_Team@epa.gov](mailto:CMAQ_Team@epa.gov) so that we can correct our mistake. Thank you for helping us improve the CMAQ modeling system!   
 
 
