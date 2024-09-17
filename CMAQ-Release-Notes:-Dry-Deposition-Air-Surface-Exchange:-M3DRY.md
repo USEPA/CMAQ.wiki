@@ -10,8 +10,7 @@ Also, fixed error in cuticle resistance to ammonia when not using bi-directional
  
 **Significance and Impact**:
 First part only changes NH3 and NH3_Emis output in CCTM_DRYDEP files.
-Second part changes NH3 deposition when running without ammonia bi-directional exchange (ABFLUX). This change causes a minor increase in PM and decreases O3 (see figure below). 
-Gives more accurate NH3 dry dep flux estimate.
+Second part changes NH3 deposition when running without ammonia bi-directional exchange (ABFLUX). This change causes a minor increase in PM and decreases O3 (see figure below), providing a more accurate NH3 dry dep flux estimate.
 
 
 <table>
