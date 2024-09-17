@@ -125,7 +125,6 @@ The CMAQ team would like to thank our user community for contributing to model u
 * Simon Rosanka, from the University of California, Irvine, proposed a bugfix to CCTM/src/gas/ros3/rbdriver.F on the [CMAQ GitHug repo](https://github.com/USEPA/CMAQ/pull/198) to avoid a model crash when using the conditional rbstats option. 
 \*We attempted to be comprehensive in this list but if we have missed a contribution from you or a colleague, please forgive our oversight and contact us at [CMAQ_Team@epa.gov](mailto:CMAQ_Team@epa.gov) so that we can correct our mistake. Thank you for helping us improve the CMAQ modeling system!   
 
-**still editing**
 
 <a id=additional_faq></a>
 ## Additional FAQ
