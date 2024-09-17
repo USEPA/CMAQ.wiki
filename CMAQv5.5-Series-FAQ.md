@@ -114,7 +114,7 @@ The updates made to the representation of aerosol dry deposition in CMAQv5.4 dif
   
 <a id=community_contributions></a>
 ## Community Contributions
-The CMAQ team would like to thank the CMAS community for contributing to model updates in CMAQv5.5 by identifying issues, performing tests, and/or proposing code changes. The following v5.5 updates include a community contribution*.
+The CMAQ team would like to thank our user community for contributing to model updates in CMAQv5.5 by identifying issues, performing tests, and/or proposing code changes. The following v5.5 updates include a community contribution*.
 
 * Updates to unidirectional fluxes in M3DRY came out of fruitful conversations with researchers Brett Schichtel and Gustavo Cuchiara Copstein from Colorado State's Cooperative Institute for Research in the Atmosphere [(Release Note)](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-M3DRY#revised-dry-dep-flux-for-nh3).
 * An issue identified by shatani on the [CMAS User Forum](https://forum.cmascenter.org/t/aerosol-bulk-name-as-emission-species-name-in-the-desid-chemical-mapping-control/3692/1) led to an updated to the DESID module [(Release Note)](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Emissions-Updates:-Detailed-Emissions-Scaling-Isolation-and-Diagnostics-Module-(DESID)#chemical-family-support).  
