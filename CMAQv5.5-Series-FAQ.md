@@ -6,6 +6,7 @@
   * [What differences should I expect in the required model input files?](#diff_v54_v55_input_files)
   * [What differences should I expect in my model output files?](#diff_v54_v55_ouput_files)
 * [What differences should I expect in my model results with v5.5 compared to v5.4?](#diff_v54_v55_model_results)
+* [Community contributions](#community_contributions)
 * [Additional FAQ](#additional_faq)
 * [Technical support for CMAQ](#tech_support)
 
@@ -109,8 +110,19 @@ The updates made to the representation of aerosol dry deposition in CMAQv5.4 dif
 * **Summary**: Very minor change in seasonal mean PM fine concentrations for simulations without bidi directional ammonia exchange. Updates to the CRACMM system caused a decrease in seasonal mean PM fine concentrations over most of the modeling domain. 
 
 ### Deposition
-* v5.5 CRACMM2 - v5.4 CRACMM1: Changes in Total S and N Deposition for both M3DRY and STAGE were minor. The most substantial change was a 5-25% increase in Sulfur wet deposition in the summer over the Southeastern U.S., in agreement with the increase in mean sulfate concentrations in the same region.  
+* v5.5 CRACMM2 - v5.4 CRACMM1: Changes in seasonal total sulfur (S) and nitrogen (N) Deposition for both M3DRY and STAGE were minor. The most substantial change was a 5-25% increase in S wet deposition in the summer over the Southeastern U.S., in agreement with the increase in mean sulfate concentrations in the same region. CRACMM2 updates to the treatment of organic nitrates (NTR) from monoterpene led to substantial decreases (>50%) in NTR deposition in the Eastern U.S., mostly in regions with high biogenic emissions. This had little impact on Total N deposition since NTR makes up a small fraction of wet and dry N deposition.  
   
+<a id=community_contributions></a>
+## Community Contributions
+The CMAQ team would like to thank the CMAS community for contributing to model updates in CMAQv5.5 by identifying issues, performing tests, and/or proposing code changes. The following v5.5 updates include a community contribution*.
+
+* Updates to unidirectional fluxes in M3DRY came out of fruitful conversations with researchers Brett Schichtel and Gustavo Cuchiara Copstein from Colorado State's Cooperative Institute for Research in the Atmosphere (CIRA).  
+* An [issue identified by shatani](https://forum.cmascenter.org/t/aerosol-bulk-name-as-emission-species-name-in-the-desid-chemical-mapping-control/3692/1) on the CMAS User Forum led to [an updated to the DESID module](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Emissions-Updates:-Detailed-Emissions-Scaling-Isolation-and-Diagnostics-Module-(DESID)#chemical-family-support).  
+* An [issue identified by Bonyoung Koo](https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615) on the CMAS User Forum let do [an update to the ELMO module](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Diagnostic-Options#correct-calculation-of-pm1-pm25-and-pm25to10-as-well-as-speciated-na-k-ca-and-mg-in-elmo).  
+* An [issue identified by Abi](https://forum.cmascenter.org/t/cmaqv5-2-ddm-not-able-to-output-more-than-one-sens/3669/1) on the CMAS User Forum led to an update to CMAQ-HDDM to allow for correct sub-setting of variables to the ASENS output file.   
+
+\*We attempted to be comprehensive in this list but if we have missed a contribution from you or a colleague, please forgive our oversight and contact us at [CMAQ_Team@epa.gov](mailto:CMAQ_Team@epa.gov) so that we can correct our mistake. Thank you for helping us improve the CMAQ modeling system!   
+
 <a id=additional_faq></a>
 ## Additional FAQ
 A more general list of Frequent CMAQ Questions can be found on our website: https://www.epa.gov/cmaq/frequent-cmaq-questions
