@@ -116,12 +116,12 @@ The updates made to the representation of aerosol dry deposition in CMAQv5.4 dif
 ## Community Contributions
 The CMAQ team would like to thank the CMAS community for contributing to model updates in CMAQv5.5 by identifying issues, performing tests, and/or proposing code changes. The following v5.5 updates include a community contribution*.
 
-* Updates to unidirectional fluxes in M3DRY came out of fruitful conversations with researchers Brett Schichtel and Gustavo Cuchiara Copstein from Colorado State's Cooperative Institute for Research in the Atmosphere (CIRA).  
-* An [issue identified by shatani](https://forum.cmascenter.org/t/aerosol-bulk-name-as-emission-species-name-in-the-desid-chemical-mapping-control/3692/1) on the CMAS User Forum led to [an updated to the DESID module](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Emissions-Updates:-Detailed-Emissions-Scaling-Isolation-and-Diagnostics-Module-(DESID)#chemical-family-support).  
-* An [issue identified by Bonyoung Koo](https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615) on the CMAS User Forum let do [an update to the ELMO module](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Diagnostic-Options#correct-calculation-of-pm1-pm25-and-pm25to10-as-well-as-speciated-na-k-ca-and-mg-in-elmo).  
-* An [issue identified by Abi](https://forum.cmascenter.org/t/cmaqv5-2-ddm-not-able-to-output-more-than-one-sens/3669/1) on the CMAS User Forum led to an update to CMAQ-HDDM to allow for correct sub-setting of variables to the ASENS output file.   
-**incomplete list - still editing**
-
+* [Updates to unidirectional fluxes in M3DRY](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Dry-Deposition-Air-Surface-Exchange:-M3DRY#revised-dry-dep-flux-for-nh3) came out of fruitful conversations with researchers Brett Schichtel and Gustavo Cuchiara Copstein from Colorado State's Cooperative Institute for Research in the Atmosphere (CIRA).  
+* An issue identified by shatani on the [CMAS User Forum](https://forum.cmascenter.org/t/aerosol-bulk-name-as-emission-species-name-in-the-desid-chemical-mapping-control/3692/1) led to an updated to the DESID module[(Release Note)](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Emissions-Updates:-Detailed-Emissions-Scaling-Isolation-and-Diagnostics-Module-(DESID)#chemical-family-support).  
+* Bonyoung Koo identified an issue on the [CMAS User Forum ](https://forum.cmascenter.org/t/incorrect-pm25-na-calculation-in-the-elmo-module/4615) that led to an update to the ELMO module [(Release Note)](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Diagnostic-Options#correct-calculation-of-pm1-pm25-and-pm25to10-as-well-as-speciated-na-k-ca-and-mg-in-elmo).  
+* An issue identified by Abi on the [CMAS User Forum](https://forum.cmascenter.org/t/cmaqv5-2-ddm-not-able-to-output-more-than-one-sens/3669/1) led to an update to CMAQ-HDDM to allow for correct sub-setting of variables to the ASENS output file.   
+* Sheng-Po Chen identified an error in the molecular weight of HGIIGAS in several species tables on the [CMAS User Forum](https://forum.cmascenter.org/t/error-of-the-molecular-weight-for-hgiigas/4673) which has now been fixed ([Release Note](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Chemistry:-Carbon-Bond-6-Mechanism-(CB6)#correction-to-molecular-weight-of-hgiigas-in-species-tables)).
+*
 \*We attempted to be comprehensive in this list but if we have missed a contribution from you or a colleague, please forgive our oversight and contact us at [CMAQ_Team@epa.gov](mailto:CMAQ_Team@epa.gov) so that we can correct our mistake. Thank you for helping us improve the CMAQ modeling system!   
 
 **still editing**
