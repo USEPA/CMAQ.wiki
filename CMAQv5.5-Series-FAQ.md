@@ -56,12 +56,9 @@ CMAQv5.5 includes many scientific enhancements and new features that will benefi
 * MCIP: Updates were implemented to the definition of grid origin for fine-scale lambert conformal grids (i.e. < 4km resolution). See the [MCIP release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Preprocessors#mcip) for additional details. 
 
 #### Post-processors
-* Corrected deposition SpecDef for NOy species. See [release note](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Postprocessors#corrected-deposition-species-definition-specdef_dep-files-for-missing-nitrogen-species) for more information. 
-
-* Improved checks on formulas used by Combine. See [combine release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Postprocessors#improve-checks-on-formulas-used-by-combine) for more details. 
-
+* Corrected deposition SpecDef for NOy species. See [release note](https://github.com/USEPA/CMAQ_Dev/wiki/CMAQ-Release-Notes:-Postprocessors#corrected-deposition-species-definition-specdef_dep-files-for-missing-nitrogen-species) for more information.  
+* Improved checks on formulas used by Combine. See [combine release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Postprocessors#improve-checks-on-formulas-used-by-combine) for more details.  
 * Increase character limit for station ID in sitecmp_dailyO3 to accommodate emerging networks. See [Site Compare Daily O3 release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Postprocessors#sitecmp_dailyo3) for more details.  
-
 * Updated time zone csv file used to time shift CMAQ outputs in HR2DAY program to version 4.1.0 released by Natural Earth. Minor impacts on h2day calculations due to time zone updates. See [HR2DAY release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Postprocessors#updating-tzcsv-to-natural-earth) for more details.
 
 #### Python Tools
