@@ -3,10 +3,13 @@
 **Type of update:** New Feature  
 **Release Version/Date:** CMAQv5.5  
 
-**Description:** CMAQ simulations often rely on community-developed meteorological models developed and maintained by the National Center for Atmospheric Research (NCAR). NCAR has created MPAS as the successor to the decades-old Weather Research and Forecasting model (WRF). NCAR has signaled that WRF development will wind down over the next decade.  In response, EPA is preparing for a gradual transition of the CMAQ ecosystem from WRF to MPAS. Unlike WRF, MPAS supports global domains with seamless regional resolution refinement over areas of interest. CMAQ version 5.5 will be the first publicly available version of CMAQ’s chemical transport model that supports coupling with MPAS.   
+**Description:** CMAQ simulations often rely on community-developed meteorological models developed and maintained by the National Center for Atmospheric Research (NCAR). NCAR has created the Model for Prediction Across Scales (MPAS) as the successor to the decades-old Weather Research and Forecasting model (WRF). NCAR has signaled that WRF development will wind down over the next decade. In response, EPA is preparing for a gradual transition of the CMAQ ecosystem from WRF to MPAS. Unlike WRF, MPAS supports global domains with seamless regional resolution refinement over areas of interest. CMAQ version 5.5 will be the first publicly available version of CMAQ’s chemical transport model that supports coupling with MPAS. 
 
-**Significance and Impact:**   
+MPAS-CMAQ code is available in [a branch of the CMAQ repository](https://github.com/USEPA/CMAQ_Dev/tree/MPAS_CMAQ) and includes new directories mio and mpas_cmaq in CCTM/src. The mio directory includes a prototype of an I/O system that removes dependence on I/O API. The mpas_cmaq directory includes a coupling interface for use with MPAS. For the initial release a configuration has been designed for use with the CRACMM2 mechanism on a 120 km uniform global mesh. Not all CMAQ features are supported yet. See the [user guide](https://github.com/USEPA/CMAQ/blob/MPAS_CMAQ/DOCS/Users_Guide/PDF/MPAS_CMAQ_guide.pdf) for more information about downloading the required [MPAS code](https://github.com/USEPA/MPAS), [CMAQ code](https://github.com/USEPA/CMAQ/tree/MPAS-CMAQ), and [available inputs](https://mpas-cmaq.s3.amazonaws.com/index.html). The user guide also includes instructions for downloading and running the MPAS-CMAQ model.
+
+![eyecandy3 0_500500 0](https://github.com/user-attachments/assets/a0a8a3c5-b44e-4311-a443-ce5a360ea432)
+  
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#](https://github.com/USEPA/CMAQ/) | [PR#](https://github.com/USEPA/CMAQ_Dev/)  |
+|[Merge for PR#1188](https://github.com/USEPA/CMAQ_Dev/commit/bdd6aeb895a42a2615f9d752ececb5bd96b1d303) | [PR#1188](https://github.com/USEPA/CMAQ_Dev/pull/1188)  |
