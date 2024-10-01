@@ -12,4 +12,4 @@ MPAS-CMAQ code is available in [a branch of the CMAQ repository](https://github.
 
 |Merge Commit | Internal record|
 |:------:|:-------:|
-|[Merge for PR#1188](https://github.com/USEPA/CMAQ_Dev/commit/bdd6aeb895a42a2615f9d752ececb5bd96b1d303) | [PR#1188](https://github.com/USEPA/CMAQ_Dev/pull/1188)  |
+|[Merge for PR#1188](https://github.com/USEPA/CMAQ/commit/bdd6aeb895a42a2615f9d752ececb5bd96b1d303) | [PR#1188](https://github.com/USEPA/CMAQ_Dev/pull/1188)  |
