@@ -112,7 +112,9 @@ The updates made to the representation of aerosol dry deposition in CMAQv5.4 dif
   
 <a id=data_and_docs></a>
 ## Are there new benchmark data and documentation updates?
-Yes! We have made updates throughout our User's Guide, including Appendices and Tutorials, to improve clarity and describe new options and features. We recommend revisiting sections that relate to your work to see the latest guidance. We have also expanded our benchmark datasets and tutorials to include MPAS-CMAQ and CRACMM2.  The Table below summarizes the benchmark data available with v5.5 and the associated Tutorials for running a test case simulation for the specific model configuration.
+Yes! We have made updates throughout our [User's Guide](https://github.com/USEPA/CMAQ/DOCS/Users_Guide), including Appendices and Tutorials, to improve clarity and describe new options and features. We recommend revisiting sections that relate to your work to see the latest guidance. 
+
+We have also expanded our benchmark datasets and tutorials to include MPAS-CMAQ and CRACMM2.  The Table below summarizes the benchmark data available with v5.5 and the associated Tutorials for running a test case simulation for the specific model configuration.
 
 |**CMAQ Version**|**Data Type (Size)**|**Domain**|**Simulation Dates**|**Data Access**|**Tutorial**| 
 |:----:|:----:|:--------------:|:----:|:--------:|:----:|
