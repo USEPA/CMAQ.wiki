@@ -10,6 +10,9 @@ MPAS-CMAQ code is available in [a branch of the CMAQ repository](https://github.
 ![eyecandy3 0_500500 0](https://github.com/user-attachments/assets/a0a8a3c5-b44e-4311-a443-ce5a360ea432)
   
 
+**References**  
+Wong, D., Willison, J., Pleim, J.E., Sarwar, G., Beidler, J., Bullock, O. R., Herwehe, J.A., Gilliam, R., Kang, D., Hogrefe, C., Pouliot, G., and Foroutan, H. (2024). Development of the MPAS-CMAQ Coupled System (V1.0) for Multiscale Global Air Quality Modeling. Geosci. Model Dev. Discussions (under review), [https://doi.org/10.5194/gmd-2024-52](https://doi.org/10.5194/gmd-2024-52).
+
 |Merge Commit | Internal record|
 |:------:|:-------:|
 |[Merge for PR#1188](https://github.com/USEPA/CMAQ/commit/bdd6aeb895a42a2615f9d752ececb5bd96b1d303) | [PR#1188](https://github.com/USEPA/CMAQ_Dev/pull/1188)  |
