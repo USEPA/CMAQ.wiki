@@ -51,10 +51,10 @@ The original algorithm was removed from _combine_, and it was replaced with logi
 
 ## [BCON](https://github.com/USEPA/CMAQ/tree/main/PREP/bcon)
 
-### Improved IC/BC species mappings for CRACMM
+### Improved IC/BC species mappings for CRACMM  
 [Havala Pye](mailto:pye.havala@epa.gov) and [Christian Hogrefe](mailto:hogrefe.christian@epa.gov), U.S. Environmental Protection Agency   
-**Type of update**: Bug fix 
-**Release Version/Date**: CMAQv5.5
+**Type of update**: Bug fix  
+**Release Version/Date**: CMAQv5.5  
 
 **Description**: The species definition file mapping carbon bond-based mechanism species to CRACMM species located at PREP/bcon/map2mech/SpecDef_*.txt was updated to improve consistency across mechanisms and reduce unnecessary mapping. Mapping of tracers/species that do not contribute meaningfully to mass (TOLRO2, XYLRO2, AH3OP, IEPOXP) were removed. Mapping across monoterpene and isoprene systems was updated. These updates were implemented for CRACMM1 and were carried forward to CRACMM2 as part of CRACMM2 development.   
 
