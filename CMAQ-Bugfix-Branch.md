@@ -3,7 +3,12 @@ New CMAQ versions are released on the 'main' branch.  After a CMAQ release an ad
 
 Below is the record of tagged bugfix versions for each CMAQ release. 
 
-### Record of changes to CMAQv5.4+
+### Record of changes to CMAQv5.4+  
+To clone code with all of the CMAQv5.4 bug fixes issue the following command from within a working directory on your server:
+```
+ git clone -b CMAQv5.4.0.5_5Sept2024 https://github.com/USEPA/CMAQ.git CMAQ_5.4.0.5
+```
+
 Note, each tagged version of CMAQv5.4+ contains all updates from previous versions.
 |      Tag        |   PR Number       |         PR Name          |   Merge Date     | Brief Description |
 | -------------- | ------------------ | ------------------------ | ---------------- | -----------------------|
@@ -24,6 +29,11 @@ Note, each tagged version of CMAQv5.4+ contains all updates from previous versio
 
 
 ### Record of changes to CMAQv5.3.3+
+To clone code with all of the CMAQv5.3.3 bug fixes issue the following command from within a working directory on your server:
+```
+ git clone -b CMAQv5.3.3.3_10May2022 https://github.com/USEPA/CMAQ.git CMAQv5.3.3.3_10May2022
+```
+
 Note, each tagged version of CMAQv5.3.3+ contains all updates from previous versions.
 
 |      Tag        |   PR Number       |         PR Name          |   Merge Date     | Brief Description |
