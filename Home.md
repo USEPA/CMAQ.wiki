@@ -9,6 +9,6 @@ The Wiki provides the following pages:
 * [[CMAQv5.4-Series-FAQ]]: Frequently asked questions for upgrading from v5.3.3 to v5.4
 * [[CMAQ Release Notes]]: Release Notes corresponding to each CMAQ release
 
-
+Please see our 'How to Cite CMAQ' page if you are interested in referencing one of our released model versions, scientific algorithms, or model output in your own publication: https://www.epa.gov/cmaq/how-cite-cmaq
 
 
