@@ -8,6 +8,7 @@
 * [What differences should I expect in my model results with v5.5 compared to v5.4?](#diff_v54_v55_model_results)
 * [Are there new benchmark data and documentation updates?](#data_and_docs)
 * [Community contributions](#community_contributions)
+* [How to cite CMAQ](#how_to_cite)
 * [Additional FAQ](#additional_faq)
 * [Technical support for CMAQ](#tech_support)
 
@@ -144,6 +145,9 @@ The CMAQ team would like to thank our user community for contributing to model u
 
 \*We attempted to be comprehensive in this list but if we have missed a contribution from you or a colleague, please forgive our oversight and contact us at [CMAQ_Team@epa.gov](mailto:CMAQ_Team@epa.gov) so that we can correct our mistake. Thank you for helping us improve the CMAQ modeling system!   
 
+<a id=how_to_cite></a>
+## How to Cite CMAQ
+Please see our 'How to Cite CMAQ' page if you are interested in referencing one of our released model versions, scientific algorithms, or model output in your own publication: https://www.epa.gov/cmaq/how-cite-cmaq
 
 <a id=additional_faq></a>
 ## Additional FAQ
