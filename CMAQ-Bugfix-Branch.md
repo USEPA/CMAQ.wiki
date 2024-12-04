@@ -3,6 +3,9 @@ New CMAQ versions are released on the 'main' branch.  After a CMAQ release an ad
 
 Below is the record of tagged bugfix versions for each CMAQ release. 
 
+### Record of changes to CMAQv5.5+  
+There are currently no bugfixes for CMAQv5.5.
+
 ### Record of changes to CMAQv5.4+  
 To clone code with all of the CMAQv5.4 bug fixes issue the following command from within a working directory on your server:
 ```
