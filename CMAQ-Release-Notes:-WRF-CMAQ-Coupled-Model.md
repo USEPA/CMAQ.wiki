@@ -2,7 +2,7 @@
 [David Wong](mailto:wong.davidC@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
-**Description**: An update in WRFv4.5.2 (issued in [PR 1953](https://github.com/wrf-model/WRF/pull/1953) to the wrf-model GitHub repository) causes a compilation error when using the WRF-CMAQ coupled model with WRF versions 4.5.2 and later.
+**Description**: An update in WRFv4.5.2 (issued in [PR 1953](https://github.com/wrf-model/WRF/pull/1953) to the wrf-model GitHub repository) causes a run time error when using the WRF-CMAQ coupled model with WRF versions 4.5.2 and later.
 
 A workaround for this incompatibility issue is to revert this WRF update when using the WRF-CMAQ system.  To do this first download or clone the code for WRFv4.5.1. Next copy the following two files from the WRFv4.5.1 code base to your folder containing the more recent version WRF (e.g., 4.6.1). For example, if your WRF code for the two versions are saved in folders 'WRFv451' and 'WRFv4.*', execute the following commands:   
  
@@ -13,7 +13,7 @@ cp  WRFv451/frame/module_domain_type.F WRFv4.*/frame/module_domain_type.F
 where * can be 4.5.2, 4.5.3, 4.6, and 4.6.1.
 
 **Significance and Impact:**  
-This solution will avoid the compilation error in WRF-CMAQ, however it also means you will not be working with the latest WRF updates to these two files.  
+This solution will avoid the run time error in WRF-CMAQ, however it also means you will not be working with the latest WRF updates to these two files.  
 
 **Additional Notes:**
 EPA's testing of WRFv4.5.1-CMAQv5.5 has included chemical mechanisms CB6r5 and CRACMMv1 with the M3DRY dry deposition scheme. Other model options can be used with the WRF-CMAQ model but will have limited user support for issues that are encountered. 
