@@ -1,5 +1,5 @@
 ## Compatibility issues with WRF versions 4.5.2 and later
-[David Wong](mailto:wong.davidC@epa.gov), U.S. Environmental Protection Agency  
+[David Wong](mailto:wong.david-C@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
 **Description**: An update in WRFv4.5.2 (issued in [PR 1953](https://github.com/wrf-model/WRF/pull/1953) to the wrf-model GitHub repository) causes a run time error when using the WRF-CMAQ coupled model with WRF versions 4.5.2 and later.
