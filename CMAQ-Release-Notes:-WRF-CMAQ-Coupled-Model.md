@@ -2,7 +2,17 @@
 [David Wong](mailto:wong.davidC@epa.gov), U.S. Environmental Protection Agency  
 **Type of update**: Bug Fix  
 **Release Version/Date**: CMAQv5.5  
-**Description**:   
+**Description**: An update in WRFv4.5.2 (issued in [PR 1953](https://github.com/wrf-model/WRF/pull/1953) to the wrf-model GitHub repository) causes a compilation error when using the WRF-CMAQ coupled model with WRF versions 4.5.2 and later.
+
+A workaround for this incompatibility issue is to revert this WRF update when using the WRF-CMAQ system.  To do this first download or clone the code for WRFv4.5.1. Next copy the following two files from the WRFv4.5.1 to your folder containing more recent WRF (e.g., 4.6.1). For example, if your WRF code for the two versions are saved in folders 'WRFv451' and 'WRFv4.*', execute the following commands:   
+ 
+```
+cp WRFv451/share/wrf_tsin.F  WRFv4.*/share/wrf_tsin.F
+cp  WRFv451/frame/module_domain_type.F WRFv4.*/frame/module_domain_type.F
+```
+where * can be 4.5.2, 4.5.3, 4.6, and 4.6.1.
+
+
 **Significance and Impact:**  
  
 ## Remove gcc bug for CORE_SHELL_OPTICS option
