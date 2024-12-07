@@ -4,7 +4,17 @@ New CMAQ versions are released on the 'main' branch.  After a CMAQ release an ad
 Below is the record of tagged bugfix versions for each CMAQ release. 
 
 ### Record of changes to CMAQv5.5+  
-There are currently no bugfixes for CMAQv5.5.
+To clone code with all of the CMAQv5.5 bug fixes issue the following command from within a working directory on your server:
+```
+ git clone -b 5.5+ https://github.com/USEPA/CMAQ.git CMAQ_5.5_plus
+```
+
+|      Tag        |   PR Number       |         PR Name          |   Merge Date     | Brief Description |
+| -------------- | ------------------ | ------------------------ | ---------------- | -----------------------|
+| |[#226](https://github.com/USEPA/CMAQ/pull/226)|Fix bug preventing CMAQ from running using SAPRC mechanisms  | 2024-12-06 | The fix is to specify that CLNO2 does undergo dry deposition to avoid a model crash when using any of the SAPRC07 mechanisms.|
+| |[#222](https://github.com/USEPA/CMAQ/pull/222)|Corrected NLCD to BELD3 mapping for shrub/scrub and dwarf scrub| 2024-12-06 | Corrects an error in NLCD40 land use mapping for inline windblown dust calculations. Addresses issues [#220](https://github.com/USEPA/CMAQ/issues/220).|
+
+
 
 ### Record of changes to CMAQv5.4+  
 To clone code with all of the CMAQv5.4 bug fixes issue the following command from within a working directory on your server:
