@@ -6,7 +6,7 @@ Below is the record of tagged bugfix versions for each CMAQ release.
 ### Record of changes to CMAQv5.5+  
 To clone code with all of the CMAQv5.5 bug fixes issue the following command from within a working directory on your server:
 ```
- git clone -b 5.5+ https://github.com/USEPA/CMAQ.git CMAQ_5.5_plus
+ git clone -b 5.5+ https://github.com/USEPA/CMAQ.git CMAQ_REPO
 ```
 
 |      Tag        |   PR Number       |         PR Name          |   Merge Date     | Brief Description |
