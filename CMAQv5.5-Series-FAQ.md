@@ -21,7 +21,7 @@ CMAQv5.5 includes many scientific enhancements and new features that will benefi
 
 * In CMAQ-DDM: (1) enabled estimation of sensitivity of O3 to PV-O3 specification; (2) corrected calculation of second-order sensitivity in chemistry routines; (3) corrected error that caused incorrect dry deposition sensitivity in output. See  [CMAQ-DDM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Instrumented-Models:-CMAQ-DDM3D#cmaq-hddm-3d-second-order-sensitivity-fix) for more information.   
 
-* Note that DDM-3D is not compatible with the STAGE deposition model in CMAQv5.4. Simulations with DDM-3D should use ``` set DepMod    = m3dry``` in bldit_cctm.csh.
+* Note that DDM-3D is not compatible with the STAGE deposition model in CMAQv5.5. Simulations with DDM-3D should use ``` set DepMod    = m3dry``` in bldit_cctm.csh.
 
 
 #### On-line coupling of CMAQ with meteorological models   
