@@ -16,6 +16,8 @@ CMAQv5.4 is a major update from version 5.3.3 including many scientific enhancem
 #### Instrumented Models
 * CMAQ-ISAM now includes the added flexibility for the user to define how secondarily formed gaseous species (inorganic and organic) are assigned to sources of parent reactants. In addition, several tagclasses were added to CMAQ-ISAM to track the source contributions for HAP. [CMAQ-ISAM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Instrumented-Models:-CMAQ-ISAM#cmaq-isam-version-54)  
 * CMAQ-DDM-3D has been fully integrated into the base model. There is no longer a separate repository, and the sensitivity calculations are accessed through compiler flags set in the build script and by completing the appropriate sections of the run script. [CMAQ-DDM-3D Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Instrumented-Models:-CMAQ-DDM3D#cmaq-ddm-3d-version-54)  
+* Note that DDM-3D is not compatible with the STAGE deposition model in CMAQv5.4. Simulations with DDM-3D should use ``` set DepMod    = m3dry``` in bldit_cctm.csh.
+
 #### WRF-CMAQ Coupled Model  
 * The code used to couple the WRFv4.4-CMAQv5.4 models is now released as part of the CMAQ Github Repository. Users can construct the coupled model with any version of WRF (v4.4 or later) and any version of CMAQ (v5.4 or later). A bug was identified within the CMAQ to WRF coupling routine in the CMAQv5.3 series. **Users of WRF-CMAQ are strongly encouraged to update to CMAQv5.4.  See the [WRF-CMAQ Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-WRF-CMAQ-Coupled-Model#new-wrf-cmaq-model-using-wrfv44-and-cmaqv54) for more information.**  
 #### Chemistry
