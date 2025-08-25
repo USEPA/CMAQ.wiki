@@ -28,13 +28,16 @@ Note, each tagged version of CMAQv5.5+ contains all updates from previous versio
 
 
 
-### Record of changes to CMAQv5.4+  
+### Record of changes to CMAQv5.4.0.5  
 To clone code with all of the CMAQv5.4 bug fixes issue the following command from within a working directory on your server:
 ```
  git clone -b CMAQv5.4.0.5_5Sept2024 https://github.com/USEPA/CMAQ.git CMAQ_5.4.0.5
 ```
 
-Note, each tagged version of CMAQv5.4+ contains all updates from previous versions.
+*Note that DDM-3D is not compatible with the STAGE deposition model in CMAQv5.4 - CMAQv5.4.0.5.*
+
+
+Note, each tagged version of CMAQv5.4.0.5 contains all updates from previous versions.
 |      Tag        |   PR Number       |         PR Name          |   Merge Date     | Brief Description |
 | -------------- | ------------------ | ------------------------ | ---------------- | -----------------------|
 | [CMAQv5.4.0.5_5Sept2024](https://github.com/USEPA/CMAQ/releases/tag/CMAQv5.4.0.5_5Sept2024)|[#218](https://github.com/USEPA/CMAQ/pull/218)|Minor fixes to ELMO output algorithms| 2024-09-05 | This fixes several coding errors in the ELMO algorithm used to calculates post-processed variables online like total PM mass and mass of PM species in discrete size ranges. Addresses issues [#210](https://github.com/USEPA/CMAQ/issues/210) and [#212](https://github.com/USEPA/CMAQ/issues/212).|
