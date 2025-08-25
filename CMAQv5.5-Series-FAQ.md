@@ -19,7 +19,10 @@ CMAQv5.5 includes many scientific enhancements and new features that will benefi
 #### Instrumented Models
 * Several updates were incorporated in CMAQ-ISAM: (1) includes the capability to quantify source contributions to total secondary organic aerosol (SOA) and individual species; (2) accounts for the loss of aerosol mass from gravitational settling was incorporated, so that the tagged and bulk concentrations matched more precisely; (3) incorporates a tag to attribute O3 to be of “stratospheric origin” based on the PV-scaling methodology; (4) addressed instabilities associated with mass distribution between tags immediately after cloud chemistry. See: [CMAQ-ISAM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Instrumented-Models:-CMAQ-ISAM) for more information. 
 
-* In CMAQ-DDM: (1) enabled estimation of sensitivity of O3 to PV-O3 specification; (2) corrected calculation of second-order sensitivity in chemistry routines; (3) corrected error that caused incorrect dry deposition sensitivity in output. See  [CMAQ-DDM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Instrumented-Models:-CMAQ-DDM3D#cmaq-hddm-3d-second-order-sensitivity-fix) for more information. 
+* In CMAQ-DDM: (1) enabled estimation of sensitivity of O3 to PV-O3 specification; (2) corrected calculation of second-order sensitivity in chemistry routines; (3) corrected error that caused incorrect dry deposition sensitivity in output. See  [CMAQ-DDM Release Notes](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-Instrumented-Models:-CMAQ-DDM3D#cmaq-hddm-3d-second-order-sensitivity-fix) for more information.   
+
+* Note that DDM-3D is not compatible with the STAGE deposition model in CMAQv5.4. Simulations with DDM-3D should use ``` set DepMod    = m3dry``` in bldit_cctm.csh.
+
 
 #### On-line coupling of CMAQ with meteorological models   
 * CMAQv5.5 is the first public release that allows coupling of CMAQ with the Model for Prediction Across Scales (MPAS). Please see the [MPAS-CMAQ release note](https://github.com/USEPA/CMAQ/wiki/CMAQ-Release-Notes:-MPAS-CMAQ-Coupled-Model) to learn more.
